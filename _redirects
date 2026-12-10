@@ -1,2 +1,6 @@
+# Retired CRM URLs must 404. Keep these above the catch-all.
+/onyx-crm-v3.html  /404.html  404
+/onyx-crm-v3       /404.html  404
+
 # Force all routes to index.html (single-page site)
 /*    /index.html   200
