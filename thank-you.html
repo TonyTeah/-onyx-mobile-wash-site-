@@ -10,7 +10,10 @@
     .card{max-width:640px;width:100%;background:#181818;border:1px solid rgba(201,168,76,.25);border-radius:16px;padding:36px;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.35)}
     h1{color:#c9a84c;margin:0 0 12px;font-size:32px}
     p{color:#b8b2a4;line-height:1.7;margin:10px 0}
-    a{display:inline-block;margin-top:18px;padding:12px 20px;border-radius:10px;background:linear-gradient(135deg,#c9a84c,#e8c96a);color:#1a1000;text-decoration:none;font-weight:700}
+    a{display:inline-block;margin-top:18px;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:700}
+    .home{background:linear-gradient(135deg,#c9a84c,#e8c96a);color:#1a1000}
+    .review{border:1px solid rgba(201,168,76,.45);color:#c9a84c;background:transparent}
+    a.review[hidden]{display:none}
   </style>
 </head>
 <body>
@@ -18,7 +21,20 @@
     <h1>Onyx Mobile Wash</h1>
     <p>Thanks for booking with Onyx Mobile Wash.</p>
     <p>Replies same evening.</p>
-    <a href="/">Back to Home</a>
+    <a id="google-review" class="review" href="#" hidden>Loved your detail? Leave us a Google review</a>
+    <a class="review" href="https://www.yelp.com/biz/onyx-mobile-wash-la-habra" target="_blank" rel="noopener noreferrer">Find us on Yelp</a>
+    <a class="home" href="/">Back to Home</a>
+    <script>
+      // Direct Google "write a review" link. Leave GOOGLE_REVIEW_URL empty to hide the button.
+      var GOOGLE_REVIEW_URL = "https://www.google.com/maps/place//data=!4m3!3m2!1s0x0:0x9cd0a716326bb3d!12e1";
+      var reviewLink = document.getElementById("google-review");
+      if (GOOGLE_REVIEW_URL) {
+        reviewLink.href = GOOGLE_REVIEW_URL;
+        reviewLink.hidden = false;
+      } else {
+        reviewLink.hidden = true;
+      }
+    </script>
   </div>
 </body>
 </html>
