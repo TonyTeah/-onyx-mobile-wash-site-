@@ -225,6 +225,11 @@ section{padding:80px 24px}
 .pkg-features li::before{content:'\2726';color:var(--gold);font-size:9px;flex-shrink:0;margin-top:3px}
 .pkg-book-btn{width:100%;margin-top:18px;padding:10px;background:rgba(201,168,76,0.1);border:1px solid var(--border-strong);color:var(--gold);border-radius:var(--radius);font-size:13px;font-weight:600;letter-spacing:0.03em;transition:all var(--transition)}
 .pkg-book-btn:hover{background:rgba(201,168,76,0.2)}
+.more-packages{margin-top:16px;border:1px solid var(--border-strong);color:var(--gold);background:transparent;border-radius:var(--radius);padding:12px 18px;font-weight:700}
+.travel-zones{margin-top:28px;background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:20px 22px}
+.travel-zones h3{font-family:'Cinzel',serif;font-size:18px;color:var(--gold);margin-bottom:10px}
+.travel-zones ul{margin:0;padding-left:18px;color:var(--text-muted);font-size:14px;line-height:1.6}
+#more-package-grid{margin-top:16px}
 .ceramic-note{margin-top:22px;padding:16px 18px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface-2);color:var(--text-muted);font-size:15px}
 .ceramic-note strong{color:var(--gold);font-weight:600}
 
@@ -411,6 +416,7 @@ body.modal-open{overflow:hidden}
   <input name="email">
   <input name="package">
   <input name="vehicle">
+  <input name="travel-zone">
   <input name="date">
   <input name="time">
   <input name="address">
@@ -481,12 +487,13 @@ body.modal-open{overflow:hidden}
   <div class="section-inner">
     <div class="section-label">Service Menu</div>
     <h2 class="section-h2">Choose Your <em>Package</em></h2>
-    <p class="section-desc">Every package includes professional-grade products and meticulous hand detailing. Mid-size SUVs, vans, and trucks: +$5 on Quick Shine, +$10 on Clean Slate and above.</p>
+    <p class="section-desc">Every package includes professional-grade products and meticulous hand detailing. Mid-size: +$5 on Quick Shine and +$10 on Clean Slate and above. Large SUV / 3-row / van / full-size truck: +$10 on Quick Shine and +$20 on Clean Slate and above.</p>
+    <div id="package-lists">
     <div class="packages-grid" id="package-grid">
       <div class="pkg">
         <div class="pkg-name">The Quick Shine</div>
         <div class="pkg-price-row"><span class="pkg-price">$45</span><span class="pkg-price-note">/ sedan</span></div>
-        <div class="pkg-suv-note">+$5 mid-size SUV · van · truck</div>
+        <div class="pkg-suv-note">Mid-size +$5 · Large SUV / 3-row / van / full-size truck +$10</div>
         <div class="pkg-divider"></div>
         <ul class="pkg-features">
           <li>Exterior hand wash</li>
@@ -497,10 +504,11 @@ body.modal-open{overflow:hidden}
         </ul>
         <button type="button" class="pkg-book-btn" data-package="The Quick Shine" data-price="$45">Book Your Detail</button>
       </div>
-      <div class="pkg">
+      <div class="pkg featured">
+        <div class="pkg-badge">Featured</div>
         <div class="pkg-name">The Clean Slate</div>
         <div class="pkg-price-row"><span class="pkg-price">$70</span><span class="pkg-price-note">/ sedan</span></div>
-        <div class="pkg-suv-note">+$10 mid-size SUV · van · truck</div>
+        <div class="pkg-suv-note">Mid-size +$10 · Large SUV / 3-row / van / full-size truck +$20</div>
         <div class="pkg-divider"></div>
         <ul class="pkg-features">
           <li>Exterior hand wash</li>
@@ -514,7 +522,7 @@ body.modal-open{overflow:hidden}
       <div class="pkg">
         <div class="pkg-name">The Showroom</div>
         <div class="pkg-price-row"><span class="pkg-price">$100</span><span class="pkg-price-note">/ sedan</span></div>
-        <div class="pkg-suv-note">+$10 mid-size SUV · van · truck</div>
+        <div class="pkg-suv-note">Mid-size +$10 · Large SUV / 3-row / van / full-size truck +$20</div>
         <div class="pkg-divider"></div>
         <ul class="pkg-features">
           <li>Everything in Clean Slate, plus:</li>
@@ -525,24 +533,24 @@ body.modal-open{overflow:hidden}
         </ul>
         <button type="button" class="pkg-book-btn" data-package="The Showroom" data-price="$100">Book Your Detail</button>
       </div>
-      <div class="pkg">
+      <div class="pkg featured">
+        <div class="pkg-badge">Featured</div>
         <div class="pkg-name">The Refresh</div>
         <div class="pkg-price-row"><span class="pkg-price">$130</span><span class="pkg-price-note">/ sedan</span></div>
-        <div class="pkg-suv-note">+$10 mid-size SUV · van · truck</div>
+        <div class="pkg-suv-note">Mid-size +$10 · Large SUV / 3-row / van / full-size truck +$20</div>
         <div class="pkg-divider"></div>
         <ul class="pkg-features">
           <li>Everything in Showroom, plus:</li>
           <li>Shampoo mats</li>
           <li>Dashboard &amp; vents wipe</li>
           <li>Door panel clean</li>
-          <li>Air freshener finish</li>
         </ul>
         <button type="button" class="pkg-book-btn" data-package="The Refresh" data-price="$130">Book Your Detail</button>
       </div>
       <div class="pkg">
         <div class="pkg-name">The Full Treatment</div>
         <div class="pkg-price-row"><span class="pkg-price">$180</span><span class="pkg-price-note">/ sedan</span></div>
-        <div class="pkg-suv-note">+$10 mid-size SUV · van · truck</div>
+        <div class="pkg-suv-note">Mid-size +$10 · Large SUV / 3-row / van / full-size truck +$20</div>
         <div class="pkg-divider"></div>
         <ul class="pkg-features">
           <li>Everything in The Refresh, plus:</li>
@@ -554,22 +562,34 @@ body.modal-open{overflow:hidden}
         <button type="button" class="pkg-book-btn" data-package="The Full Treatment" data-price="$180">Book Your Detail</button>
       </div>
       <div class="pkg featured">
-        <div class="pkg-badge">Best Value</div>
+        <div class="pkg-badge">Featured</div>
         <div class="pkg-name">Onyx Platinum</div>
-        <div class="pkg-price-row"><span class="pkg-price">$260</span><span class="pkg-price-note">/ sedan</span></div>
-        <div class="pkg-suv-note">+$10 mid-size SUV · van · truck</div>
+        <div class="pkg-price-row"><span class="pkg-price">$295</span><span class="pkg-price-note">/ sedan</span></div>
+        <div class="pkg-suv-note">Mid-size +$10 · Large SUV / 3-row / van / full-size truck +$20</div>
         <div class="pkg-divider"></div>
         <ul class="pkg-features">
           <li>Everything in Full Treatment, plus:</li>
           <li>Headlight restoration</li>
-          <li>Scratch removal</li>
+          <li>Light scratch touch-up (by hand)</li>
           <li>Metal polish</li>
           <li>Onyx final touch</li>
         </ul>
-        <button type="button" class="pkg-book-btn" data-package="Onyx Platinum" data-price="$260">Book Your Detail</button>
+        <button type="button" class="pkg-book-btn" data-package="Onyx Platinum" data-price="$295">Book Your Detail</button>
       </div>
     </div>
+    <button type="button" class="more-packages" id="more-packages" aria-expanded="false" aria-controls="more-package-grid">More packages</button>
+    <div class="packages-grid" id="more-package-grid" hidden></div>
+    </div>
     <p class="ceramic-note"><strong>Ceramic Coating</strong> — Quote by request.</p>
+    <div id="travel-zones" class="travel-zones">
+      <h3>Travel</h3>
+      <ul>
+        <li>Zone 1: no travel charge.</li>
+        <li>Zone 2: $15 on The Quick Shine and The Clean Slate only.</li>
+        <li>Zone 3: $25 on The Quick Shine, The Clean Slate, The Showroom, and The Refresh.</li>
+        <li>The Full Treatment and Onyx Platinum: no travel charge in any zone.</li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -664,17 +684,34 @@ body.modal-open{overflow:hidden}
               <div class="size-note">No upcharge</div>
             </button>
             <button type="button" class="calc-size-btn" data-size="midsize" aria-pressed="false">
-              <div class="size-name">Midsize SUV</div>
-              <div class="size-note" id="midsize-note">+$5–$10</div>
+              <div class="size-name">Mid-size</div>
+              <div class="size-note" id="midsize-note">+$5 or +$10</div>
             </button>
             <button type="button" class="calc-size-btn" data-size="van" aria-pressed="false">
-              <div class="size-name">Van / Truck</div>
-              <div class="size-note" id="van-note">+$5–$10</div>
+              <div class="size-name">Large SUV / 3-row / van / full-size truck</div>
+              <div class="size-note" id="van-note">+$10 or +$20</div>
+            </button>
+          </div>
+        </div>
+        <div style="margin-bottom:24px">
+          <div class="calc-step-label">03 — Travel zone</div>
+          <div class="calc-sizes" id="calc-zones">
+            <button type="button" class="calc-size-btn active" data-zone="1" aria-pressed="true">
+              <div class="size-name">Zone 1</div>
+              <div class="size-note">No travel charge</div>
+            </button>
+            <button type="button" class="calc-size-btn" data-zone="2" aria-pressed="false">
+              <div class="size-name">Zone 2</div>
+              <div class="size-note">$15 on Quick Shine and Clean Slate</div>
+            </button>
+            <button type="button" class="calc-size-btn" data-zone="3" aria-pressed="false">
+              <div class="size-name">Zone 3</div>
+              <div class="size-note">$25 on Quick Shine through The Refresh</div>
             </button>
           </div>
         </div>
         <div>
-          <div class="calc-step-label">03 — Add-Ons <span style="font-weight:400;text-transform:none;letter-spacing:0">(Optional)</span></div>
+          <div class="calc-step-label">04 — Add-Ons <span style="font-weight:400;text-transform:none;letter-spacing:0">(Optional)</span></div>
           <div class="calc-addons" id="calc-addons">
             <label class="calc-addon-label" for="addon-pet"><input id="addon-pet" type="checkbox" value="55" data-name="Pet hair removal"> Pet hair removal <span class="addon-price">+$55</span></label>
             <label class="calc-addon-label" for="addon-odor"><input id="addon-odor" type="checkbox" value="55" data-name="Disinfection / odor"> Disinfection / odor <span class="addon-price">+$55</span></label>
@@ -686,17 +723,17 @@ body.modal-open{overflow:hidden}
             <label class="calc-addon-label" for="addon-shampoo"><input id="addon-shampoo" type="checkbox" value="45" data-name="Shampoo extraction"> Shampoo extraction <span class="addon-price">+$45</span></label>
             <label class="calc-addon-label calc-wide" for="addon-stain">
               <input id="addon-stain" type="checkbox" value="35" data-name="Stain treatment">
-              Stain treatment <span class="addon-price">From $35</span>
-              <span class="addon-note">Seat, carpet, headliner — severity assessed on-site</span>
+              Stain treatment <span class="addon-price">+$35</span>
+              <span class="addon-note">Heavy staining should choose Shampoo extraction ($45).</span>
             </label>
             <label class="calc-addon-label calc-wide" for="addon-paint1">
               <input id="addon-paint1" type="checkbox" value="175" data-name="Paint Correction Stage 1">
-              Paint Correction Stage 1 <span class="addon-price">From $175</span>
+              Paint Correction Stage 1 <span class="addon-price">+$175</span>
               <span class="addon-note">Light swirls &amp; scratches — single-stage machine polish + sealant</span>
             </label>
             <label class="calc-addon-label calc-wide" for="addon-paint2">
               <input id="addon-paint2" type="checkbox" value="300" data-name="Paint Correction Stage 2">
-              Paint Correction Stage 2 <span class="addon-price">From $300</span>
+              Paint Correction Stage 2 <span class="addon-price">+$300</span>
               <span class="addon-note">Heavy scratches &amp; oxidation — two-stage polish + carnauba wax finish</span>
             </label>
           </div>
@@ -777,7 +814,7 @@ body.modal-open{overflow:hidden}
                   <option value="The Showroom — $100" data-package="The Showroom">The Showroom — $100</option>
                   <option value="The Refresh — $130" data-package="The Refresh">The Refresh — $130</option>
                   <option value="The Full Treatment — $180" data-package="The Full Treatment">The Full Treatment — $180</option>
-                  <option value="Onyx Platinum — $260" data-package="Onyx Platinum">Onyx Platinum — $260</option>
+                  <option value="Onyx Platinum — $295" data-package="Onyx Platinum">Onyx Platinum — $295</option>
                 </select>
               </div>
               <div class="form-group">
@@ -785,8 +822,16 @@ body.modal-open{overflow:hidden}
                 <select class="form-select form-input" id="vehicle" name="vehicle" required>
                   <option value="">Select vehicle type</option>
                   <option value="Sedan / Coupe" data-size="sedan">Sedan / Coupe</option>
-                  <option value="Midsize SUV (+$5 or +$10)" data-size="midsize">Midsize SUV (+$5 or +$10)</option>
-                  <option value="Van / Truck (+$5 or +$10)" data-size="van">Van / Truck (+$5 or +$10)</option>
+                  <option value="Mid-size" data-size="midsize">Mid-size</option>
+                  <option value="Large SUV / 3-row / van / full-size truck" data-size="van">Large SUV / 3-row / van / full-size truck</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="travel-zone">Travel zone</label>
+                <select class="form-select form-input" id="travel-zone" name="travel-zone">
+                  <option value="Zone 1" data-zone="1" selected>Zone 1</option>
+                  <option value="Zone 2" data-zone="2">Zone 2</option>
+                  <option value="Zone 3" data-zone="3">Zone 3</option>
                 </select>
               </div>
               <div class="form-row">
@@ -1041,13 +1086,25 @@ body.modal-open{overflow:hidden}
 
 <script>
 (function () {
+  // Tony set this to $295 on Dec 9.
+  var PLATINUM_PRICE = 295;
+  // Tony picked the three headline cards: Clean Slate, Refresh, and Onyx Platinum.
+  var HEADLINE_PACKAGES = ['The Clean Slate', 'The Refresh', 'Onyx Platinum'];
+  // Tony turned fixed paint-correction prices on.
+  // Stage 1 sedan/mid/large $175/$200/$225.
+  // Stage 2 sedan/mid/large $300/$340/$380.
+  var USE_FIXED_PAINT_CORRECTION = true;
+  var PAINT_FIXED = {
+    'Paint Correction Stage 1': {sedan:175, midsize:200, van:225},
+    'Paint Correction Stage 2': {sedan:300, midsize:340, van:380}
+  };
   var PKGS = [
-    {name:'The Quick Shine', price:45, up:{sedan:0, midsize:5, van:5}},
-    {name:'The Clean Slate', price:70, up:{sedan:0, midsize:10, van:10}},
-    {name:'The Showroom', price:100, up:{sedan:0, midsize:10, van:10}},
-    {name:'The Refresh', price:130, up:{sedan:0, midsize:10, van:10}},
-    {name:'The Full Treatment', price:180, up:{sedan:0, midsize:10, van:10}},
-    {name:'Onyx Platinum', price:260, up:{sedan:0, midsize:10, van:10}}
+    {name:'The Quick Shine', price:45, up:{sedan:0, midsize:5, van:10}},
+    {name:'The Clean Slate', price:70, up:{sedan:0, midsize:10, van:20}},
+    {name:'The Showroom', price:100, up:{sedan:0, midsize:10, van:20}},
+    {name:'The Refresh', price:130, up:{sedan:0, midsize:10, van:20}},
+    {name:'The Full Treatment', price:180, up:{sedan:0, midsize:10, van:20}},
+    {name:'Onyx Platinum', price:PLATINUM_PRICE, up:{sedan:0, midsize:10, van:20}}
   ];
 
   var INCLUDED = {
@@ -1066,15 +1123,36 @@ body.modal-open{overflow:hidden}
     'Clay / decon boost': '$60',
     'Water spot removal': '$80',
     'Shampoo extraction': '$45',
-    'Stain treatment': 'From $35',
+    'Stain treatment': '$35',
     'Paint Correction Stage 1': 'From $175',
     'Paint Correction Stage 2': 'From $300'
   };
 
-  var FROM_ADDONS = ['Stain treatment', 'Paint Correction Stage 1', 'Paint Correction Stage 2'];
+  var FROM_ADDONS = ['Paint Correction Stage 1', 'Paint Correction Stage 2'];
+  var HIDE_WHEN_INCLUDED = {
+    'Leather conditioning': true,
+    'Engine bay detail': true,
+    'Clay / decon boost': true
+  };
   var selPkg = null;
   var selSize = 'sedan';
+  var selZone = '1';
   var lastFocus = null;
+
+  function travelFee(pkgName, zone) {
+    if (!pkgName) return 0;
+    if (pkgName === 'The Full Treatment' || pkgName === 'Onyx Platinum') return 0;
+    if (zone === '1') return 0;
+    if (zone === '2') {
+      if (pkgName === 'The Quick Shine' || pkgName === 'The Clean Slate') return 15;
+      return 0;
+    }
+    if (zone === '3') {
+      if (pkgName === 'The Quick Shine' || pkgName === 'The Clean Slate' || pkgName === 'The Showroom' || pkgName === 'The Refresh') return 25;
+      return 0;
+    }
+    return 0;
+  }
 
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
@@ -1086,6 +1164,17 @@ body.modal-open{overflow:hidden}
     var p = ADDON_PRICES[name] || '';
     if (!p || p.indexOf('From') === 0 || p.indexOf('+') === 0) return p;
     return '+' + p;
+  }
+
+  function shownAddonPrice(name) {
+    if (USE_FIXED_PAINT_CORRECTION && PAINT_FIXED[name]) return '+$' + PAINT_FIXED[name][selSize];
+    return addonLabel(name);
+  }
+
+  function addonAmount(el) {
+    var name = el.dataset.name;
+    if (USE_FIXED_PAINT_CORRECTION && PAINT_FIXED[name]) return PAINT_FIXED[name][selSize];
+    return parseInt(el.value, 10);
   }
 
   var wrap = document.getElementById('calc-packages');
@@ -1125,28 +1214,52 @@ body.modal-open{overflow:hidden}
     updateCalc();
   });
 
+  document.getElementById('calc-zones').addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-zone]');
+    if (!btn) return;
+    document.querySelectorAll('#calc-zones [data-zone]').forEach(function (x) {
+      x.classList.remove('active');
+      x.setAttribute('aria-pressed', 'false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-pressed', 'true');
+    selZone = btn.getAttribute('data-zone');
+    updateCalc();
+  });
+
   function updateAddonStates() {
     document.querySelectorAll('.calc-addon-label').forEach(function (label) {
       var inp = label.querySelector('input');
       var name = inp.dataset.name;
       var blocked = selPkg && INCLUDED[name] && INCLUDED[name].indexOf(selPkg.name) !== -1;
       var price = label.querySelector('.addon-price');
-      if (blocked) {
+      if (blocked && HIDE_WHEN_INCLUDED[name]) {
+        inp.checked = false;
+        inp.disabled = true;
+        label.hidden = true;
+      } else if (blocked) {
+        label.hidden = false;
         inp.checked = false;
         inp.disabled = true;
         label.classList.add('disabled');
         label.title = 'Already included in ' + selPkg.name;
         if (price) price.textContent = 'Included';
       } else {
+        label.hidden = false;
         inp.disabled = false;
         label.classList.remove('disabled');
         label.title = '';
-        if (price) price.textContent = addonLabel(name);
+        if (price) price.textContent = shownAddonPrice(name);
       }
     });
   }
 
   function prefillFormFromCalc() {
+    var zoneSel = document.getElementById('travel-zone');
+    if (zoneSel) {
+      var zopt = Array.prototype.find.call(zoneSel.options, function (o) { return o.dataset.zone === selZone; });
+      if (zopt) zoneSel.value = zopt.value;
+    }
     if (!selPkg) return;
     var pkg = document.getElementById('package');
     var opt = Array.prototype.find.call(pkg.options, function (o) { return o.dataset.package === selPkg.name; });
@@ -1160,7 +1273,7 @@ body.modal-open{overflow:hidden}
     );
     var addons = document.getElementById('addons');
     addons.value = checked.map(function (el) {
-      return el.dataset.name + ' (' + addonLabel(el.dataset.name) + ')';
+      return el.dataset.name + ' (' + shownAddonPrice(el.dataset.name) + ')';
     }).join(', ');
   }
 
@@ -1175,18 +1288,22 @@ body.modal-open{overflow:hidden}
       document.querySelectorAll('.calc-addon-label input'),
       function (el) { return el.checked && !el.disabled; }
     );
-    var addTotal = checked.reduce(function (s, el) { return s + parseInt(el.value, 10); }, 0);
-    var total = base + up + addTotal;
-    var hasFrom = checked.some(function (el) { return FROM_ADDONS.indexOf(el.dataset.name) !== -1; });
+    var addTotal = checked.reduce(function (s, el) { return s + addonAmount(el); }, 0);
+    var travel = travelFee(selPkg.name, selZone);
+    var total = base + up + addTotal + travel;
+    var hasFrom = checked.some(function (el) {
+      return FROM_ADDONS.indexOf(el.dataset.name) !== -1 && !(USE_FIXED_PAINT_CORRECTION && PAINT_FIXED[el.dataset.name]);
+    });
     totalEl.textContent = '$' + total;
     var rows = '<div class="calc-row"><span>' + esc(selPkg.name) + '</span><span>$' + base + '</span></div>';
     if (up) rows += '<div class="calc-row"><span>Size upcharge</span><span>+$' + up + '</span></div>';
     checked.forEach(function (el) {
-      var val = FROM_ADDONS.indexOf(el.dataset.name) !== -1
+      var val = (FROM_ADDONS.indexOf(el.dataset.name) !== -1 && !(USE_FIXED_PAINT_CORRECTION && PAINT_FIXED[el.dataset.name]))
         ? (ADDON_PRICES[el.dataset.name] || ('+$' + el.value))
-        : ('+$' + el.value);
+        : shownAddonPrice(el.dataset.name);
       rows += '<div class="calc-row"><span>' + esc(el.dataset.name) + '</span><span>' + esc(val) + '</span></div>';
     });
+    rows += '<div class="calc-row"><span>Travel (Zone ' + esc(selZone) + ')</span><span>' + (travel ? ('+$' + travel) : 'Free') + '</span></div>';
     rows += '<div class="calc-row total"><span>Estimated Total</span><span>$' + total + (hasFrom ? '+' : '') + '</span></div>';
     bdEl.innerHTML = rows;
     var mid = document.getElementById('midsize-note');
@@ -1203,7 +1320,7 @@ body.modal-open{overflow:hidden}
     prefillFormFromCalc();
   });
 
-  document.getElementById('package-grid').addEventListener('click', function (e) {
+  document.getElementById('package-lists').addEventListener('click', function (e) {
     var btn = e.target.closest('.pkg-book-btn');
     if (!btn) return;
     var name = btn.getAttribute('data-package');
@@ -1280,6 +1397,7 @@ body.modal-open{overflow:hidden}
     var email = document.getElementById('email').value;
     var pkg = document.getElementById('package').value;
     var vehicle = document.getElementById('vehicle').value;
+    var travelZone = document.getElementById('travel-zone').value;
     var date = document.getElementById('date').value;
     var time = document.getElementById('time').value;
     var address = document.getElementById('address').value;
@@ -1294,6 +1412,7 @@ body.modal-open{overflow:hidden}
       'Phone: ' + phone + '\n' +
       'Package: ' + pkg + '\n' +
       'Vehicle: ' + vehicle + '\n' +
+      'Travel zone: ' + travelZone + '\n' +
       'Date: ' + date + '\n' +
       'Time: ' + time + '\n' +
       'Address: ' + address + '\n' +
@@ -1316,6 +1435,7 @@ body.modal-open{overflow:hidden}
     data.set('email', email);
     data.set('package', pkg);
     data.set('vehicle', vehicle);
+    data.set('travel-zone', travelZone);
     data.set('date', date);
     data.set('time', time);
     data.set('address', address);
@@ -1409,6 +1529,46 @@ body.modal-open{overflow:hidden}
     toggle.setAttribute('aria-expanded', 'false');
     toggle.setAttribute('aria-label', 'Open menu');
   });
+
+  var platCard = document.querySelector('[data-package="Onyx Platinum"]');
+  if (platCard) {
+    var platPkg = platCard.closest('.pkg');
+    var platPrice = platPkg.querySelector('.pkg-price');
+    if (platPrice) platPrice.textContent = '$' + PLATINUM_PRICE;
+    platCard.setAttribute('data-price', '$' + PLATINUM_PRICE);
+  }
+  var platOpt = document.querySelector('#package option[data-package="Onyx Platinum"]');
+  if (platOpt) {
+    platOpt.value = 'Onyx Platinum — $' + PLATINUM_PRICE;
+    platOpt.textContent = platOpt.value;
+  }
+
+  var headlineGrid = document.getElementById('package-grid');
+  var moreGrid = document.getElementById('more-package-grid');
+  var moreBtn = document.getElementById('more-packages');
+  var cards = Array.prototype.slice.call(headlineGrid.children);
+  var head = [];
+  var rest = [];
+  cards.forEach(function (card) {
+    var name = card.querySelector('[data-package]').getAttribute('data-package');
+    if (HEADLINE_PACKAGES.indexOf(name) !== -1) head.push(card);
+    else rest.push(card);
+  });
+  head.sort(function (a, b) {
+    return HEADLINE_PACKAGES.indexOf(a.querySelector('[data-package]').getAttribute('data-package')) -
+      HEADLINE_PACKAGES.indexOf(b.querySelector('[data-package]').getAttribute('data-package'));
+  });
+  head.forEach(function (card) { headlineGrid.appendChild(card); });
+  rest.forEach(function (card) { moreGrid.appendChild(card); });
+  if (!rest.length) moreBtn.hidden = true;
+  moreBtn.addEventListener('click', function () {
+    var open = moreGrid.hidden;
+    moreGrid.hidden = !open;
+    moreBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    moreBtn.textContent = open ? 'Fewer packages' : 'More packages';
+  });
+
+  updateAddonStates();
 })();
 </script>
 </body>
