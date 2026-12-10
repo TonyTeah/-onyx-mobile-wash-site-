@@ -16,7 +16,6 @@
 <meta name="twitter:description" content="Mobile hand detailing in Orange County. Onyx Mobile Wash comes to your driveway or office. Book your detail, or call or text 714-650-5853.">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/favicon.png">
-<!-- TODO: Do not add Instagram to sameAs. The footer already links to https://instagram.com/onyxmobilewash. Leave it out of sameAs. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -34,8 +33,22 @@
   ],
   "sameAs": [
     "https://www.yelp.com/biz/onyx-mobile-wash-la-habra",
-    "https://www.google.com/maps?cid=706232198678100797"
+    "https://www.google.com/maps?cid=706232198678100797",
+    "https://www.instagram.com/onyxmobilewash/"
   ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Services",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "The Quick Shine" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "The Clean Slate" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "The Showroom" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "The Refresh" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "The Full Treatment" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Onyx Platinum" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ceramic Coating", "description": "Quote by request" } }
+    ]
+  },
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
@@ -110,7 +123,7 @@
       "name": "What services do you offer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Quick Shine, The Clean Slate, The Showroom, The Refresh, The Full Treatment, and Onyx Platinum."
+        "text": "The Quick Shine, The Clean Slate, The Showroom, The Refresh, The Full Treatment, and Onyx Platinum. Ceramic Coating — Quote by request."
       }
     },
     {
@@ -212,6 +225,8 @@ section{padding:80px 24px}
 .pkg-features li::before{content:'\2726';color:var(--gold);font-size:9px;flex-shrink:0;margin-top:3px}
 .pkg-book-btn{width:100%;margin-top:18px;padding:10px;background:rgba(201,168,76,0.1);border:1px solid var(--border-strong);color:var(--gold);border-radius:var(--radius);font-size:13px;font-weight:600;letter-spacing:0.03em;transition:all var(--transition)}
 .pkg-book-btn:hover{background:rgba(201,168,76,0.2)}
+.ceramic-note{margin-top:22px;padding:16px 18px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface-2);color:var(--text-muted);font-size:15px}
+.ceramic-note strong{color:var(--gold);font-weight:600}
 
 .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
 .process-step{text-align:center;position:relative}
@@ -554,6 +569,7 @@ body.modal-open{overflow:hidden}
         <button type="button" class="pkg-book-btn" data-package="Onyx Platinum" data-price="$260">Book Your Detail</button>
       </div>
     </div>
+    <p class="ceramic-note"><strong>Ceramic Coating</strong> — Quote by request.</p>
   </div>
 </section>
 
@@ -618,6 +634,14 @@ body.modal-open{overflow:hidden}
         <p>New to Onyx? Get $5 off your first detail — just mention it when booking. Our way of saying welcome.</p>
       </article>
     </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-inner">
+    <div class="section-label">About the owner</div>
+    <h2 class="section-h2">Meet <em>Tony</em></h2>
+    <p class="section-desc">Tony is based in La Habra and details every car himself. Every photo on this site is a real client car he detailed and photographed. The service is discreet, with no logos, and the vehicle is unmarked.</p>
   </div>
 </section>
 
@@ -934,7 +958,7 @@ body.modal-open{overflow:hidden}
       </article>
       <article class="faq-item">
         <h3>What services do you offer?</h3>
-        <p>The Quick Shine, The Clean Slate, The Showroom, The Refresh, The Full Treatment, and Onyx Platinum.</p>
+        <p>The Quick Shine, The Clean Slate, The Showroom, The Refresh, The Full Treatment, and Onyx Platinum. Ceramic Coating — Quote by request.</p>
       </article>
       <article class="faq-item">
         <h3>Is the detailing done by hand?</h3>
@@ -980,7 +1004,7 @@ body.modal-open{overflow:hidden}
         <li><a href="tel:7146505853">Call 714-650-5853</a></li>
         <li><a href="sms:7146505853">Text 714-650-5853</a></li>
         <li><a href="mailto:onyxmobilewash@proton.me">onyxmobilewash@proton.me</a></li>
-        <li><a href="https://instagram.com/onyxmobilewash" target="_blank" rel="noopener noreferrer">@onyxmobilewash</a></li>
+        <li><a href="https://www.instagram.com/onyxmobilewash/" target="_blank" rel="noopener noreferrer">@onyxmobilewash</a></li>
         <li style="color:var(--text-muted);font-size:13px">Orange County, CA</li>
       </ul>
     </div>
