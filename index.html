@@ -285,6 +285,14 @@ section{padding:80px 24px}
 .photo-grid.single{grid-template-columns:1fr}
 .photo-slot{margin:0}
 .photo-placeholder{min-height:148px;background:#111;border:1px dashed rgba(201,168,76,0.4);border-radius:8px;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;color:var(--text-muted);font-size:13px;line-height:1.45}
+.gallery-group{margin-bottom:28px;max-width:100%}
+.gallery-group h3{font-family:'Cinzel',serif;font-size:18px;color:var(--gold);margin-bottom:12px}
+.ba-slider{position:relative;max-width:100%;overflow:hidden;border-radius:var(--radius);background:#111}
+.ba-slider img{display:block;width:100%;height:auto}
+.ba-slider .ba-after{position:absolute;inset:0 auto 0 0;overflow:hidden;width:50%}
+.ba-slider .ba-after img{width:100%;max-width:none;height:100%;object-fit:cover}
+.ba-range{display:block;width:100%;max-width:100%;margin-top:10px}
+#gallery[hidden]{display:none}
 .photo-slot figcaption{font-size:12px;color:var(--text-muted);margin-top:6px;line-height:1.4}
 .review-text{font-size:14px;color:var(--text-muted);line-height:1.75;margin-bottom:16px;font-style:italic}
 .faq-list{display:grid;gap:12px}
@@ -882,11 +890,19 @@ body.modal-open{overflow:hidden}
   </div>
 </section>
 
+<section id="gallery" hidden>
+  <div class="section-inner">
+    <div class="section-label">Gallery</div>
+    <h2 class="section-h2">Client <em>Cars</em></h2>
+    <div id="gallery-groups"></div>
+  </div>
+</section>
+
 <section id="reviews">
   <div class="section-inner">
     <div class="section-label">What Customers Say</div>
     <h2 class="section-h2">Real <em>Reviews</em></h2>
-    <p class="section-desc" style="margin-bottom:36px">Serving Orange County one driveway at a time. Real client cars detailed by Onyx. The five photos are temporarily unavailable.</p>
+    <p class="section-desc" style="margin-bottom:36px">Serving Orange County one driveway at a time. Real client cars detailed by Onyx.</p>
     <div class="reviews-grid">
       <div class="review-card">
         <div class="review-stars" aria-label="5 stars">
@@ -897,16 +913,6 @@ body.modal-open{overflow:hidden}
           <svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
         </div>
         <span class="review-source-badge">Yelp &amp; Google</span>
-        <div class="photo-grid">
-          <figure class="photo-slot">
-            <div class="photo-placeholder" role="img" aria-label="White Honda detailing result. Photo temporarily unavailable.">Photo coming back soon</div>
-            <figcaption>White Honda. Real client car detailed by Onyx.</figcaption>
-          </figure>
-          <figure class="photo-slot">
-            <div class="photo-placeholder" role="img" aria-label="Interior detailing result. Photo temporarily unavailable.">Photo coming back soon</div>
-            <figcaption>Interior. Real client car detailed by Onyx.</figcaption>
-          </figure>
-        </div>
         <p class="review-text">"Wow! I have never seen my vehicle this clean before. I booked The Refresh and it was honestly a very decent price for all the work that was done on the vehicle. The job was done very professionally, and I will be definitely booking again!"</p>
         <div class="reviewer">
           <div class="reviewer-avatar" style="background:rgba(210,63,50,0.15);color:#e57373" aria-hidden="true">C</div>
@@ -925,12 +931,6 @@ body.modal-open{overflow:hidden}
           <svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
         </div>
         <span class="review-source-badge">Google</span>
-        <div class="photo-grid single">
-          <figure class="photo-slot">
-            <div class="photo-placeholder" role="img" aria-label="Red Mazda detailing result. Photo temporarily unavailable.">Photo coming back soon</div>
-            <figcaption>Red Mazda. Real client car detailed by Onyx.</figcaption>
-          </figure>
-        </div>
         <p class="review-text">"They did a great job cleaning my car. It looks almost new!"</p>
         <div class="reviewer">
           <div class="reviewer-avatar" style="background:rgba(66,133,244,0.15);color:#6aabf7" aria-hidden="true">N</div>
@@ -949,16 +949,6 @@ body.modal-open{overflow:hidden}
           <svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
         </div>
         <span class="review-source-badge">Google</span>
-        <div class="photo-grid">
-          <figure class="photo-slot">
-            <div class="photo-placeholder" role="img" aria-label="Black Chevrolet detailing result. Photo temporarily unavailable.">Photo coming back soon</div>
-            <figcaption>Black Chevrolet. Real client car detailed by Onyx.</figcaption>
-          </figure>
-          <figure class="photo-slot">
-            <div class="photo-placeholder" role="img" aria-label="Interior detailing result. Photo temporarily unavailable.">Photo coming back soon</div>
-            <figcaption>Interior. Real client car detailed by Onyx.</figcaption>
-          </figure>
-        </div>
         <p class="review-text">"Extremely great job on the wash! I appreciate Tony for being very professional. Left the truck spotless. Will definitely book again!"</p>
         <div class="reviewer">
           <div class="reviewer-avatar" style="background:rgba(201,168,76,0.15);color:var(--gold)" aria-hidden="true">J</div>
@@ -1315,6 +1305,102 @@ body.modal-open{overflow:hidden}
 
   window.updateCalc = updateCalc;
   window.prefillFormFromCalc = prefillFormFromCalc;
+
+  window.bookThisPackage = function (name) {
+    var calcBtn = Array.prototype.find.call(document.querySelectorAll('.calc-pkg-btn'), function (b) {
+      return b.textContent.indexOf(name) !== -1;
+    });
+    if (calcBtn) calcBtn.click();
+    var calc = document.getElementById('calculator');
+    if (calc) calc.scrollIntoView({behavior:'smooth'});
+  };
+
+  // Restored files only. A card is shown only when markup, filename, or alt names the package.
+  // A slider is shown only when both a before photo and an after photo are labeled.
+  var GALLERY = [];
+
+  function renderGallery() {
+    var root = document.getElementById('gallery');
+    var wrap = document.getElementById('gallery-groups');
+    if (!root || !wrap) return;
+    wrap.innerHTML = '';
+    var shown = 0;
+    GALLERY.forEach(function (group, index) {
+      if (!group.package) return;
+      var hasPair = group.before && group.after;
+      var hasPhoto = group.photo;
+      if (!hasPair && !hasPhoto) return;
+      var block = document.createElement('div');
+      block.className = 'gallery-group';
+      var title = document.createElement('h3');
+      title.textContent = group.package;
+      block.appendChild(title);
+      if (hasPair) {
+        var slider = document.createElement('div');
+        slider.className = 'ba-slider';
+        var before = document.createElement('img');
+        before.src = group.before.src;
+        before.alt = group.before.alt;
+        before.width = group.before.width;
+        before.height = group.before.height;
+        before.loading = 'lazy';
+        var afterWrap = document.createElement('div');
+        afterWrap.className = 'ba-after';
+        var after = document.createElement('img');
+        after.src = group.after.src;
+        after.alt = group.after.alt;
+        after.width = group.after.width;
+        after.height = group.after.height;
+        after.loading = 'lazy';
+        afterWrap.appendChild(after);
+        var label = document.createElement('label');
+        label.className = 'sr-only';
+        label.setAttribute('for', 'ba-range-' + index);
+        label.textContent = 'Show more of the before or after photo';
+        var range = document.createElement('input');
+        range.type = 'range';
+        range.className = 'ba-range';
+        range.id = 'ba-range-' + index;
+        range.min = '0';
+        range.max = '100';
+        range.value = '50';
+        function moveSlider() {
+          afterWrap.style.width = range.value + '%';
+          after.style.width = slider.clientWidth + 'px';
+          after.style.maxWidth = 'none';
+          after.style.height = before.clientHeight + 'px';
+          after.style.objectFit = 'cover';
+        }
+        range.addEventListener('input', moveSlider);
+        window.addEventListener('resize', moveSlider);
+        slider.appendChild(before);
+        slider.appendChild(afterWrap);
+        slider.appendChild(label);
+        slider.appendChild(range);
+        block.appendChild(slider);
+      } else if (hasPhoto) {
+        var img = document.createElement('img');
+        img.src = group.photo.src;
+        img.alt = group.photo.alt;
+        img.width = group.photo.width;
+        img.height = group.photo.height;
+        img.loading = 'lazy';
+        img.style.maxWidth = '100%';
+        img.style.height = 'auto';
+        block.appendChild(img);
+      }
+      var book = document.createElement('button');
+      book.type = 'button';
+      book.className = 'pkg-book-btn';
+      book.textContent = 'Book this package';
+      book.addEventListener('click', function () { window.bookThisPackage(group.package); });
+      block.appendChild(book);
+      wrap.appendChild(block);
+      shown += 1;
+    });
+    root.hidden = shown === 0;
+  }
+  renderGallery();
 
   document.getElementById('calc-book').addEventListener('click', function () {
     prefillFormFromCalc();
