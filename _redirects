@@ -1,6 +1,7 @@
-# Retired CRM URLs must 404. Keep these above the catch-all.
+# Retired CRM URLs must 404. Kept from the removal of the public CRM page.
 /onyx-crm-v3.html  /404.html  404
 /onyx-crm-v3       /404.html  404
 
-# Force all routes to index.html (single-page site)
-/*    /index.html   200
+# Do not send every other path to the homepage with status 200.
+# /llms.txt is a real file and must not be rewritten.
+# Netlify serves /404.html with a real 404 when nothing else matches.
