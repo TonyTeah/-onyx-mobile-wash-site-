@@ -10,7 +10,9 @@
     .card{max-width:640px;width:100%;background:#181818;border:1px solid rgba(201,168,76,.25);border-radius:16px;padding:36px;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.35)}
     h1{color:#c9a84c;margin:0 0 12px;font-size:32px}
     p{color:#b8b2a4;line-height:1.7;margin:10px 0}
-    a{display:inline-block;margin-top:18px;padding:12px 20px;border-radius:10px;background:linear-gradient(135deg,#c9a84c,#e8c96a);color:#1a1000;text-decoration:none;font-weight:700}
+    a{display:inline-block;margin-top:18px;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:700}
+    .home{background:linear-gradient(135deg,#c9a84c,#e8c96a);color:#1a1000}
+    .review{border:1px solid rgba(201,168,76,.45);color:#c9a84c;background:transparent}
   </style>
 </head>
 <body>
@@ -18,7 +20,13 @@
     <h1>Onyx Mobile Wash</h1>
     <p>Thanks for booking with Onyx Mobile Wash.</p>
     <p>Replies same evening.</p>
-    <a href="/">Back to Home</a>
+    <a id="google-review" class="review" href="#">Loved your detail? Leave us a Google review</a>
+    <a class="home" href="/">Back to Home</a>
+    <script>
+      // Placeholder. Swap GOOGLE_REVIEW_URL for the direct Google review link when it is ready.
+      var GOOGLE_REVIEW_URL = "https://www.google.com/maps?cid=706232198678100797";
+      document.getElementById("google-review").href = GOOGLE_REVIEW_URL;
+    </script>
   </div>
 </body>
 </html>
