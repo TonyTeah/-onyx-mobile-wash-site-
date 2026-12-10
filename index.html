@@ -16,7 +16,6 @@
 <meta name="twitter:description" content="Mobile hand detailing in Orange County. Onyx Mobile Wash comes to your driveway or office. Book your detail, or call or text 714-650-5853.">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/favicon.png">
-<!-- TODO: Do not add Instagram to sameAs. The footer already links to https://instagram.com/onyxmobilewash. Leave it out of sameAs. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -27,12 +26,42 @@
   "email": "onyxmobilewash@proton.me",
   "logo": "https://onyxmobilewash.com/favicon.png",
   "areaServed": [
+    { "@type": "AdministrativeArea", "name": "Orange County" },
     { "@type": "City", "name": "La Habra" },
-    { "@type": "AdministrativeArea", "name": "Orange County" }
+    { "@type": "City", "name": "Whittier" },
+    { "@type": "City", "name": "Gardena" }
   ],
   "sameAs": [
     "https://www.yelp.com/biz/onyx-mobile-wash-la-habra",
-    "https://www.google.com/maps?cid=706232198678100797"
+    "https://www.google.com/maps?cid=706232198678100797",
+    "https://www.instagram.com/onyxmobilewash/"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Services",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "The Quick Shine" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "The Clean Slate" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "The Showroom" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "The Refresh" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "The Full Treatment" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Onyx Platinum" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ceramic Coating", "description": "Quote by request" } }
+    ]
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "18:00",
+      "closes": "20:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday", "Sunday"],
+      "opens": "07:00",
+      "closes": "17:00"
+    }
   ]
 }
 </script>
@@ -54,7 +83,15 @@
       "name": "What areas do you serve?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We serve all of Orange County and surrounding areas."
+        "text": "We serve all of Orange County, plus La Habra, Whittier, and Gardena."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are your hours?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Monday through Friday, 6 PM–8 PM. Saturday, 7 AM–5 PM. Sunday, 7 AM–5 PM."
       }
     },
     {
@@ -83,18 +120,10 @@
     },
     {
       "@type": "Question",
-      "name": "Do you use loud equipment?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We work quietly at your location. No loud equipment, no disruption to your day."
-      }
-    },
-    {
-      "@type": "Question",
       "name": "What services do you offer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Quick Shine, The Clean Slate, The Showroom, The Refresh, The Full Treatment, and Onyx Platinum."
+        "text": "The Quick Shine, The Clean Slate, The Showroom, The Refresh, The Full Treatment, and Onyx Platinum. Ceramic Coating — Quote by request."
       }
     },
     {
@@ -201,6 +230,8 @@ section{padding:80px 24px}
 .travel-zones h3{font-family:'Cinzel',serif;font-size:18px;color:var(--gold);margin-bottom:10px}
 .travel-zones ul{margin:0;padding-left:18px;color:var(--text-muted);font-size:14px;line-height:1.6}
 #more-package-grid{margin-top:16px}
+.ceramic-note{margin-top:22px;padding:16px 18px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface-2);color:var(--text-muted);font-size:15px}
+.ceramic-note strong{color:var(--gold);font-weight:600}
 
 .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
 .process-step{text-align:center;position:relative}
@@ -549,6 +580,7 @@ body.modal-open{overflow:hidden}
     <button type="button" class="more-packages" id="more-packages" aria-expanded="false" aria-controls="more-package-grid">More packages</button>
     <div class="packages-grid" id="more-package-grid" hidden></div>
     </div>
+    <p class="ceramic-note"><strong>Ceramic Coating</strong> — Quote by request.</p>
     <div id="travel-zones" class="travel-zones">
       <h3>Travel</h3>
       <ul>
@@ -580,7 +612,7 @@ body.modal-open{overflow:hidden}
       <div class="process-step">
         <div class="process-num">03</div>
         <div class="process-title">Discreet &amp; Professional</div>
-        <div class="process-desc">We work quietly at your location. No loud equipment, no disruption to your day.</div>
+        <div class="process-desc">We work quietly at your location.</div>
       </div>
       <div class="process-step">
         <div class="process-num">04</div>
@@ -599,11 +631,11 @@ body.modal-open{overflow:hidden}
     <div class="why-grid">
       <article class="why-card">
         <h3>We Come To You</h3>
-        <p>Your driveway, office, or anywhere in Orange County. No drop-off, no waiting — we show up to you.</p>
+        <p>Your driveway, office, or anywhere in Orange County, La Habra, Whittier, and Gardena. No drop-off, no waiting — we show up to you.</p>
       </article>
       <article class="why-card">
         <h3>Discreet Service</h3>
-        <p>We work quietly and efficiently. No loud equipment, no disruption. You won't even know we were there — except for the shine.</p>
+        <p>We work quietly and efficiently. You won't even know we were there — except for the shine.</p>
       </article>
       <article class="why-card">
         <h3>Hand Detailing Only</h3>
@@ -622,6 +654,14 @@ body.modal-open{overflow:hidden}
         <p>New to Onyx? Get $5 off your first detail — just mention it when booking. Our way of saying welcome.</p>
       </article>
     </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-inner">
+    <div class="section-label">About the owner</div>
+    <h2 class="section-h2">Meet <em>Tony</em></h2>
+    <p class="section-desc">Tony is based in La Habra and details every car himself. Every photo on this site is a real client car. The service is discreet, with no logos.</p>
   </div>
 </section>
 
@@ -726,8 +766,8 @@ body.modal-open{overflow:hidden}
         <h2 class="section-h2" style="margin-bottom:16px">Schedule <em>Online</em></h2>
         <p>Fill out the form. Replies same evening. Prefer to talk? Call or text us directly.</p>
         <ul class="info-bullets">
-          <li><span class="icon" aria-hidden="true">&#128205;</span>We serve all of Orange County</li>
-          <li><span class="icon" aria-hidden="true">&#128197;</span>Flexible scheduling — including weekends</li>
+          <li><span class="icon" aria-hidden="true">&#128205;</span>We serve all of Orange County, plus La Habra, Whittier, and Gardena.</li>
+          <li><span class="icon" aria-hidden="true">&#128197;</span>Monday through Friday, 6 PM–8 PM. Saturday, 7 AM–5 PM. Sunday, 7 AM–5 PM.</li>
           <li><span class="icon" aria-hidden="true">&#128179;</span>Cash, Venmo, or Zelle accepted</li>
           <li><span class="icon" aria-hidden="true">&#127873;</span>$5 off your first service — mention when booking</li>
           <li><span class="icon" aria-hidden="true">&#128172;</span>Or just text: <strong style="color:var(--gold)">714-650-5853</strong></li>
@@ -803,12 +843,12 @@ body.modal-open{overflow:hidden}
                   <label class="form-label" for="time">Preferred time</label>
                   <select class="form-select form-input" id="time" name="time" required>
                     <option value="">Select time</option>
-                    <option value="7:00 AM – 9:00 AM">7:00 AM – 9:00 AM</option>
-                    <option value="9:00 AM – 11:00 AM">9:00 AM – 11:00 AM</option>
-                    <option value="11:00 AM – 1:00 PM">11:00 AM – 1:00 PM</option>
-                    <option value="1:00 PM – 3:00 PM">1:00 PM – 3:00 PM</option>
-                    <option value="3:00 PM – 5:00 PM">3:00 PM – 5:00 PM</option>
-                    <option value="5:00 PM – 7:00 PM">5:00 PM – 7:00 PM</option>
+                    <option value="Mon–Fri, 6:00 PM – 8:00 PM">Mon–Fri, 6:00 PM – 8:00 PM</option>
+                    <option value="Saturday or Sunday, 7:00 AM – 9:00 AM">Saturday or Sunday, 7:00 AM – 9:00 AM</option>
+                    <option value="Saturday or Sunday, 9:00 AM – 11:00 AM">Saturday or Sunday, 9:00 AM – 11:00 AM</option>
+                    <option value="Saturday or Sunday, 11:00 AM – 1:00 PM">Saturday or Sunday, 11:00 AM – 1:00 PM</option>
+                    <option value="Saturday or Sunday, 1:00 PM – 3:00 PM">Saturday or Sunday, 1:00 PM – 3:00 PM</option>
+                    <option value="Saturday or Sunday, 3:00 PM – 5:00 PM">Saturday or Sunday, 3:00 PM – 5:00 PM</option>
                   </select>
                 </div>
               </div>
@@ -943,7 +983,11 @@ body.modal-open{overflow:hidden}
       </article>
       <article class="faq-item">
         <h3>What areas do you serve?</h3>
-        <p>We serve all of Orange County and surrounding areas.</p>
+        <p>We serve all of Orange County, plus La Habra, Whittier, and Gardena.</p>
+      </article>
+      <article class="faq-item">
+        <h3>What are your hours?</h3>
+        <p>Monday through Friday, 6 PM–8 PM. Saturday, 7 AM–5 PM. Sunday, 7 AM–5 PM.</p>
       </article>
       <article class="faq-item">
         <h3>How do I book?</h3>
@@ -958,12 +1002,8 @@ body.modal-open{overflow:hidden}
         <p>Replies same evening.</p>
       </article>
       <article class="faq-item">
-        <h3>Do you use loud equipment?</h3>
-        <p>We work quietly at your location. No loud equipment, no disruption to your day.</p>
-      </article>
-      <article class="faq-item">
         <h3>What services do you offer?</h3>
-        <p>The Quick Shine, The Clean Slate, The Showroom, The Refresh, The Full Treatment, and Onyx Platinum.</p>
+        <p>The Quick Shine, The Clean Slate, The Showroom, The Refresh, The Full Treatment, and Onyx Platinum. Ceramic Coating — Quote by request.</p>
       </article>
       <article class="faq-item">
         <h3>Is the detailing done by hand?</h3>
@@ -1001,6 +1041,10 @@ body.modal-open{overflow:hidden}
         <li><a href="#how-it-works">How It Works</a></li>
         <li><a href="#reviews">Reviews</a></li>
         <li><a href="#book">Book Your Detail</a></li>
+        <li><a href="/la-habra">La Habra</a></li>
+        <li><a href="/whittier">Whittier</a></li>
+        <li><a href="/gardena">Gardena</a></li>
+        <li><a href="/orange-county">Orange County</a></li>
       </ul>
     </div>
     <div>
@@ -1009,14 +1053,16 @@ body.modal-open{overflow:hidden}
         <li><a href="tel:7146505853">Call 714-650-5853</a></li>
         <li><a href="sms:7146505853">Text 714-650-5853</a></li>
         <li><a href="mailto:onyxmobilewash@proton.me">onyxmobilewash@proton.me</a></li>
-        <li><a href="https://instagram.com/onyxmobilewash" target="_blank" rel="noopener noreferrer">@onyxmobilewash</a></li>
+        <li><a href="https://www.instagram.com/onyxmobilewash/" target="_blank" rel="noopener noreferrer">@onyxmobilewash</a></li>
+        <li><a href="https://www.yelp.com/biz/onyx-mobile-wash-la-habra" target="_blank" rel="noopener noreferrer">Find us on Yelp</a></li>
         <li style="color:var(--text-muted);font-size:13px">Orange County, CA</li>
       </ul>
     </div>
   </div>
   <div class="footer-bottom">
     <p>© 2026 Onyx Mobile Wash · All Rights Reserved</p>
-    <p>Serving Orange County &amp; Surrounding Areas</p>
+    <p>Monday through Friday, 6 PM–8 PM. Saturday, 7 AM–5 PM. Sunday, 7 AM–5 PM.</p>
+    <p>Serving all of Orange County, plus La Habra, Whittier, and Gardena.</p>
   </div>
 </footer>
 

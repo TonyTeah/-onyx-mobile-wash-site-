@@ -2,6 +2,12 @@
 /onyx-crm-v3.html  /404.html  404
 /onyx-crm-v3       /404.html  404
 
+# City pages. These must stay above any catch-all so they are not sent to the homepage or a 404.
+/la-habra       /la-habra.html       200
+/whittier       /whittier.html       200
+/gardena        /gardena.html        200
+/orange-county  /orange-county.html  200
+
 # Do not send every other path to the homepage with status 200.
 # /llms.txt is a real file and must not be rewritten.
 # Netlify serves /404.html with a real 404 when nothing else matches.
