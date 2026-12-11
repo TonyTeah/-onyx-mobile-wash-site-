@@ -280,6 +280,9 @@ section{padding:80px 24px}
 .form-error{display:block;min-height:0;margin-top:6px;font-size:13px;line-height:1.4;color:#e7b2a8}
 .form-input[aria-invalid="true"],.form-select[aria-invalid="true"],.form-textarea[aria-invalid="true"]{border-color:#c47a6a}
 .pkg-note{font-size:12px;color:var(--text-muted);margin-top:8px;line-height:1.45}
+.pkg-photo,.about-photo{display:block;width:100%;object-fit:cover;border-radius:8px}
+.pkg-photo{height:140px;margin:0 0 12px}
+.about-photo{height:220px;margin:0 0 14px}
 .honeypot{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
 
 .success-msg{display:none;text-align:center;padding:32px 20px;background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-lg)}
@@ -452,13 +455,16 @@ body.modal-open{overflow:hidden}
   .calc-sizes{grid-template-columns:1fr}
   #more-package-grid[hidden]{display:none !important}
   .why-onyx .section-label,.why-onyx .section-h2,.why-onyx .section-desc{text-align:left}
-  section{padding:20px 16px}
-  .hero{padding:64px 16px 16px;gap:20px}
+  section{padding:8px 16px}
+  .hero{padding:40px 16px 8px;gap:12px}
+  .pkg-photo{height:72px;margin-bottom:8px}
+  .about-photo{height:80px;margin-bottom:8px}
+  .faq-item{padding:10px 12px}
   .review-source-badge,.addon-note,.calc-paynote,.calc-optional,.pkg-suv-note,.reviewer-loc,.calc-size-btn .size-note{font-size:13px}
   #package-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px}
   #package-grid .pkg{flex:0 0 86%;scroll-snap-align:start}
   #gallery .gallery-photos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:4px}
-  #gallery .gallery-photos figure{flex:0 0 80%;scroll-snap-align:start}
+  #gallery .gallery-photos figure{flex:0 0 72%;scroll-snap-align:start}
   #gallery .gallery-photos img{width:100%;aspect-ratio:1;object-fit:cover;height:auto;max-height:none}
   .gallery-dots{display:flex;justify-content:center;gap:8px;margin:8px 0 4px}
   .gallery-dot{width:44px;height:44px;border-radius:50%;background:transparent;padding:0;position:relative}
@@ -570,6 +576,7 @@ body.modal-open{overflow:hidden}
           <li>Exterior window clean</li>
           <li>Microfiber hand dry</li>
         </ul>
+        <img class="pkg-photo" src="/images/jobs/camry-foam-wash-480.webp" srcset="/images/jobs/camry-foam-wash-480.webp 480w, /images/jobs/camry-foam-wash.webp 1200w" sizes="(max-width: 700px) 80vw, 280px" width="1200" height="900" alt="White Toyota Camry covered in foam during an exterior wash" loading="lazy">
         <button type="button" class="pkg-book-btn" data-package="The Quick Shine" data-price="$45">Book Your Detail</button>
       </div>
       <div class="pkg featured">
@@ -599,6 +606,7 @@ body.modal-open{overflow:hidden}
           <li>Spray wax protection</li>
           <li>Trim shine</li>
         </ul>
+        <img class="pkg-photo" src="/images/jobs/sonata-nline-480.webp" srcset="/images/jobs/sonata-nline-480.webp 480w, /images/jobs/sonata-nline.webp 1200w" sizes="(max-width: 700px) 80vw, 280px" width="1200" height="900" alt="Gray Hyundai Sonata N Line, washed and parked" loading="lazy">
         <button type="button" class="pkg-book-btn" data-package="The Showroom" data-price="$100">Book Your Detail</button>
       </div>
       <div class="pkg featured">
@@ -628,6 +636,7 @@ body.modal-open{overflow:hidden}
           <li>Engine bay clean</li>
           <li>Carnauba wax</li>
         </ul>
+        <img class="pkg-photo" src="/images/jobs/silverado-white-480.webp" srcset="/images/jobs/silverado-white-480.webp 480w, /images/jobs/silverado-white.webp 1200w" sizes="(max-width: 700px) 80vw, 280px" width="1200" height="900" alt="White Chevrolet Silverado truck, washed and parked" loading="lazy">
         <button type="button" class="pkg-book-btn" data-package="The Full Treatment" data-price="$180">Book Your Detail</button>
       </div>
       <div class="pkg featured">
@@ -643,6 +652,7 @@ body.modal-open{overflow:hidden}
           <li>Metal polish</li>
           <li>Onyx final touch</li>
         </ul>
+        <img class="pkg-photo" src="/images/jobs/mercedes-cla-480.webp" srcset="/images/jobs/mercedes-cla-480.webp 480w, /images/jobs/mercedes-cla.webp 1200w" sizes="(max-width: 700px) 80vw, 280px" width="1200" height="900" alt="White Mercedes-Benz CLA sedan, washed and parked" loading="lazy">
         <button type="button" class="pkg-book-btn" data-package="Onyx Platinum" data-price="$295">Book Your Detail</button>
       </div>
     </div>
@@ -679,12 +689,27 @@ body.modal-open{overflow:hidden}
           <figure>
             <img src="/images/cindy-accord-rear.webp" srcset="/images/cindy-accord-rear-800.webp 472w, /images/cindy-accord-rear.webp 590w" sizes="(max-width: 700px) 100vw, 320px" width="590" height="1000" alt="White Honda Accord rear after The Refresh" loading="lazy">
           </figure>
+          <figure>
+            <img src="/images/jobs/kia-soul-driveway-480.webp" srcset="/images/jobs/kia-soul-driveway-480.webp 480w, /images/jobs/kia-soul-driveway.webp 1200w" sizes="(max-width: 700px) 80vw, 320px" width="1200" height="900" alt="Gray Kia Soul in a driveway with the doors open and floor mats out" loading="lazy">
+          </figure>
         </div>
         <button type="button" class="pkg-book-btn" id="book-refresh">Book this package</button>
       </div>
       <div class="gallery-group">
         <h3>Recent work</h3>
         <div class="gallery-photos">
+          <figure>
+            <img src="/images/jobs/camry-foam-wash-480.webp" srcset="/images/jobs/camry-foam-wash-480.webp 480w, /images/jobs/camry-foam-wash.webp 1200w" sizes="(max-width: 700px) 80vw, 320px" width="1200" height="900" alt="White Toyota Camry covered in foam during an exterior wash" loading="lazy">
+          </figure>
+          <figure>
+            <img src="/images/jobs/mercedes-cla-480.webp" srcset="/images/jobs/mercedes-cla-480.webp 480w, /images/jobs/mercedes-cla.webp 1200w" sizes="(max-width: 700px) 80vw, 320px" width="1200" height="900" alt="White Mercedes-Benz CLA sedan, washed and parked" loading="lazy">
+          </figure>
+          <figure>
+            <img src="/images/jobs/sonata-nline-480.webp" srcset="/images/jobs/sonata-nline-480.webp 480w, /images/jobs/sonata-nline.webp 1200w" sizes="(max-width: 700px) 80vw, 320px" width="1200" height="900" alt="Gray Hyundai Sonata N Line, washed and parked" loading="lazy">
+          </figure>
+          <figure>
+            <img src="/images/jobs/silverado-white-480.webp" srcset="/images/jobs/silverado-white-480.webp 480w, /images/jobs/silverado-white.webp 1200w" sizes="(max-width: 700px) 80vw, 320px" width="1200" height="900" alt="White Chevrolet Silverado truck, washed and parked" loading="lazy">
+          </figure>
           <figure>
             <img src="/images/ford-mustang.webp" srcset="/images/ford-mustang-800.webp 572w, /images/ford-mustang.webp 715w" sizes="(max-width: 700px) 100vw, 320px" width="715" height="1000" alt="Gray Ford Mustang exterior" loading="lazy">
           </figure>
@@ -1352,7 +1377,8 @@ body.modal-open{overflow:hidden}
   <div class="section-inner">
     <div class="section-label">About the owner</div>
     <h2 class="section-h2">Meet <em>Tony</em></h2>
-    <p class="section-desc">Tony is based in La Habra and details every car himself. Every photo on this site is a real client car. The service is discreet, with no logos.</p>
+    <img class="about-photo" src="/images/jobs/garage-crew-480.webp" srcset="/images/jobs/garage-crew-480.webp 480w, /images/jobs/garage-crew.webp 1200w" sizes="(max-width: 700px) 100vw, 640px" width="1200" height="900" alt="A crew member wiping a car in a parking garage, with floor mats laid out" loading="lazy">
+    <p class="section-desc">Tony is based in La Habra. He leads a small crew and still works on the cars himself. Every photo on this site is a real client car. The service is discreet, with no logos.</p>
   </div>
 </section>
 
