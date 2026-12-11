@@ -11,7 +11,13 @@
 <meta property="og:title" content="Onyx Mobile Wash — Premium Mobile Detailing, Orange County">
 <meta property="og:description" content="Mobile hand detailing in Orange County. Onyx Mobile Wash comes to your driveway or office. Book your detail, or call or text 714-650-5853.">
 <meta property="og:url" content="https://onyxmobilewash.com/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://onyxmobilewash.com/images/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ONYX MOBILE WASH">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://onyxmobilewash.com/images/og-share.jpg">
+<meta name="twitter:image:alt" content="ONYX MOBILE WASH">
 <meta name="twitter:title" content="Onyx Mobile Wash — Premium Mobile Detailing, Orange County">
 <meta name="twitter:description" content="Mobile hand detailing in Orange County. Onyx Mobile Wash comes to your driveway or office. Book your detail, or call or text 714-650-5853.">
 <link rel="icon" href="/favicon.png" type="image/png">
@@ -29,8 +35,11 @@
     { "@type": "AdministrativeArea", "name": "Orange County" },
     { "@type": "City", "name": "La Habra" },
     { "@type": "City", "name": "Whittier" },
-    { "@type": "City", "name": "Gardena" }
+    { "@type": "City", "name": "Gardena" },
+    { "@type": "City", "name": "Pico Rivera" }
   ],
+  "image": "https://onyxmobilewash.com/images/og-share.jpg",
+  "priceRange": "$45-$295",
   "sameAs": [
     "https://www.yelp.com/biz/onyx-mobile-wash-la-habra",
     "https://www.google.com/maps?cid=706232198678100797",
@@ -40,12 +49,12 @@
     "@type": "OfferCatalog",
     "name": "Services",
     "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "The Quick Shine" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "The Clean Slate" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "The Showroom" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "The Refresh" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "The Full Treatment" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Onyx Platinum" } },
+      { "@type": "Offer", "price": "45", "priceCurrency": "USD", "itemOffered": { "@type": "Service", "name": "The Quick Shine", "description": "Exterior hand wash. Wheel and tire clean. Tire shine. Exterior window clean. Microfiber hand dry. Sedan price $45." } },
+      { "@type": "Offer", "price": "70", "priceCurrency": "USD", "itemOffered": { "@type": "Service", "name": "The Clean Slate", "description": "Exterior hand wash. Wheel and tire clean. Foam bath. Interior vacuum. Air freshener. Sedan price $70." } },
+      { "@type": "Offer", "price": "100", "priceCurrency": "USD", "itemOffered": { "@type": "Service", "name": "The Showroom", "description": "Everything in Clean Slate, plus clay bar treatment, paint decontamination, spray wax protection, and trim shine. Sedan price $100." } },
+      { "@type": "Offer", "price": "130", "priceCurrency": "USD", "itemOffered": { "@type": "Service", "name": "The Refresh", "description": "Everything in Showroom, plus shampoo mats, dashboard and vents wipe, and door panel clean. Seat shampoo is $45 extra. Sedan price $130." } },
+      { "@type": "Offer", "price": "180", "priceCurrency": "USD", "itemOffered": { "@type": "Service", "name": "The Full Treatment", "description": "Everything in The Refresh, plus deep interior extraction, leather conditioning, engine bay clean, and carnauba wax. Sedan price $180." } },
+      { "@type": "Offer", "price": "295", "priceCurrency": "USD", "itemOffered": { "@type": "Service", "name": "Onyx Platinum", "description": "Everything in Full Treatment, plus headlight restoration, light scratch touch-up (by hand), metal polish, and Onyx final touch. Sedan price $295." } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ceramic Coating", "description": "Quote by request" } }
     ]
   },
@@ -83,7 +92,7 @@
       "name": "What areas do you serve?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We serve all of Orange County, plus La Habra, Whittier, and Gardena."
+        "text": "We serve all of Orange County, plus La Habra, Whittier, Gardena, and Pico Rivera."
       }
     },
     {
@@ -296,7 +305,7 @@ section{padding:80px 24px}
 .reviews-more[open] summary{margin-bottom:20px}
 .review-stars{display:flex;gap:3px;margin-bottom:14px}
 .review-star{width:14px;height:14px;fill:var(--gold)}
-.review-source-badge{display:inline-block;font-size:11px;letter-spacing:0.06em;text-transform:uppercase;color:var(--text-muted);border:1px solid var(--border);border-radius:999px;padding:3px 8px;margin-bottom:12px}
+.review-source-badge{display:inline-block;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:var(--text-muted);border:1px solid var(--border);border-radius:999px;padding:4px 8px;margin-bottom:12px}
 .photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}
 .photo-grid.single{grid-template-columns:1fr}
 .photo-slot{margin:0}
@@ -347,7 +356,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:48px
 .footer-tagline{font-size:13px;color:var(--text-muted);line-height:1.6;max-width:28ch}
 .footer-h{font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-faint);margin-bottom:14px}
 .footer-links{list-style:none;display:flex;flex-direction:column;gap:8px}
-.footer-links a{color:var(--text-muted);text-decoration:none;font-size:13px;transition:color var(--transition)}
+.footer-links a{color:var(--text-muted);text-decoration:none;font-size:13px;transition:color var(--transition);display:flex;align-items:center;min-height:44px;padding:8px 0}
 .footer-links a:hover{color:var(--gold)}
 .footer-bottom{max-width:1120px;margin:0 auto;border-top:1px solid var(--border);padding-top:20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
 .footer-bottom p{font-size:12px;color:var(--text-faint)}
@@ -380,7 +389,7 @@ body.modal-open{overflow:hidden}
 .calc-kicker{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--text-muted);margin-bottom:8px}
 .calc-total{font-family:Cinzel,serif;font-size:52px;font-weight:700;color:var(--gold);line-height:1;margin-bottom:20px}
 .calc-breakdown{display:grid;gap:8px;margin-bottom:20px;border-top:1px solid rgba(201,168,76,0.15);padding-top:16px}
-.calc-paynote{font-size:11px;color:var(--text-faint);text-align:center}
+.calc-paynote{font-size:12px;color:var(--text-faint);text-align:center}
 .calc-offer{margin-top:14px;background:linear-gradient(135deg,rgba(201,168,76,0.1),rgba(201,168,76,0.04));border:1px solid var(--gold);border-radius:var(--radius);padding:14px 18px;text-align:center}
 .calc-offer strong{font-family:Cinzel,serif;font-size:20px;color:var(--gold)}
 .calc-offer div{font-size:12px;color:var(--text-muted);margin-top:3px}
@@ -394,12 +403,15 @@ body.modal-open{overflow:hidden}
 .calc-size-btn.active{border-color:var(--gold);background:rgba(201,168,76,0.08)}
 .calc-size-btn .size-name{font-size:12px;font-weight:600}
 .calc-size-btn .size-note{font-size:11px;color:var(--text-muted);margin-top:4px}
-.calc-addon-label{display:flex;align-items:flex-start;gap:8px;padding:10px 12px;border-radius:var(--radius);border:1px solid rgba(201,168,76,0.15);background:var(--surface-2);font-size:13px;cursor:pointer;transition:all 180ms ease;flex-wrap:wrap}
+.calc-addon-label{display:flex;align-items:flex-start;gap:8px;padding:12px;border-radius:var(--radius);border:1px solid rgba(201,168,76,0.15);background:var(--surface-2);font-size:13px;cursor:pointer;transition:all 180ms ease;flex-wrap:wrap;min-height:44px}
 .calc-addon-label:hover{border-color:rgba(201,168,76,0.35)}
-.calc-addon-label input{width:15px;height:15px;accent-color:var(--gold);margin-top:1px;flex-shrink:0}
+.calc-addon-label input{width:18px;height:18px;accent-color:var(--gold);margin-top:1px;flex-shrink:0;pointer-events:none}
 .calc-addon-label.disabled{opacity:0.45;cursor:not-allowed}
 .addon-price{color:var(--gold);margin-left:auto;white-space:nowrap}
-.addon-note{font-size:11px;color:var(--text-faint);display:block;margin-top:2px;margin-left:23px;line-height:1.4}
+.addon-note{font-size:12px;color:var(--text-faint);display:block;margin-top:2px;margin-left:23px;line-height:1.4}
+.calc-optional{font-size:12px;font-weight:400;text-transform:none;letter-spacing:0}
+.ba-label{font-size:13px;font-weight:600;color:var(--gold);margin:0 0 8px;letter-spacing:0.04em}
+.gallery-dots{display:none}
 .calc-wide{grid-column:1/-1}
 .calc-row{display:flex;justify-content:space-between;font-size:13px;color:var(--text-muted);padding:4px 0;gap:12px}
 .calc-row.total{font-weight:700;font-size:15px;color:var(--text);border-top:1px solid rgba(201,168,76,0.15);padding-top:10px;margin-top:4px}
@@ -434,12 +446,28 @@ body.modal-open{overflow:hidden}
   .packages-grid,.why-grid{grid-template-columns:1fr}
   .process-grid{grid-template-columns:1fr 1fr}
   .form-row,.quote-row{grid-template-columns:1fr}
-  .footer-inner{grid-template-columns:1fr}
   .contact-strip-inner{flex-direction:column;text-align:center}
   .contact-strip-actions{justify-content:center}
   .footer-bottom{flex-direction:column;text-align:center}
-  .calc-sizes,.calc-addons{grid-template-columns:1fr}
+  .calc-sizes{grid-template-columns:1fr}
+  #more-package-grid[hidden]{display:none !important}
   .why-onyx .section-label,.why-onyx .section-h2,.why-onyx .section-desc{text-align:left}
+  section{padding:20px 16px}
+  .hero{padding:64px 16px 16px;gap:20px}
+  .review-source-badge,.addon-note,.calc-paynote,.calc-optional,.pkg-suv-note,.reviewer-loc,.calc-size-btn .size-note{font-size:13px}
+  #package-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px}
+  #package-grid .pkg{flex:0 0 86%;scroll-snap-align:start}
+  #gallery .gallery-photos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:4px}
+  #gallery .gallery-photos figure{flex:0 0 80%;scroll-snap-align:start}
+  #gallery .gallery-photos img{width:100%;aspect-ratio:1;object-fit:cover;height:auto;max-height:none}
+  .gallery-dots{display:flex;justify-content:center;gap:8px;margin:8px 0 4px}
+  .gallery-dot{width:44px;height:44px;border-radius:50%;background:transparent;padding:0;position:relative}
+  .gallery-dot::after{content:'';position:absolute;left:18px;top:18px;width:8px;height:8px;border-radius:50%;background:rgba(201,168,76,.35)}
+  .gallery-dot.on::after{background:var(--gold)}
+  #reviews .reviews-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px}
+  #reviews .review-card{flex:0 0 86%;scroll-snap-align:start}
+  .why-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px}
+  .why-grid .why-card{flex:0 0 86%;scroll-snap-align:start}
 }
 </style>
 </head>
@@ -477,10 +505,11 @@ body.modal-open{overflow:hidden}
     </button>
     <ul class="nav-links" id="nav-links">
       <li><a href="#packages">Packages</a></li>
-      <li><a href="#calculator">Calculator</a></li>
-      <li><a href="#how-it-works">How It Works</a></li>
+      <li><a href="#gallery">Gallery</a></li>
       <li><a href="#reviews">Reviews</a></li>
-      <li><a href="#book">Contact</a></li>
+      <li><a href="#calculator">Calculator</a></li>
+      <li><a href="#book">Book</a></li>
+      <li><a href="#how-it-works">How It Works</a></li>
     </ul>
     <a href="#book" class="nav-cta">Book Your Detail</a>
   </div>
@@ -522,7 +551,6 @@ body.modal-open{overflow:hidden}
     </div>
   </div>
 </section>
-
 <section id="packages" class="packages-section">
   <div class="section-inner">
     <div class="section-label">Service Menu</div>
@@ -618,7 +646,7 @@ body.modal-open{overflow:hidden}
         <button type="button" class="pkg-book-btn" data-package="Onyx Platinum" data-price="$295">Book Your Detail</button>
       </div>
     </div>
-    <button type="button" class="more-packages" id="more-packages" aria-expanded="false" aria-controls="more-package-grid">More packages</button>
+    <button type="button" class="more-packages" id="more-packages" aria-expanded="false" aria-controls="more-package-grid">Compare all 6 packages</button>
     <div class="packages-grid" id="more-package-grid" hidden></div>
     </div>
     <p class="ceramic-note"><strong>Ceramic Coating</strong> — Quote by request.</p>
@@ -634,312 +662,6 @@ body.modal-open{overflow:hidden}
     </div>
   </div>
 </section>
-
-<section id="how-it-works">
-  <div class="section-inner">
-    <div class="section-label">The Process</div>
-    <h2 class="section-h2">How It <em>Works</em></h2>
-    <p class="section-desc">Four simple steps from booking to a spotless vehicle — without leaving your home or office.</p>
-    <div class="process-grid">
-      <div class="process-step">
-        <div class="process-num">01</div>
-        <div class="process-title">Book Online or Text</div>
-        <div class="process-desc">Fill out the form below or text 714-650-5853. Replies same evening.</div>
-      </div>
-      <div class="process-step">
-        <div class="process-num">02</div>
-        <div class="process-title">We Confirm &amp; Show Up</div>
-        <div class="process-desc">We send an ETA before arrival. No waiting, no guessing — punctual every time.</div>
-      </div>
-      <div class="process-step">
-        <div class="process-num">03</div>
-        <div class="process-title">Discreet &amp; Professional</div>
-        <div class="process-desc">We work quietly at your location.</div>
-      </div>
-      <div class="process-step">
-        <div class="process-num">04</div>
-        <div class="process-title">Spotless Results</div>
-        <div class="process-desc">You come back to a showroom-clean vehicle. We leave no trace except the shine.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="why-onyx" id="why">
-  <div class="section-inner">
-    <div class="section-label">Why Onyx</div>
-    <h2 class="section-h2">What Sets Us <em>Apart</em></h2>
-    <p class="section-desc">Discreet hand detailing at your driveway or office, with the price in front of you before you book.</p>
-    <div class="why-grid">
-      <article class="why-card">
-        <h3>We Come To You</h3>
-        <p>Your driveway, office, or anywhere in Orange County, La Habra, Whittier, and Gardena. No drop-off, no waiting — we show up to you.</p>
-      </article>
-      <article class="why-card">
-        <h3>Discreet Service</h3>
-        <p>We work quietly and efficiently. You won't even know we were there — except for the shine.</p>
-      </article>
-      <article class="why-card">
-        <h3>Hand Detailing Only</h3>
-        <p>Every inch done by hand with professional-grade products. No tunnel washes, no shortcuts — just meticulous care.</p>
-      </article>
-      <article class="why-card">
-        <h3>Transparent Pricing</h3>
-        <p>Use our live price calculator to know your exact total before booking. No hidden fees, no surprises at the end.</p>
-      </article>
-      <article class="why-card">
-        <h3>Punctual Every Time</h3>
-        <p>We send an ETA before arrival and show up when we say we will. Your time is valuable — we respect it.</p>
-      </article>
-      <article class="why-card">
-        <h3>$5 Off First Visit</h3>
-        <p>New to Onyx? Get $5 off your first detail — just mention it when booking. Our way of saying welcome.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="about">
-  <div class="section-inner">
-    <div class="section-label">About the owner</div>
-    <h2 class="section-h2">Meet <em>Tony</em></h2>
-    <p class="section-desc">Tony is based in La Habra and details every car himself. Every photo on this site is a real client car. The service is discreet, with no logos.</p>
-  </div>
-</section>
-
-<section id="calculator" style="background:var(--surface)">
-  <div class="section-inner">
-    <div class="section-label">Instant Quote</div>
-    <h2 class="section-h2">Build Your <em>Price</em></h2>
-    <p class="section-desc">Select your package, vehicle size, and any add-ons. Your total updates live — no surprises, no hidden fees.</p>
-    <div class="calc-layout">
-      <div>
-        <div style="margin-bottom:24px">
-          <div class="calc-step-label">01 — Choose a Package</div>
-          <div id="calc-packages" class="calc-packages"></div>
-        </div>
-        <div style="margin-bottom:24px">
-          <div class="calc-step-label">02 — Vehicle Size</div>
-          <div class="calc-sizes" id="calc-sizes">
-            <button type="button" class="calc-size-btn active" data-size="sedan" aria-pressed="true">
-              <div class="size-name">Sedan / Coupe</div>
-              <div class="size-note">No upcharge</div>
-            </button>
-            <button type="button" class="calc-size-btn" data-size="midsize" aria-pressed="false">
-              <div class="size-name">Mid-size (incl. SUVs)</div>
-              <div class="size-note" id="midsize-note">+$5 or +$10</div>
-            </button>
-            <button type="button" class="calc-size-btn" data-size="van" aria-pressed="false">
-              <div class="size-name">Large (vans &amp; trucks)</div>
-              <div class="size-note" id="van-note">+$10 or +$20</div>
-            </button>
-          </div>
-        </div>
-        <div style="margin-bottom:24px">
-          <div class="calc-step-label">03 — Travel zone</div>
-          <div class="calc-sizes" id="calc-zones">
-            <button type="button" class="calc-size-btn active" data-zone="1" aria-pressed="true">
-              <div class="size-name">Zone 1</div>
-              <div class="size-note">Up to 15 miles from La Habra. No travel charge.</div>
-            </button>
-            <button type="button" class="calc-size-btn" data-zone="2" aria-pressed="false">
-              <div class="size-name">Zone 2</div>
-              <div class="size-note">16–20 miles from La Habra. $15 on Quick Shine and Clean Slate.</div>
-            </button>
-            <button type="button" class="calc-size-btn" data-zone="3" aria-pressed="false">
-              <div class="size-name">Zone 3</div>
-              <div class="size-note">21+ miles from La Habra. $25 on Quick Shine through The Refresh.</div>
-            </button>
-          </div>
-        </div>
-        <div>
-          <div class="calc-step-label">04 — Add-Ons <span style="font-weight:400;text-transform:none;letter-spacing:0">(Optional)</span></div>
-          <div class="calc-addons" id="calc-addons">
-            <label class="calc-addon-label" for="addon-pet"><input id="addon-pet" type="checkbox" value="55" data-name="Pet hair removal"> Pet hair removal <span class="addon-price">+$55</span></label>
-            <label class="calc-addon-label" for="addon-odor"><input id="addon-odor" type="checkbox" value="55" data-name="Disinfection / odor"> Disinfection / odor <span class="addon-price">+$55</span></label>
-            <label class="calc-addon-label" for="addon-leather"><input id="addon-leather" type="checkbox" value="25" data-name="Leather conditioning"> Leather conditioning <span class="addon-price">+$25</span></label>
-            <label class="calc-addon-label" for="addon-bed"><input id="addon-bed" type="checkbox" value="25" data-name="Truck bed rinse"> Truck bed rinse <span class="addon-price">+$25</span></label>
-            <label class="calc-addon-label" for="addon-engine"><input id="addon-engine" type="checkbox" value="40" data-name="Engine bay detail"> Engine bay detail <span class="addon-price">+$40</span></label>
-            <label class="calc-addon-label" for="addon-clay"><input id="addon-clay" type="checkbox" value="60" data-name="Clay / decon boost"> Clay / decon boost <span class="addon-price">+$60</span></label>
-            <label class="calc-addon-label" for="addon-water"><input id="addon-water" type="checkbox" value="80" data-name="Water spot removal"> Water spot removal <span class="addon-price">+$80</span></label>
-            <label class="calc-addon-label" for="addon-shampoo"><input id="addon-shampoo" type="checkbox" value="45" data-name="Seat shampoo"> Seat shampoo <span class="addon-price">+$45</span></label>
-            <label class="calc-addon-label calc-wide" for="addon-stain">
-              <input id="addon-stain" type="checkbox" value="35" data-name="Stain treatment">
-              Stain treatment <span class="addon-price">+$35</span>
-              <span class="addon-note">Heavy staining should choose Seat shampoo ($45).</span>
-            </label>
-            <label class="calc-addon-label calc-wide" for="addon-paint1">
-              <input id="addon-paint1" type="checkbox" value="175" data-name="Paint Correction Stage 1">
-              Paint Correction Stage 1 <span class="addon-price">+$175</span>
-              <span class="addon-note">Light swirls &amp; scratches — single-stage machine polish + sealant</span>
-            </label>
-            <label class="calc-addon-label calc-wide" for="addon-paint2">
-              <input id="addon-paint2" type="checkbox" value="300" data-name="Paint Correction Stage 2">
-              Paint Correction Stage 2 <span class="addon-price">+$300</span>
-              <span class="addon-note">Heavy scratches &amp; oxidation — two-stage polish + carnauba wax finish</span>
-            </label>
-          </div>
-        </div>
-      </div>
-      <div class="calc-quote">
-        <div class="calc-panel">
-          <div class="calc-kicker">Your Quote</div>
-          <div id="calc-total" class="calc-total" aria-live="polite">$0</div>
-          <div id="calc-breakdown" class="calc-breakdown">
-            <div style="color:var(--text-muted);font-size:13px">Select a package above to see your quote.</div>
-          </div>
-          <a href="#book" class="btn-primary" id="calc-book" style="display:block;margin-bottom:10px">Book Your Detail</a>
-          <p class="calc-paynote">No payment now. Replies same evening.</p>
-        </div>
-        <div class="calc-offer">
-          <strong>$5 OFF</strong>
-          <div>Your first service — mention when booking</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="book" class="schedule-section">
-  <div class="section-inner">
-    <div class="schedule-wrapper">
-      <div class="schedule-info">
-        <div class="section-label">Book Your Detail</div>
-        <h2 class="section-h2" style="margin-bottom:16px">Schedule <em>Online</em></h2>
-        <p>Fill out the form. Replies same evening. Prefer to talk? Call or text us directly.</p>
-        <ul class="info-bullets">
-          <li><span class="icon" aria-hidden="true">&#128205;</span>We serve all of Orange County, plus La Habra, Whittier, and Gardena.</li>
-          <li><span class="icon" aria-hidden="true">&#128197;</span>Monday through Friday, 6 PM–8 PM. Saturday, 7 AM–5 PM. Sunday, 7 AM–5 PM.</li>
-          <li><span class="icon" aria-hidden="true">&#128179;</span>Cash, Venmo, or Zelle accepted</li>
-          <li><span class="icon" aria-hidden="true">&#127873;</span>$5 off your first service — mention when booking</li>
-          <li><span class="icon" aria-hidden="true">&#128172;</span>Or just text: <strong style="color:var(--gold)">714-650-5853</strong></li>
-        </ul>
-        <div class="hero-actions" style="margin-top:20px">
-          <a href="tel:7146505853" class="btn-secondary">Call</a>
-          <a href="sms:7146505853" class="btn-secondary">Text</a>
-        </div>
-      </div>
-      <div id="form-home">
-        <div id="booking-panel">
-          <div class="booking-form" id="booking-form">
-            <h3 class="form-title">Book Your Detail</h3>
-            <p class="form-subtitle">Replies same evening · $5 off your first service</p>
-            <form id="scheduleForm" novalidate>
-              <div class="honeypot" aria-hidden="true">
-                <label for="bot-field">Leave this blank</label>
-                <input id="bot-field" name="bot-field" type="text" tabindex="-1" autocomplete="off">
-              </div>
-              <div class="form-row">
-                <div class="form-group">
-                  <label class="form-label" for="fname">First name</label>
-                  <input class="form-input" type="text" id="fname" name="first-name" autocomplete="given-name" placeholder="First name" required aria-describedby="fname-error">
-                  <span class="form-error" id="fname-error"></span>
-                </div>
-                <div class="form-group">
-                  <label class="form-label" for="lname">Last name</label>
-                  <input class="form-input" type="text" id="lname" name="last-name" autocomplete="family-name" placeholder="Last name" required aria-describedby="lname-error">
-                  <span class="form-error" id="lname-error"></span>
-                </div>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="phone">Phone number</label>
-                <input class="form-input" type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="Phone number" required aria-describedby="phone-error">
-                <span class="form-error" id="phone-error"></span>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="email">Email address</label>
-                <input class="form-input" type="email" id="email" name="email" autocomplete="email" placeholder="Email address" aria-describedby="email-error">
-                <span class="form-error" id="email-error"></span>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="package">Package</label>
-                <select class="form-select form-input" id="package" name="package" required aria-describedby="package-error">
-                  <option value="">Select a package</option>
-                  <option value="The Quick Shine — $45" data-package="The Quick Shine">The Quick Shine — $45</option>
-                  <option value="The Clean Slate — $70" data-package="The Clean Slate">The Clean Slate — $70</option>
-                  <option value="The Showroom — $100" data-package="The Showroom">The Showroom — $100</option>
-                  <option value="The Refresh — $130" data-package="The Refresh">The Refresh — $130</option>
-                  <option value="The Full Treatment — $180" data-package="The Full Treatment">The Full Treatment — $180</option>
-                  <option value="Onyx Platinum — $295" data-package="Onyx Platinum">Onyx Platinum — $295</option>
-                </select>
-                <span class="form-error" id="package-error"></span>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="vehicle">Vehicle type</label>
-                <select class="form-select form-input" id="vehicle" name="vehicle" required aria-describedby="vehicle-error">
-                  <option value="">Select vehicle type</option>
-                  <option value="Sedan / Coupe" data-size="sedan">Sedan / Coupe</option>
-                  <option value="Mid-size (incl. SUVs)" data-size="midsize">Mid-size (incl. SUVs)</option>
-                  <option value="Large (vans &amp; trucks)" data-size="van">Large (vans &amp; trucks)</option>
-                </select>
-                <span class="form-error" id="vehicle-error"></span>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="travel-zone">Travel zone</label>
-                <select class="form-select form-input" id="travel-zone" name="travel-zone" aria-describedby="travel-zone-error">
-                  <option value="Zone 1 — up to 15 miles from La Habra" data-zone="1" selected>Zone 1 — up to 15 miles from La Habra</option>
-                  <option value="Zone 2 — 16–20 miles from La Habra" data-zone="2">Zone 2 — 16–20 miles from La Habra</option>
-                  <option value="Zone 3 — 21+ miles from La Habra" data-zone="3">Zone 3 — 21+ miles from La Habra</option>
-                </select>
-                <span class="form-error" id="travel-zone-error"></span>
-              </div>
-              <div class="form-row">
-                <div class="form-group">
-                  <label class="form-label" for="date">Preferred date</label>
-                  <input class="form-input" type="date" id="date" name="date" required aria-describedby="date-error">
-                  <span class="form-error" id="date-error"></span>
-                </div>
-                <div class="form-group">
-                  <label class="form-label" for="time">Preferred time</label>
-                  <select class="form-select form-input" id="time" name="time" required aria-describedby="time-error">
-                    <option value="">Select time</option>
-                    <option value="Mon–Fri, 6:00 PM – 8:00 PM">Mon–Fri, 6:00 PM – 8:00 PM</option>
-                    <option value="Saturday or Sunday, 7:00 AM – 9:00 AM">Saturday or Sunday, 7:00 AM – 9:00 AM</option>
-                    <option value="Saturday or Sunday, 9:00 AM – 11:00 AM">Saturday or Sunday, 9:00 AM – 11:00 AM</option>
-                    <option value="Saturday or Sunday, 11:00 AM – 1:00 PM">Saturday or Sunday, 11:00 AM – 1:00 PM</option>
-                    <option value="Saturday or Sunday, 1:00 PM – 3:00 PM">Saturday or Sunday, 1:00 PM – 3:00 PM</option>
-                    <option value="Saturday or Sunday, 3:00 PM – 5:00 PM">Saturday or Sunday, 3:00 PM – 5:00 PM</option>
-                  </select>
-                  <span class="form-error" id="time-error"></span>
-                </div>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="address">Service address</label>
-                <input class="form-input" type="text" id="address" name="address" autocomplete="street-address" placeholder="Street address, city" required aria-describedby="address-error">
-                <span class="form-error" id="address-error"></span>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="addons">Add-ons from the calculator</label>
-                <input class="form-input" type="text" id="addons" name="add-ons" placeholder="None selected" readonly>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="estimated-total">Estimated total</label>
-                <input class="form-input" type="text" id="estimated-total" name="estimated-total" placeholder="Choose a package in the calculator" readonly>
-                <input type="hidden" id="quote-details" name="quote-details" value="">
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="notes">Notes</label>
-                <textarea class="form-textarea form-input" id="notes" name="notes" placeholder="Make, model, or anything we should know"></textarea>
-              </div>
-              <button type="submit" class="form-submit">Book Your Detail</button>
-              <p class="form-note">On a phone this opens your text app. On a computer it opens your email. Tap send there to finish. Replies same evening.</p>
-            </form>
-          </div>
-          <div class="success-msg" id="successMsg" role="status">
-            <h3 id="success-heading" tabindex="-1">Almost done! Tap send in your text or email app to finish your request.</h3>
-            <div class="success-actions">
-              <a id="open-again" class="btn-primary" href="sms:7146505853">Open text again</a>
-              <a class="btn-secondary" href="tel:7146505853">Call</a>
-              <button type="button" class="btn-secondary" id="edit-request">Edit</button>
-              <a id="success-google" class="btn-secondary" href="https://www.google.com/maps/place//data=!4m3!3m2!1s0x0:0x9cd0a716326bb3d!12e1" target="_blank" rel="noopener noreferrer">Loved your detail? Leave us a Google review</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section id="gallery">
   <div class="section-inner">
     <div class="section-label">Gallery</div>
@@ -967,7 +689,8 @@ body.modal-open{overflow:hidden}
             <img src="/images/ford-mustang.webp" srcset="/images/ford-mustang-800.webp 572w, /images/ford-mustang.webp 715w" sizes="(max-width: 700px) 100vw, 320px" width="715" height="1000" alt="Gray Ford Mustang exterior" loading="lazy">
           </figure>
           <figure>
-            <img src="/images/tesla-bumper.webp" srcset="/images/tesla-bumper-800.webp 800w, /images/tesla-bumper.webp 1000w" sizes="(max-width: 700px) 100vw, 320px" width="1000" height="1000" alt="Silver Tesla bumper, before and after in one photo" loading="lazy">
+            <p class="ba-label">Before / After</p>
+            <img src="/images/tesla-bumper.webp" srcset="/images/tesla-bumper-800.webp 800w, /images/tesla-bumper.webp 1000w" sizes="(max-width: 700px) 80vw, 320px" width="1000" height="1000" alt="Silver Tesla bumper, before and after in one photo" loading="lazy">
             <figcaption>Took care of the scratches and scuffs</figcaption>
           </figure>
           <figure>
@@ -1006,7 +729,6 @@ body.modal-open{overflow:hidden}
     </div>
   </div>
 </section>
-
 <section id="reviews">
   <div class="section-inner">
     <div class="section-label">What Customers Say</div>
@@ -1293,7 +1015,266 @@ body.modal-open{overflow:hidden}
     </details>
   </div>
 </section>
-
+<section id="calculator" style="background:var(--surface)">
+  <div class="section-inner">
+    <div class="section-label">Instant Quote</div>
+    <h2 class="section-h2">Build Your <em>Price</em></h2>
+    <p class="section-desc">Select your package, vehicle size, and any add-ons. Your total updates live — no surprises, no hidden fees.</p>
+    <div class="calc-layout">
+      <div>
+        <div style="margin-bottom:24px">
+          <div class="calc-step-label">01 — Choose a Package</div>
+          <div id="calc-packages" class="calc-packages"></div>
+        </div>
+        <div style="margin-bottom:24px">
+          <div class="calc-step-label">02 — Vehicle Size</div>
+          <div class="calc-sizes" id="calc-sizes">
+            <button type="button" class="calc-size-btn active" data-size="sedan" aria-pressed="true">
+              <div class="size-name">Sedan / Coupe</div>
+              <div class="size-note">No upcharge</div>
+            </button>
+            <button type="button" class="calc-size-btn" data-size="midsize" aria-pressed="false">
+              <div class="size-name">Mid-size (incl. SUVs)</div>
+              <div class="size-note" id="midsize-note">+$5 or +$10</div>
+            </button>
+            <button type="button" class="calc-size-btn" data-size="van" aria-pressed="false">
+              <div class="size-name">Large (vans &amp; trucks)</div>
+              <div class="size-note" id="van-note">+$10 or +$20</div>
+            </button>
+          </div>
+        </div>
+        <div style="margin-bottom:24px">
+          <div class="calc-step-label">03 — Travel zone</div>
+          <div class="calc-sizes" id="calc-zones">
+            <button type="button" class="calc-size-btn active" data-zone="1" aria-pressed="true">
+              <div class="size-name">Zone 1</div>
+              <div class="size-note">Up to 15 miles from La Habra. No travel charge.</div>
+            </button>
+            <button type="button" class="calc-size-btn" data-zone="2" aria-pressed="false">
+              <div class="size-name">Zone 2</div>
+              <div class="size-note">16–20 miles from La Habra. $15 on Quick Shine and Clean Slate.</div>
+            </button>
+            <button type="button" class="calc-size-btn" data-zone="3" aria-pressed="false">
+              <div class="size-name">Zone 3</div>
+              <div class="size-note">21+ miles from La Habra. $25 on Quick Shine through The Refresh.</div>
+            </button>
+          </div>
+        </div>
+        <div>
+          <div class="calc-step-label">04 — Add-Ons <span class="calc-optional">(Optional)</span></div>
+          <div class="calc-addons" id="calc-addons">
+            <label class="calc-addon-label" for="addon-pet"><input id="addon-pet" type="checkbox" value="55" data-name="Pet hair removal"> Pet hair removal <span class="addon-price">+$55</span></label>
+            <label class="calc-addon-label" for="addon-odor"><input id="addon-odor" type="checkbox" value="55" data-name="Disinfection / odor"> Disinfection / odor <span class="addon-price">+$55</span></label>
+            <label class="calc-addon-label" for="addon-leather"><input id="addon-leather" type="checkbox" value="25" data-name="Leather conditioning"> Leather conditioning <span class="addon-price">+$25</span></label>
+            <label class="calc-addon-label" for="addon-bed"><input id="addon-bed" type="checkbox" value="25" data-name="Truck bed rinse"> Truck bed rinse <span class="addon-price">+$25</span></label>
+            <label class="calc-addon-label" for="addon-engine"><input id="addon-engine" type="checkbox" value="40" data-name="Engine bay detail"> Engine bay detail <span class="addon-price">+$40</span></label>
+            <label class="calc-addon-label" for="addon-clay"><input id="addon-clay" type="checkbox" value="60" data-name="Clay / decon boost"> Clay / decon boost <span class="addon-price">+$60</span></label>
+            <label class="calc-addon-label" for="addon-water"><input id="addon-water" type="checkbox" value="80" data-name="Water spot removal"> Water spot removal <span class="addon-price">+$80</span></label>
+            <label class="calc-addon-label" for="addon-shampoo"><input id="addon-shampoo" type="checkbox" value="45" data-name="Seat shampoo"> Seat shampoo <span class="addon-price">+$45</span></label>
+            <label class="calc-addon-label calc-wide" for="addon-stain">
+              <input id="addon-stain" type="checkbox" value="35" data-name="Stain treatment">
+              Stain treatment <span class="addon-price">+$35</span>
+              <span class="addon-note">Heavy staining should choose Seat shampoo ($45).</span>
+            </label>
+            <label class="calc-addon-label calc-wide" for="addon-paint1">
+              <input id="addon-paint1" type="checkbox" value="175" data-name="Paint Correction Stage 1">
+              Paint Correction Stage 1 <span class="addon-price">+$175</span>
+              <span class="addon-note">Light swirls &amp; scratches — single-stage machine polish + sealant</span>
+            </label>
+            <label class="calc-addon-label calc-wide" for="addon-paint2">
+              <input id="addon-paint2" type="checkbox" value="300" data-name="Paint Correction Stage 2">
+              Paint Correction Stage 2 <span class="addon-price">+$300</span>
+              <span class="addon-note">Heavy scratches &amp; oxidation — two-stage polish + carnauba wax finish</span>
+            </label>
+          </div>
+        </div>
+      </div>
+      <div class="calc-quote">
+        <div class="calc-panel">
+          <div class="calc-kicker">Your Quote</div>
+          <div id="calc-total" class="calc-total" aria-live="polite">$0</div>
+          <div id="calc-breakdown" class="calc-breakdown">
+            <div style="color:var(--text-muted);font-size:13px">Select a package above to see your quote.</div>
+          </div>
+          <a href="#book" class="btn-primary" id="calc-book" style="display:block;margin-bottom:10px">Book Your Detail</a>
+          <p class="calc-paynote">No payment now. Replies same evening.</p>
+        </div>
+        <div class="calc-offer">
+          <strong>$5 OFF</strong>
+          <div>Your first service — mention when booking</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="book" class="schedule-section">
+  <div class="section-inner">
+    <div class="schedule-wrapper">
+      <div class="schedule-info">
+        <div class="section-label">Book Your Detail</div>
+        <h2 class="section-h2" style="margin-bottom:16px">Schedule <em>Online</em></h2>
+        <p>Fill out the form. Replies same evening. Prefer to talk? Call or text us directly.</p>
+        <ul class="info-bullets">
+          <li><span class="icon" aria-hidden="true">&#128205;</span>We serve all of Orange County, plus La Habra, Whittier, Gardena, and Pico Rivera.</li>
+          <li><span class="icon" aria-hidden="true">&#128197;</span>Monday through Friday, 6 PM–8 PM. Saturday, 7 AM–5 PM. Sunday, 7 AM–5 PM.</li>
+          <li><span class="icon" aria-hidden="true">&#128179;</span>Cash, Venmo, or Zelle accepted</li>
+          <li><span class="icon" aria-hidden="true">&#127873;</span>$5 off your first service — mention when booking</li>
+          <li><span class="icon" aria-hidden="true">&#128172;</span>Or just text: <strong style="color:var(--gold)">714-650-5853</strong></li>
+        </ul>
+        <div class="hero-actions" style="margin-top:20px">
+          <a href="tel:7146505853" class="btn-secondary">Call</a>
+          <a href="sms:7146505853" class="btn-secondary">Text</a>
+        </div>
+      </div>
+      <div id="form-home">
+        <div id="booking-panel">
+          <div class="booking-form" id="booking-form">
+            <h3 class="form-title">Book Your Detail</h3>
+            <p class="form-subtitle">Replies same evening · $5 off your first service</p>
+            <form id="scheduleForm" novalidate>
+              <div class="honeypot" aria-hidden="true">
+                <label for="bot-field">Leave this blank</label>
+                <input id="bot-field" name="bot-field" type="text" tabindex="-1" autocomplete="off">
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="fname">First name</label>
+                  <input class="form-input" type="text" id="fname" name="first-name" autocomplete="given-name" placeholder="First name" required aria-describedby="fname-error">
+                  <span class="form-error" id="fname-error"></span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="lname">Last name</label>
+                  <input class="form-input" type="text" id="lname" name="last-name" autocomplete="family-name" placeholder="Last name" required aria-describedby="lname-error">
+                  <span class="form-error" id="lname-error"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="phone">Phone number</label>
+                <input class="form-input" type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="Phone number" required aria-describedby="phone-error">
+                <span class="form-error" id="phone-error"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">Email address</label>
+                <input class="form-input" type="email" id="email" name="email" autocomplete="email" placeholder="Email address" aria-describedby="email-error">
+                <span class="form-error" id="email-error"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="package">Package</label>
+                <select class="form-select form-input" id="package" name="package" required aria-describedby="package-error">
+                  <option value="">Select a package</option>
+                  <option value="The Quick Shine — $45" data-package="The Quick Shine">The Quick Shine — $45</option>
+                  <option value="The Clean Slate — $70" data-package="The Clean Slate">The Clean Slate — $70</option>
+                  <option value="The Showroom — $100" data-package="The Showroom">The Showroom — $100</option>
+                  <option value="The Refresh — $130" data-package="The Refresh">The Refresh — $130</option>
+                  <option value="The Full Treatment — $180" data-package="The Full Treatment">The Full Treatment — $180</option>
+                  <option value="Onyx Platinum — $295" data-package="Onyx Platinum">Onyx Platinum — $295</option>
+                </select>
+                <span class="form-error" id="package-error"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="vehicle">Vehicle type</label>
+                <select class="form-select form-input" id="vehicle" name="vehicle" required aria-describedby="vehicle-error">
+                  <option value="">Select vehicle type</option>
+                  <option value="Sedan / Coupe" data-size="sedan">Sedan / Coupe</option>
+                  <option value="Mid-size (incl. SUVs)" data-size="midsize">Mid-size (incl. SUVs)</option>
+                  <option value="Large (vans &amp; trucks)" data-size="van">Large (vans &amp; trucks)</option>
+                </select>
+                <span class="form-error" id="vehicle-error"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="travel-zone">Travel zone</label>
+                <select class="form-select form-input" id="travel-zone" name="travel-zone" aria-describedby="travel-zone-error">
+                  <option value="Zone 1 — up to 15 miles from La Habra" data-zone="1" selected>Zone 1 — up to 15 miles from La Habra</option>
+                  <option value="Zone 2 — 16–20 miles from La Habra" data-zone="2">Zone 2 — 16–20 miles from La Habra</option>
+                  <option value="Zone 3 — 21+ miles from La Habra" data-zone="3">Zone 3 — 21+ miles from La Habra</option>
+                </select>
+                <span class="form-error" id="travel-zone-error"></span>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="date">Preferred date</label>
+                  <input class="form-input" type="date" id="date" name="date" required aria-describedby="date-error">
+                  <span class="form-error" id="date-error"></span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="time">Preferred time</label>
+                  <select class="form-select form-input" id="time" name="time" required aria-describedby="time-error">
+                    <option value="">Select time</option>
+                    <option value="Mon–Fri, 6:00 PM – 8:00 PM">Mon–Fri, 6:00 PM – 8:00 PM</option>
+                    <option value="Saturday or Sunday, 7:00 AM – 9:00 AM">Saturday or Sunday, 7:00 AM – 9:00 AM</option>
+                    <option value="Saturday or Sunday, 9:00 AM – 11:00 AM">Saturday or Sunday, 9:00 AM – 11:00 AM</option>
+                    <option value="Saturday or Sunday, 11:00 AM – 1:00 PM">Saturday or Sunday, 11:00 AM – 1:00 PM</option>
+                    <option value="Saturday or Sunday, 1:00 PM – 3:00 PM">Saturday or Sunday, 1:00 PM – 3:00 PM</option>
+                    <option value="Saturday or Sunday, 3:00 PM – 5:00 PM">Saturday or Sunday, 3:00 PM – 5:00 PM</option>
+                  </select>
+                  <span class="form-error" id="time-error"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="address">Service address</label>
+                <input class="form-input" type="text" id="address" name="address" autocomplete="street-address" placeholder="Street address, city" required aria-describedby="address-error">
+                <span class="form-error" id="address-error"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="addons">Add-ons from the calculator</label>
+                <input class="form-input" type="text" id="addons" name="add-ons" placeholder="None selected" readonly>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="estimated-total">Estimated total</label>
+                <input class="form-input" type="text" id="estimated-total" name="estimated-total" placeholder="Choose a package in the calculator" readonly>
+                <input type="hidden" id="quote-details" name="quote-details" value="">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="notes">Notes</label>
+                <textarea class="form-textarea form-input" id="notes" name="notes" placeholder="Make, model, or anything we should know"></textarea>
+              </div>
+              <button type="submit" class="form-submit">Book Your Detail</button>
+              <p class="form-note">Your request is saved when you submit. Texting is optional. Replies same evening.</p>
+            </form>
+          </div>
+          <div class="success-msg" id="successMsg" role="status">
+            <h3 id="success-heading" tabindex="-1">Request received. Mr. Tony will text you to confirm, usually the same evening.</h3>
+            <p>Want a faster reply? Send it by text too.</p>
+            <div class="success-actions">
+              <a id="open-again" class="btn-primary" href="sms:7146505853">Send it by text</a>
+              <a class="btn-secondary" href="tel:7146505853">Call</a>
+              <button type="button" class="btn-secondary" id="edit-request">Edit</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="how-it-works">
+  <div class="section-inner">
+    <div class="section-label">The Process</div>
+    <h2 class="section-h2">How It <em>Works</em></h2>
+    <p class="section-desc">Four simple steps from booking to a spotless vehicle — without leaving your home or office.</p>
+    <div class="process-grid">
+      <div class="process-step">
+        <div class="process-num">01</div>
+        <div class="process-title">Book Online or Text</div>
+        <div class="process-desc">Fill out the form below or text 714-650-5853. Replies same evening.</div>
+      </div>
+      <div class="process-step">
+        <div class="process-num">02</div>
+        <div class="process-title">We Confirm &amp; Show Up</div>
+        <div class="process-desc">We send an ETA before arrival. No waiting, no guessing — punctual every time.</div>
+      </div>
+      <div class="process-step">
+        <div class="process-num">03</div>
+        <div class="process-title">Discreet &amp; Professional</div>
+        <div class="process-desc">We work quietly at your location.</div>
+      </div>
+      <div class="process-step">
+        <div class="process-num">04</div>
+        <div class="process-title">Spotless Results</div>
+        <div class="process-desc">You come back to a showroom-clean vehicle. We leave no trace except the shine.</div>
+      </div>
+    </div>
+  </div>
+</section>
 <section id="faq">
   <div class="section-inner">
     <div class="section-label">Questions</div>
@@ -1305,7 +1286,7 @@ body.modal-open{overflow:hidden}
       </article>
       <article class="faq-item">
         <h3>What areas do you serve?</h3>
-        <p>We serve all of Orange County, plus La Habra, Whittier, and Gardena.</p>
+        <p>We serve all of Orange County, plus La Habra, Whittier, Gardena, and Pico Rivera.</p>
       </article>
       <article class="faq-item">
         <h3>What are your hours?</h3>
@@ -1332,6 +1313,46 @@ body.modal-open{overflow:hidden}
         <p>Yes. Every inch is done by hand with professional-grade products. No tunnel washes, no shortcuts.</p>
       </article>
     </div>
+  </div>
+</section>
+<section class="why-onyx" id="why">
+  <div class="section-inner">
+    <div class="section-label">Why Onyx</div>
+    <h2 class="section-h2">What Sets Us <em>Apart</em></h2>
+    <p class="section-desc">Discreet hand detailing at your driveway or office, with the price in front of you before you book.</p>
+    <div class="why-grid">
+      <article class="why-card">
+        <h3>We Come To You</h3>
+        <p>Your driveway, office, or anywhere in Orange County, La Habra, Whittier, Gardena, and Pico Rivera. No drop-off, no waiting — we show up to you.</p>
+      </article>
+      <article class="why-card">
+        <h3>Discreet Service</h3>
+        <p>We work quietly and efficiently. You won't even know we were there — except for the shine.</p>
+      </article>
+      <article class="why-card">
+        <h3>Hand Detailing Only</h3>
+        <p>Every inch done by hand with professional-grade products. No tunnel washes, no shortcuts — just meticulous care.</p>
+      </article>
+      <article class="why-card">
+        <h3>Transparent Pricing</h3>
+        <p>Use our live price calculator to know your exact total before booking. No hidden fees, no surprises at the end.</p>
+      </article>
+      <article class="why-card">
+        <h3>Punctual Every Time</h3>
+        <p>We send an ETA before arrival and show up when we say we will. Your time is valuable — we respect it.</p>
+      </article>
+      <article class="why-card">
+        <h3>$5 Off First Visit</h3>
+        <p>New to Onyx? Get $5 off your first detail — just mention it when booking. Our way of saying welcome.</p>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="about">
+  <div class="section-inner">
+    <div class="section-label">About the owner</div>
+    <h2 class="section-h2">Meet <em>Tony</em></h2>
+    <p class="section-desc">Tony is based in La Habra and details every car himself. Every photo on this site is a real client car. The service is discreet, with no logos.</p>
   </div>
 </section>
 
@@ -1384,7 +1405,7 @@ body.modal-open{overflow:hidden}
   <div class="footer-bottom">
     <p>© 2026 Onyx Mobile Wash · All Rights Reserved</p>
     <p>Monday through Friday, 6 PM–8 PM. Saturday, 7 AM–5 PM. Sunday, 7 AM–5 PM.</p>
-    <p>Serving all of Orange County, plus La Habra, Whittier, and Gardena.</p>
+    <p>Serving all of Orange County, plus La Habra, Whittier, Gardena, and Pico Rivera.</p>
   </div>
 </footer>
 
@@ -1842,18 +1863,6 @@ body.modal-open{overflow:hidden}
     });
   });
 
-  // Direct Google "write a review" link. Leave this empty to hide the button.
-  var GOOGLE_REVIEW_URL = "https://www.google.com/maps/place//data=!4m3!3m2!1s0x0:0x9cd0a716326bb3d!12e1";
-  var successGoogle = document.getElementById('success-google');
-  if (successGoogle) {
-    if (GOOGLE_REVIEW_URL) {
-      successGoogle.href = GOOGLE_REVIEW_URL;
-      successGoogle.hidden = false;
-    } else {
-      successGoogle.hidden = true;
-    }
-  }
-
   document.getElementById('package-lists').addEventListener('click', function (e) {
     var btn = e.target.closest('.pkg-book-btn');
     if (!btn) return;
@@ -1939,12 +1948,70 @@ body.modal-open{overflow:hidden}
     setFieldError(id, '');
   }
 
-  ['fname', 'lname', 'phone', 'email', 'package', 'vehicle', 'travel-zone', 'date', 'time', 'address'].forEach(function (id) {
+  document.getElementById('date').addEventListener('change', function () {
+    var dateEl = document.getElementById('date');
+    var todayMin = dateEl.min || '';
+    setFieldError('date', dateEl.value && todayMin && dateEl.value < todayMin ? 'Choose a date that is today or later.' : '');
+    var before = document.getElementById('time').value;
+    syncTimeSlots();
+    if (before && !document.getElementById('time').value) {
+      setFieldError('time', "That time isn't available on that day. Choose another time.");
+    } else if (document.getElementById('time').value) {
+      setFieldError('time', timeErrorMessage());
+    }
+  });
+
+  var cityPrefill = new URLSearchParams(window.location.search).get('city');
+  if (cityPrefill) {
+    var addressPrefill = document.getElementById('address');
+    if (addressPrefill && !addressPrefill.value) addressPrefill.value = cityPrefill;
+  }
+
+  ['fname', 'lname', 'phone', 'email', 'package', 'vehicle', 'travel-zone', 'time', 'address'].forEach(function (id) {
     var field = document.getElementById(id);
     if (!field) return;
     field.addEventListener('input', function () { clearFieldError(id); });
     field.addEventListener('change', function () { clearFieldError(id); });
   });
+
+  function dateKind(value) {
+    if (!value) return '';
+    var parts = value.split('-');
+    var day = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2])).getDay();
+    return (day === 0 || day === 6) ? 'weekend' : 'weekday';
+  }
+
+  function slotKind(value) {
+    if (!value) return '';
+    return value.indexOf('Saturday or Sunday') === 0 ? 'weekend' : 'weekday';
+  }
+
+  function syncTimeSlots() {
+    var dateEl = document.getElementById('date');
+    var timeEl = document.getElementById('time');
+    var kind = dateKind(dateEl.value);
+    var keep = false;
+    Array.prototype.forEach.call(timeEl.options, function (opt) {
+      if (!opt.value) { opt.hidden = false; opt.disabled = false; return; }
+      var show = !kind || slotKind(opt.value) === kind;
+      opt.hidden = !show;
+      opt.disabled = !show;
+      if (show && opt.value === timeEl.value) keep = true;
+    });
+    if (timeEl.value && !keep) timeEl.value = '';
+  }
+
+  function timeErrorMessage() {
+    var date = document.getElementById('date').value.trim();
+    var time = document.getElementById('time').value.trim();
+    if (!time) return 'Choose a preferred time.';
+    if (date && slotKind(time) !== dateKind(date)) return "That time isn't available on that day. Choose another time.";
+    return '';
+  }
+
+  function addressOk(value) {
+    return value.length >= 8 && /[0-9]/.test(value) && /[A-Za-z]/.test(value);
+  }
 
   function formErrors() {
     var errors = [];
@@ -1977,8 +2044,8 @@ body.modal-open{overflow:hidden}
     check('travel-zone', zone ? '' : 'Choose a travel zone.');
     var today = document.getElementById('date').min || '';
     check('date', !date ? 'Choose a preferred date.' : (today && date < today ? 'Choose a date that is today or later.' : ''));
-    check('time', time ? '' : 'Choose a preferred time.');
-    check('address', address ? '' : 'Enter the service address.');
+    check('time', timeErrorMessage());
+    check('address', addressOk(address) ? '' : 'Enter the street address and city.');
     return errors;
   }
 
@@ -2035,7 +2102,7 @@ body.modal-open{overflow:hidden}
     var again = document.getElementById('open-again');
     var mobile = isMobileHandoff();
     again.href = url;
-    again.textContent = mobile ? 'Open text again' : 'Open email again';
+    again.textContent = mobile ? 'Send it by text' : 'Send it by email';
 
     var data = new URLSearchParams();
     data.set('form-name', 'booking');
@@ -2067,7 +2134,6 @@ body.modal-open{overflow:hidden}
     success.classList.add('show');
     var heading = document.getElementById('success-heading');
     if (heading) heading.focus();
-    window.location.href = url;
   });
 
   document.getElementById('edit-request').addEventListener('click', function () {
@@ -2177,7 +2243,7 @@ body.modal-open{overflow:hidden}
     var open = moreGrid.hidden;
     moreGrid.hidden = !open;
     moreBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    moreBtn.textContent = open ? 'Fewer packages' : 'More packages';
+    moreBtn.textContent = open ? 'Show the 3 featured packages' : 'Compare all 6 packages';
   });
 
   updateAddonStates();
@@ -2229,8 +2295,44 @@ body.modal-open{overflow:hidden}
 
   var lightbox = document.getElementById('review-lightbox');
   var lightboxImg = document.getElementById('review-lightbox-img');
-  if (reviewSection && lightbox && lightboxImg) {
-    reviewSection.addEventListener('click', function (e) {
+  document.querySelectorAll('#gallery .gallery-photos').forEach(function (row) {
+    row.querySelectorAll('img').forEach(function (img) {
+      if (img.closest('.review-photo')) return;
+      var open = document.createElement('button');
+      open.type = 'button';
+      open.className = 'review-photo';
+      open.setAttribute('data-full', img.getAttribute('src'));
+      img.parentNode.insertBefore(open, img);
+      open.appendChild(img);
+    });
+    var figs = row.querySelectorAll('figure');
+    if (!figs.length) return;
+    var dots = document.createElement('div');
+    dots.className = 'gallery-dots';
+    figs.forEach(function (_, i) {
+      var dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'gallery-dot';
+      dot.setAttribute('aria-label', 'Photo ' + (i + 1));
+      dot.addEventListener('click', function () {
+        row.scrollTo({left: figs[i].offsetLeft - row.offsetLeft, behavior: 'smooth'});
+      });
+      dots.appendChild(dot);
+    });
+    row.insertAdjacentElement('afterend', dots);
+    function mark() {
+      var width = figs[0].getBoundingClientRect().width + 10;
+      var index = Math.max(0, Math.min(figs.length - 1, Math.round(row.scrollLeft / width)));
+      Array.prototype.forEach.call(dots.children, function (dot, n) {
+        dot.classList.toggle('on', n === index);
+      });
+    }
+    row.addEventListener('scroll', mark);
+    mark();
+  });
+
+  if (lightbox && lightboxImg) {
+    document.addEventListener('click', function (e) {
       var btn = e.target.closest('.review-photo');
       if (!btn) return;
       var img = btn.querySelector('img');
