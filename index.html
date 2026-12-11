@@ -305,6 +305,11 @@ section{padding:80px 24px}
 .review-photos img,.gallery-photos img{display:block;width:100%;max-width:100%;height:auto;background:#111;border-radius:6px}
 .review-photos img{max-height:180px;object-fit:contain}
 .review-photos.single img{max-height:220px}
+.review-photos .review-photo{display:block;width:100%;min-width:0;padding:0;border:0;background:#111;border-radius:6px}
+#review-lightbox{border:0;padding:8px;background:#111;width:min(800px,calc(100vw - 32px));max-height:calc(100vh - 24px);overflow:hidden}
+#review-lightbox::backdrop{background:rgba(0,0,0,.88)}
+#review-lightbox img{display:block;width:100%;max-width:100%;max-height:calc(100vh - 64px);height:auto}
+#review-lightbox .review-lightbox-close{display:block;margin:0 0 8px;color:var(--gold);font-weight:600;font-size:14px}
 .gallery-photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px;max-width:100%}
 .gallery-photos figure{margin:0;min-width:0}
 #gallery{overflow:hidden}
@@ -1129,6 +1134,11 @@ body.modal-open{overflow:hidden}
       <article class="review-card">
         <div class="review-stars" aria-label="5 stars"><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
         <span class="review-source-badge">Yelp</span>
+        <div class="review-photos single">
+          <button type="button" class="review-photo" data-full="/images/reviews/walter-1.webp">
+            <img src="/images/reviews/walter-1-400.webp" srcset="/images/reviews/walter-1-400.webp 400w, /images/reviews/walter-1.webp 800w" sizes="(max-width: 700px) 84vw, 220px" width="800" height="600" alt="Photo from Walter L.'s Yelp review of Onyx Mobile Wash" loading="lazy">
+          </button>
+        </div>
         <div class="review-text" id="review-yelp-3">
             <p>Onyx was extremely quick in their response and their quote was extremely fair. Onyx was able to provide next day service as opposed to several other business I had looked into. Anthony did a great job cleaning and detailing my Toyota Highlander. I definitely will be recommending Onyx to friends and family</p>
         </div>
@@ -1144,6 +1154,11 @@ body.modal-open{overflow:hidden}
       <article class="review-card">
         <div class="review-stars" aria-label="5 stars"><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
         <span class="review-source-badge">Yelp</span>
+        <div class="review-photos single">
+          <button type="button" class="review-photo" data-full="/images/reviews/ricardo-1.webp">
+            <img src="/images/reviews/ricardo-1-400.webp" srcset="/images/reviews/ricardo-1-400.webp 400w, /images/reviews/ricardo-1.webp 800w" sizes="(max-width: 700px) 84vw, 220px" width="800" height="600" alt="Photo from Ricardo M.'s Yelp review of Onyx Mobile Wash" loading="lazy">
+          </button>
+        </div>
         <div class="review-text" id="review-yelp-4">
             <p>Just had my Kia Soul washed by Onyx Mobile Wash and I&#x27;m really happy with the results! Tony was punctual, professional, and did a thorough job on both the exterior and interior. The car looks great and the whole process was quick and hassle-free. Highly recommend for anyone looking for reliable mobile car wash service in Pico Rivera.</p>
         </div>
@@ -1159,6 +1174,17 @@ body.modal-open{overflow:hidden}
       <article class="review-card">
         <div class="review-stars" aria-label="5 stars"><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
         <span class="review-source-badge">Yelp</span>
+        <div class="review-photos">
+          <button type="button" class="review-photo" data-full="/images/reviews/charmaine-1.webp">
+            <img src="/images/reviews/charmaine-1-400.webp" srcset="/images/reviews/charmaine-1-400.webp 400w, /images/reviews/charmaine-1.webp 800w" sizes="(max-width: 700px) 42vw, 160px" width="800" height="600" alt="Photo from Charmaine P.'s Yelp review of Onyx Mobile Wash" loading="lazy">
+          </button>
+          <button type="button" class="review-photo" data-full="/images/reviews/charmaine-2.webp">
+            <img src="/images/reviews/charmaine-2-400.webp" srcset="/images/reviews/charmaine-2-400.webp 400w, /images/reviews/charmaine-2.webp 800w" sizes="(max-width: 700px) 42vw, 160px" width="800" height="800" alt="Took care of the scratches and scuffs" loading="lazy">
+          </button>
+          <button type="button" class="review-photo" data-full="/images/reviews/charmaine-3.webp">
+            <img src="/images/reviews/charmaine-3-400.webp" srcset="/images/reviews/charmaine-3-400.webp 400w, /images/reviews/charmaine-3.webp 800w" sizes="(max-width: 700px) 42vw, 160px" width="800" height="600" alt="All the food crumbs stuck in the crevices are all gone" loading="lazy">
+          </button>
+        </div>
         <div class="review-text" id="review-yelp-5">
             <p>I was blown away at the exceptional service that this car wash company provided. I looked into several mobile car wash companies but chose this one because there was no hassle. The convenience of having a professional car wash come to me saved me valuable time, and the attention to detail exceeded my expectations.</p>
             <p>My car looked amazing. Every surface was meticulously cleaned and had a stunning showroom shine. I was even more impressed by the attention to detail to the inside, even areas where others might have overlooked.</p>
@@ -1176,6 +1202,14 @@ body.modal-open{overflow:hidden}
       <article class="review-card">
         <div class="review-stars" aria-label="5 stars"><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
         <span class="review-source-badge">Yelp</span>
+        <div class="review-photos">
+          <button type="button" class="review-photo" data-full="/images/reviews/valerie-1.webp">
+            <img src="/images/reviews/valerie-1-400.webp" srcset="/images/reviews/valerie-1-400.webp 400w, /images/reviews/valerie-1.webp 715w" sizes="(max-width: 700px) 42vw, 160px" width="715" height="1000" alt="Photo from Valerie G.'s Yelp review of Onyx Mobile Wash" loading="lazy">
+          </button>
+          <button type="button" class="review-photo" data-full="/images/reviews/valerie-2.webp">
+            <img src="/images/reviews/valerie-2-400.webp" srcset="/images/reviews/valerie-2-400.webp 400w, /images/reviews/valerie-2.webp 800w" sizes="(max-width: 700px) 42vw, 160px" width="800" height="446" alt="Photo from Valerie G.'s Yelp review of Onyx Mobile Wash" loading="lazy">
+          </button>
+        </div>
         <div class="review-text" id="review-yelp-6">
             <p>My husband&#x27;s Mustang was detailed by Tony in La Habra, and we&#x27;re both beyond impressed with the results. He performed a stage 1 paint correction that brought back an incredible shine to the exterior, along with a complete interior detail that left every surface spotless. My husband loves showing up to his client meetings with a car that looks this clean and polished. Tony was punctual, professional, and clearly took great pride in his work -- we&#x27;d highly recommend him to any Mustang owner looking to bring their car back to life.</p>
         </div>
@@ -1191,6 +1225,17 @@ body.modal-open{overflow:hidden}
       <article class="review-card">
         <div class="review-stars" aria-label="5 stars"><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
         <span class="review-source-badge">Yelp</span>
+        <div class="review-photos">
+          <button type="button" class="review-photo" data-full="/images/reviews/adamari-1.webp">
+            <img src="/images/reviews/adamari-1-400.webp" srcset="/images/reviews/adamari-1-400.webp 400w, /images/reviews/adamari-1.webp 750w" sizes="(max-width: 700px) 42vw, 160px" width="750" height="1000" alt="Photo from Adamari P.'s Yelp review of Onyx Mobile Wash" loading="lazy">
+          </button>
+          <button type="button" class="review-photo" data-full="/images/reviews/adamari-2.webp">
+            <img src="/images/reviews/adamari-2-400.webp" srcset="/images/reviews/adamari-2-400.webp 400w, /images/reviews/adamari-2.webp 800w" sizes="(max-width: 700px) 42vw, 160px" width="800" height="600" alt="Photo from Adamari P.'s Yelp review of Onyx Mobile Wash" loading="lazy">
+          </button>
+          <button type="button" class="review-photo" data-full="/images/reviews/adamari-3.webp">
+            <img src="/images/reviews/adamari-3-400.webp" srcset="/images/reviews/adamari-3-400.webp 400w, /images/reviews/adamari-3.webp 750w" sizes="(max-width: 700px) 42vw, 160px" width="750" height="1000" alt="Photo from Adamari P.'s Yelp review of Onyx Mobile Wash" loading="lazy">
+          </button>
+        </div>
         <div class="review-text" id="review-yelp-7">
             <p>Tony has amazing communication skills and on time. I had a stain in the back seat and he removed it and looks perfect! My car looks brand new again and smells amazing, thank you Tony! Would definitely book again.</p>
         </div>
@@ -1206,6 +1251,17 @@ body.modal-open{overflow:hidden}
       <article class="review-card">
         <div class="review-stars" aria-label="5 stars"><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
         <span class="review-source-badge">Yelp</span>
+        <div class="review-photos">
+          <button type="button" class="review-photo" data-full="/images/reviews/shely-1.webp">
+            <img src="/images/reviews/shely-1-400.webp" srcset="/images/reviews/shely-1-400.webp 400w, /images/reviews/shely-1.webp 563w" sizes="(max-width: 700px) 42vw, 160px" width="563" height="1000" alt="Photo from Shely A.'s Yelp review of Onyx Mobile Wash" loading="lazy">
+          </button>
+          <button type="button" class="review-photo" data-full="/images/reviews/shely-2.webp">
+            <img src="/images/reviews/shely-2-400.webp" srcset="/images/reviews/shely-2-400.webp 400w, /images/reviews/shely-2.webp 581w" sizes="(max-width: 700px) 42vw, 160px" width="581" height="1000" alt="Photo from Shely A.'s Yelp review of Onyx Mobile Wash" loading="lazy">
+          </button>
+          <button type="button" class="review-photo" data-full="/images/reviews/shely-3.webp">
+            <img src="/images/reviews/shely-3-400.webp" srcset="/images/reviews/shely-3-400.webp 400w, /images/reviews/shely-3.webp 800w" sizes="(max-width: 700px) 42vw, 160px" width="800" height="378" alt="Photo from Shely A.'s Yelp review of Onyx Mobile Wash" loading="lazy">
+          </button>
+        </div>
         <div class="review-text" id="review-yelp-8" lang="es">
             <p>Tony hizo un excelente trabajo con mi Toyota Camry en Garden Grove. El carro quedó impecable, bien limpio y con muy buen acabado. Fue muy amable, puntual y se notó que le puso mucho cuidado a cada detalle. Estoy muy satisfecha con el servicio y definitivamente lo recomiendo.</p>
         </div>
@@ -1350,6 +1406,10 @@ body.modal-open{overflow:hidden}
 
 <div id="toast" role="status" aria-live="polite"></div>
 
+<dialog id="review-lightbox" aria-label="Review photo">
+  <button type="button" class="review-lightbox-close">Close</button>
+  <img id="review-lightbox-img" alt="">
+</dialog>
 <script>
 (function () {
   // Tony set this to $295 on Dec 9.
@@ -2164,6 +2224,25 @@ body.modal-open{overflow:hidden}
         btn.textContent = 'Read less';
         btn.setAttribute('aria-expanded', 'true');
       }
+    });
+  }
+
+  var lightbox = document.getElementById('review-lightbox');
+  var lightboxImg = document.getElementById('review-lightbox-img');
+  if (reviewSection && lightbox && lightboxImg) {
+    reviewSection.addEventListener('click', function (e) {
+      var btn = e.target.closest('.review-photo');
+      if (!btn) return;
+      var img = btn.querySelector('img');
+      lightboxImg.src = btn.getAttribute('data-full');
+      lightboxImg.alt = img ? img.alt : '';
+      lightbox.showModal();
+    });
+    lightbox.addEventListener('click', function (e) {
+      if (e.target === lightbox || e.target.classList.contains('review-lightbox-close')) lightbox.close();
+    });
+    lightbox.addEventListener('close', function () {
+      lightboxImg.removeAttribute('src');
     });
   }
 })();
