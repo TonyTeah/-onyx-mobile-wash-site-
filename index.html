@@ -16,12 +16,15 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="ONYX MOBILE WASH">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://onyxmobilewash.com/images/og-share.jpg">
-<meta name="twitter:image:alt" content="ONYX MOBILE WASH">
 <meta name="twitter:title" content="Onyx Mobile Wash — Premium Mobile Detailing, Orange County">
 <meta name="twitter:description" content="Mobile hand detailing in Orange County. Onyx Mobile Wash comes to your driveway or office. Book your detail, or call or text 714-650-5853.">
+<meta name="twitter:image" content="https://onyxmobilewash.com/images/og-share.jpg">
+<meta name="twitter:image:alt" content="ONYX MOBILE WASH">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/favicon.png">
+<link rel="stylesheet" href="/styles.css?v=2">
+<link rel="preload" as="image" href="/images/jobs/mustang-hero-v2-1024.webp" type="image/webp" media="(max-width: 899px)">
+<link rel="preload" as="image" href="/images/jobs/mustang-road-v2-1024.webp" type="image/webp" media="(min-width: 900px)">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -74,512 +77,75 @@
   ]
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Do you come to my home or office?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We come to your driveway, office, or wherever life takes you."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What areas do you serve?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We serve all of Orange County, plus La Habra, Whittier, Gardena, and Pico Rivera."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What are your hours?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Monday through Friday, 6 PM–8 PM. Saturday, 7 AM–5 PM. Sunday, 7 AM–5 PM."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I book?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Choose Book Your Detail on this page, or call or text 714-650-5853. On a phone, the form opens your text app. On a computer, it opens your email. Tap send in that app to finish your request."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I pay?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Cash, Venmo, or Zelle."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How soon will you reply?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Replies same evening."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What services do you offer?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The Quick Shine, The Clean Slate, The Showroom, The Refresh, The Full Treatment, and Onyx Platinum. Ceramic Coating — Quote by request."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is the detailing done by hand?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Every inch is done by hand with professional-grade products. No tunnel washes, no shortcuts."
-      }
-    }
-  ]
-}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
-  --gold:#c9a84c;--gold-light:#e8c96a;--gold-dark:#8a6518;
-  --black:#080808;--surface:#111;--surface-2:#181818;--surface-3:#202020;
-  --border:rgba(201,168,76,0.15);--border-strong:rgba(201,168,76,0.35);
-  --text:#eeebe2;--text-muted:#8f8b80;--text-faint:#8f8b80;
-  --green:#4caf7d;--radius:10px;--radius-lg:16px;
-  --transition:180ms cubic-bezier(0.16,1,0.3,1);
-}
-html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;scroll-padding-top:80px;scroll-padding-bottom:96px}
-body{background:var(--black);color:var(--text);font-family:'Inter',sans-serif;font-size:16px;line-height:1.6}
-img,svg{display:block;max-width:100%}
-button{cursor:pointer;border:none;background:none;font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
-nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(8,8,8,0.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
-.nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.nav-logo{font-family:'Cinzel',serif;font-size:18px;font-weight:700;color:var(--gold);letter-spacing:0.05em;text-decoration:none;line-height:1.1}
-.nav-logo span{display:block;font-size:10px;color:var(--text-muted);font-family:'Inter',sans-serif;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;margin-top:1px}
-.nav-links{display:flex;gap:28px;list-style:none}
-.nav-links a{color:var(--text-muted);text-decoration:none;font-size:13px;font-weight:500;letter-spacing:0.03em;transition:color var(--transition)}
-.nav-links a:hover{color:var(--gold)}
-.nav-cta{background:linear-gradient(135deg,var(--gold),var(--gold-light));color:#1a1000;font-size:13px;font-weight:700;padding:9px 18px;border-radius:var(--radius);letter-spacing:0.03em;text-decoration:none;transition:all var(--transition);white-space:nowrap}
-.nav-cta:hover{transform:translateY(-1px);box-shadow:0 4px 20px rgba(201,168,76,0.35)}
-.nav-toggle{display:none;width:44px;height:44px;border:1px solid var(--border-strong);border-radius:10px;align-items:center;justify-content:center;flex-direction:column;gap:5px;flex-shrink:0}
-.nav-toggle span{display:block;width:18px;height:2px;background:var(--gold)}
-
-.hero{padding:140px 24px 80px;max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-.hero-label{font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;display:flex;align-items:center;gap:8px}
-.hero-label::before{content:'';width:24px;height:1px;background:var(--gold)}
-.rating-line{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0 0 16px;font-size:15px}
-.rating-line a{color:var(--gold);font-weight:600;text-decoration:none}
-.rating-line a:hover{text-decoration:underline}
-.hero-h1{font-family:'Cinzel',serif;font-size:clamp(36px,4.5vw,62px);font-weight:700;color:var(--gold);line-height:1.08;letter-spacing:0.01em;margin-bottom:12px}
-.hero-sub{font-size:18px;color:var(--text-muted);font-style:italic;margin-bottom:16px;letter-spacing:0.02em}
-.hero-desc{font-size:15px;color:var(--text-muted);line-height:1.85;max-width:48ch;margin-bottom:28px}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
-.btn-primary{background:linear-gradient(135deg,var(--gold),var(--gold-light));color:#1a1000;font-size:14px;font-weight:700;padding:13px 28px;border-radius:var(--radius);letter-spacing:0.03em;text-decoration:none;transition:all var(--transition);display:inline-block;text-align:center}
-.btn-primary:hover{transform:translateY(-2px);box-shadow:0 6px 24px rgba(201,168,76,0.4)}
-.btn-secondary{background:transparent;border:1px solid var(--border-strong);color:var(--gold);font-size:14px;font-weight:600;padding:12px 24px;border-radius:var(--radius);text-decoration:none;transition:all var(--transition);display:inline-block;text-align:center}
-.btn-secondary:hover{background:rgba(201,168,76,0.08);border-color:var(--gold)}
-.hero-visual{position:relative}
-.hero-card{background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:28px;position:relative;overflow:hidden}
-.hero-card::before{content:'';position:absolute;top:-40px;right:-40px;width:200px;height:200px;background:radial-gradient(circle,rgba(201,168,76,0.12) 0%,transparent 70%);pointer-events:none}
-.hero-stat-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:20px}
-.hero-stat{background:var(--surface-3);border-radius:var(--radius);padding:16px;text-align:center;color:inherit;text-decoration:none}
-a.hero-stat:hover{box-shadow:inset 0 0 0 1px var(--border-strong)}
-.hero-stat-num{font-family:'Cinzel',serif;font-size:28px;color:var(--gold);font-weight:700}
-.hero-stat-label{font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.08em;margin-top:2px}
-.hero-badge{background:rgba(76,175,125,0.1);border:1px solid rgba(76,175,125,0.3);border-radius:var(--radius);padding:12px 16px;display:flex;align-items:center;gap:10px;font-size:13px;color:var(--green);margin-bottom:16px}
-.hero-discount{background:linear-gradient(135deg,rgba(201,168,76,0.12),rgba(201,168,76,0.04));border:1px solid var(--gold);border-radius:var(--radius);padding:14px 16px;text-align:center}
-.hero-discount strong{font-family:'Cinzel',serif;font-size:24px;color:var(--gold);display:block}
-.hero-discount span{font-size:12px;color:var(--text-muted)}
-.hero-phone{margin-top:16px;font-size:13px;color:var(--text-muted);text-align:center}
-.hero-phone strong{color:var(--gold);font-weight:600}
-
-section{padding:80px 24px}
-.section-inner{max-width:1120px;margin:0 auto}
-.section-label{font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;display:flex;align-items:center;gap:8px}
-.section-label::before{content:'';width:20px;height:1px;background:var(--gold)}
-.section-h2{font-family:'Cinzel',serif;font-size:clamp(26px,3vw,40px);color:var(--text);margin-bottom:8px;line-height:1.15}
-.section-h2 em{color:var(--gold);font-style:normal}
-.section-desc{font-size:15px;color:var(--text-muted);max-width:62ch;margin-bottom:48px;line-height:1.75}
-
-.packages-section{background:var(--surface)}
-.packages-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.pkg{background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:24px;transition:all 220ms ease;position:relative;overflow:hidden}
-.pkg::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold-dark),var(--gold-light));transform:scaleX(0);transform-origin:left;transition:transform 220ms ease}
-.pkg:hover{border-color:var(--border-strong);transform:translateY(-3px);box-shadow:0 12px 40px rgba(0,0,0,0.5)}
-.pkg:hover::after{transform:scaleX(1)}
-.pkg.featured{border-color:rgba(201,168,76,0.4);background:linear-gradient(145deg,rgba(201,168,76,0.07),var(--surface-2))}
-.pkg-badge{font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;background:var(--gold);color:#1a1000;padding:3px 10px;border-radius:20px;display:inline-block;margin-bottom:14px}
-.pkg-name{font-family:'Cinzel',serif;font-size:14px;font-weight:600;color:var(--gold);letter-spacing:0.05em;text-transform:uppercase;margin-bottom:4px}
-.pkg-price-row{display:flex;align-items:baseline;gap:6px;margin-bottom:4px}
-.pkg-price{font-size:32px;font-weight:700;color:var(--text);line-height:1}
-.pkg-price-note{font-size:12px;color:var(--text-muted)}
-.pkg-suv-note{font-size:11px;color:var(--text-faint);margin-bottom:16px}
-.pkg-divider{height:1px;background:var(--border);margin-bottom:16px}
-.pkg-features{list-style:none;display:flex;flex-direction:column;gap:7px}
-.pkg-features li{font-size:13px;color:var(--text-muted);display:flex;align-items:flex-start;gap:8px;line-height:1.4}
-.pkg-features li::before{content:'\2726';color:var(--gold);font-size:9px;flex-shrink:0;margin-top:3px}
-.pkg-book-btn{width:100%;margin-top:18px;padding:10px;background:rgba(201,168,76,0.1);border:1px solid var(--border-strong);color:var(--gold);border-radius:var(--radius);font-size:13px;font-weight:600;letter-spacing:0.03em;transition:all var(--transition)}
-.pkg-book-btn:hover{background:rgba(201,168,76,0.2)}
-.more-packages{margin-top:16px;border:1px solid var(--border-strong);color:var(--gold);background:transparent;border-radius:var(--radius);padding:12px 18px;font-weight:700}
-.travel-zones{margin-top:28px;background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:20px 22px}
-.travel-zones h3{font-family:'Cinzel',serif;font-size:18px;color:var(--gold);margin-bottom:10px}
-.travel-zones p{font-size:14px;color:var(--text-muted);margin-bottom:10px}
-.travel-zones ul{margin:0;padding-left:18px;color:var(--text-muted);font-size:14px;line-height:1.6}
-#more-package-grid{margin-top:16px}
-.ceramic-note{margin-top:22px;padding:16px 18px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface-2);color:var(--text-muted);font-size:15px}
-.ceramic-note strong{color:var(--gold);font-weight:600}
-
-.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;overflow-x:clip}
-.process-step{text-align:center;position:relative}
-.process-step:not(:last-child)::after{content:'';position:absolute;top:28px;left:calc(50% + 32px);width:calc(100% - 64px);height:1px;background:linear-gradient(90deg,var(--gold),transparent);opacity:0.3}
-.process-num{width:56px;height:56px;border-radius:50%;background:rgba(201,168,76,0.1);border:1px solid var(--border-strong);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-family:'Cinzel',serif;font-size:18px;color:var(--gold)}
-.process-title{font-weight:600;font-size:14px;color:var(--text);margin-bottom:6px}
-.process-desc{font-size:13px;color:var(--text-muted);line-height:1.6}
-
-.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.why-card{background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius);padding:20px 16px}
-.why-card h3{font-family:'Cinzel',serif;font-size:14px;font-weight:600;color:var(--gold);letter-spacing:0.04em;text-transform:uppercase;margin-bottom:8px;line-height:1.3}
-.why-card p{font-size:14px;color:var(--text-muted);line-height:1.6}
-
-.schedule-section{background:var(--surface)}
-.schedule-wrapper{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
-.schedule-info h3{font-family:'Cinzel',serif;font-size:22px;color:var(--gold);margin-bottom:16px}
-.schedule-info p{font-size:15px;color:var(--text-muted);line-height:1.8;margin-bottom:20px;max-width:44ch}
-.info-bullets{list-style:none;display:flex;flex-direction:column;gap:12px}
-.info-bullets li{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--text-muted)}
-.info-bullets li span.icon{width:32px;height:32px;background:rgba(201,168,76,0.1);border:1px solid var(--border);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0}
-
-.booking-form{background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:32px}
-.form-title{font-family:'Cinzel',serif;font-size:18px;color:var(--gold);margin-bottom:6px}
-.form-subtitle{font-size:13px;color:var(--text-muted);margin-bottom:24px}
-.form-group{margin-bottom:18px}
-.form-label{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:0.07em;color:var(--text-muted);margin-bottom:6px;display:block}
-.form-input,.form-select,.form-textarea{width:100%;background:var(--surface-3);border:1px solid rgba(255,255,255,0.08);border-radius:var(--radius);padding:12px 14px;color:var(--text);font-size:14px;font-family:'Inter',sans-serif;transition:border-color var(--transition),box-shadow var(--transition);outline:none;color-scheme:dark}
-.form-input::placeholder,.form-textarea::placeholder{color:#8f8b80;opacity:1}
-.form-input:focus,.form-select:focus,.form-textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,168,76,0.12)}
-.form-select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23c9a84c' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.form-textarea{height:80px;resize:vertical}
-.form-submit{width:100%;background:linear-gradient(135deg,var(--gold),var(--gold-light));color:#1a1000;font-size:14px;font-weight:700;padding:14px;border-radius:var(--radius);letter-spacing:0.04em;cursor:pointer;transition:all var(--transition);border:none;margin-top:4px}
-.form-submit:hover{transform:translateY(-1px);box-shadow:0 6px 24px rgba(201,168,76,0.4)}
-.form-note{font-size:12px;color:var(--text-faint);text-align:center;margin-top:10px;line-height:1.5}
-.form-error{display:block;min-height:0;margin-top:6px;font-size:13px;line-height:1.4;color:#e7b2a8}
-.form-input[aria-invalid="true"],.form-select[aria-invalid="true"],.form-textarea[aria-invalid="true"]{border-color:#c47a6a}
-.pkg-note{font-size:12px;color:var(--text-muted);margin-top:8px;line-height:1.45}
-.pkg-photo,.about-photo{display:block;width:100%;object-fit:cover;border-radius:8px}
-.pkg-photo{height:140px;margin:0 0 12px}
-.about-photo{height:220px;margin:0 0 14px}
-.honeypot{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
-
-.success-msg{display:none;text-align:center;padding:32px 20px;background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-lg)}
-.success-msg.show{display:block}
-.success-msg h3{font-family:'Cinzel',serif;font-size:22px;color:var(--gold);margin-bottom:10px}
-.success-msg p{font-size:15px;color:var(--text-muted);max-width:36ch;margin:0 auto;line-height:1.6}
-.success-actions{display:flex;flex-direction:column;gap:10px;margin-top:20px}
-.success-actions .btn-primary,.success-actions .btn-secondary,.success-actions button{width:100%}
-
-.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.review-card{background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:24px;min-width:0}
-.review-text p+p{margin-top:12px}
-.review-text.is-clamped{max-height:10.5em;overflow:hidden}
-.review-read{display:inline-block;margin:8px 0 16px;color:var(--gold);font-weight:600;font-size:13px}
-.review-read[hidden]{display:none}
-.reviews-more{margin-top:20px}
-.reviews-more:not([open]) .reviews-grid{display:none}
-.reviews-more summary{list-style:none;cursor:pointer;display:block;width:100%;max-width:280px;margin:0 auto;text-align:center;border:1px solid var(--border-strong);color:var(--gold);background:transparent;border-radius:var(--radius);padding:12px 18px;font-weight:700}
-.reviews-more summary::-webkit-details-marker{display:none}
-.reviews-more summary .fewer{display:none}
-.reviews-more[open] summary .see-all{display:none}
-.reviews-more[open] summary .fewer{display:inline}
-.reviews-more[open] summary{margin-bottom:20px}
-.review-stars{display:flex;gap:3px;margin-bottom:14px}
-.review-star{width:14px;height:14px;fill:var(--gold)}
-.review-source-badge{display:inline-block;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:var(--text-muted);border:1px solid var(--border);border-radius:999px;padding:4px 8px;margin-bottom:12px}
-.photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}
-.photo-grid.single{grid-template-columns:1fr}
-.photo-slot{margin:0}
-.review-photos{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0 0 14px;border-radius:8px;overflow:hidden;background:#111;max-width:100%}
-.review-photos.single{grid-template-columns:1fr}
-.review-photos img,.gallery-photos img{display:block;width:100%;max-width:100%;height:auto;background:#111;border-radius:6px}
-.review-photos img{max-height:180px;object-fit:contain}
-.review-photos.single img{max-height:220px}
-.review-photos .review-photo{display:block;width:100%;min-width:0;padding:0;border:0;background:#111;border-radius:6px}
-#review-lightbox{border:0;padding:8px;background:#111;width:min(800px,calc(100vw - 32px));max-height:calc(100vh - 24px);overflow:hidden}
-#review-lightbox::backdrop{background:rgba(0,0,0,.88)}
-#review-lightbox img{display:block;width:100%;max-width:100%;max-height:calc(100vh - 64px);height:auto}
-#review-lightbox .review-lightbox-close{display:block;margin:0 0 8px;color:var(--gold);font-weight:600;font-size:14px}
-.gallery-photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px;max-width:100%}
-.gallery-photos figure{margin:0;min-width:0}
-#gallery{overflow:hidden}
-#gallery .pkg-book-btn{max-width:280px}
-.photo-placeholder{min-height:148px;background:#111;border:1px dashed rgba(201,168,76,0.4);border-radius:8px;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;color:var(--text-muted);font-size:13px;line-height:1.45}
-.gallery-group{margin-bottom:28px;max-width:100%}
-.gallery-group h3{font-family:'Cinzel',serif;font-size:18px;color:var(--gold);margin-bottom:12px}
-.ba-slider{position:relative;max-width:100%;overflow:hidden;border-radius:var(--radius);background:#111}
-.ba-slider img{display:block;width:100%;height:auto}
-.ba-slider .ba-after{position:absolute;inset:0 auto 0 0;overflow:hidden;width:50%}
-.ba-slider .ba-after img{width:100%;max-width:none;height:100%;object-fit:cover}
-.ba-range{display:block;width:100%;max-width:100%;margin-top:10px}
-#gallery[hidden]{display:none}
-.photo-slot figcaption{font-size:12px;color:var(--text-muted);margin-top:6px;line-height:1.4}
-.review-text{font-size:14px;color:var(--text-muted);line-height:1.75;margin-bottom:16px;font-style:italic;overflow-wrap:break-word}
-.faq-list{display:grid;gap:12px}
-.faq-item{background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius);padding:18px 18px 16px}
-.faq-item h3{font-family:'Inter',sans-serif;font-size:16px;font-weight:600;color:var(--text);margin-bottom:6px;letter-spacing:0;text-transform:none}
-.faq-item p{font-size:14px;color:var(--text-muted);line-height:1.6}
-.reviewer{display:flex;align-items:center;gap:10px}
-.reviewer-avatar{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:13px;flex-shrink:0}
-.reviewer-name{font-weight:600;font-size:13px;color:var(--text)}
-.reviewer-loc{font-size:11px;color:var(--text-faint)}
-
-.contact-strip{background:linear-gradient(135deg,rgba(201,168,76,0.1) 0%,rgba(201,168,76,0.03) 100%);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:40px 24px}
-.contact-strip-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
-.contact-strip h2{font-family:'Cinzel',serif;font-size:26px;color:var(--gold)}
-.contact-strip p{font-size:14px;color:var(--text-muted);margin-top:4px}
-.contact-strip-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-.contact-number{font-family:'Cinzel',serif;font-size:22px;color:var(--gold);letter-spacing:0.03em}
-
-footer{background:var(--surface);border-top:1px solid var(--border);padding:48px 24px 32px}
-.footer-inner{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px;margin-bottom:40px}
-.footer-brand{font-family:'Cinzel',serif;font-size:20px;color:var(--gold);margin-bottom:8px;letter-spacing:0.05em}
-.footer-tagline{font-size:13px;color:var(--text-muted);line-height:1.6;max-width:28ch}
-.footer-h{font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-faint);margin-bottom:14px}
-.footer-links{list-style:none;display:flex;flex-direction:column;gap:8px}
-.footer-links a{color:var(--text-muted);text-decoration:none;font-size:13px;transition:color var(--transition);display:flex;align-items:center;min-height:44px;padding:8px 0}
-.footer-links a:hover{color:var(--gold)}
-.footer-bottom{max-width:1120px;margin:0 auto;border-top:1px solid var(--border);padding-top:20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
-.footer-bottom p{font-size:12px;color:var(--text-faint)}
-
-#toast{position:fixed;bottom:108px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--surface-2);border:1px solid var(--gold);border-radius:var(--radius);padding:14px 24px;color:var(--text);font-size:14px;font-weight:500;z-index:999;opacity:0;transition:all 300ms ease;pointer-events:none;max-width:320px;text-align:center}
-#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
-
-.quote-float{position:fixed;bottom:24px;right:24px;z-index:500;background:linear-gradient(135deg,var(--gold),var(--gold-light));color:#1a1000;font-size:13px;font-weight:700;padding:14px 22px;border-radius:999px;border:none;cursor:pointer;box-shadow:0 6px 28px rgba(201,168,76,0.45);letter-spacing:0.04em;transition:all var(--transition)}
-.quote-float:hover{transform:translateY(-2px);box-shadow:0 10px 36px rgba(201,168,76,0.55)}
-
-.mobile-dock{display:none;position:fixed;top:auto;left:0;right:0;bottom:0;height:auto;z-index:450;background:rgba(8,8,8,0.96);border-top:1px solid var(--border-strong);padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:8px}
-.mobile-dock a{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:14px;padding:12px 8px;border-radius:10px}
-.mobile-dock .dock-link{border:1px solid var(--border-strong);color:var(--gold)}
-.mobile-dock .dock-book{background:linear-gradient(135deg,var(--gold),var(--gold-light));color:#1a1000}
-
-.quote-modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.92);z-index:3500;align-items:flex-start;justify-content:center;padding:24px 16px 40px;overflow:auto}
-.quote-modal.open{display:flex}
-.quote-box{background:var(--surface-2);border:1px solid var(--border-strong);border-radius:var(--radius-lg);padding:56px 20px 24px;max-width:560px;width:100%;position:relative;margin:auto}
-.quote-close{position:absolute;top:10px;right:12px;width:44px;height:44px;font-size:28px;line-height:1;cursor:pointer;color:var(--text-muted);background:none;border:none}
-.quote-close:hover{color:var(--gold)}
-body.modal-open{overflow:hidden}
-
-.calc-layout{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
-.calc-step-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--text-muted);margin-bottom:12px}
-.calc-packages{display:grid;gap:8px}
-.calc-sizes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.calc-addons{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.calc-quote{position:sticky;top:88px}
-.calc-panel{background:var(--surface-2);border:1px solid rgba(201,168,76,0.35);border-radius:var(--radius-lg);padding:32px}
-.calc-kicker{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--text-muted);margin-bottom:8px}
-.calc-total{font-family:Cinzel,serif;font-size:52px;font-weight:700;color:var(--gold);line-height:1;margin-bottom:20px}
-.calc-breakdown{display:grid;gap:8px;margin-bottom:20px;border-top:1px solid rgba(201,168,76,0.15);padding-top:16px}
-.calc-paynote{font-size:12px;color:var(--text-faint);text-align:center}
-.calc-offer{margin-top:14px;background:linear-gradient(135deg,rgba(201,168,76,0.1),rgba(201,168,76,0.04));border:1px solid var(--gold);border-radius:var(--radius);padding:14px 18px;text-align:center}
-.calc-offer strong{font-family:Cinzel,serif;font-size:20px;color:var(--gold)}
-.calc-offer div{font-size:12px;color:var(--text-muted);margin-top:3px}
-.calc-pkg-btn{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-radius:var(--radius);border:1px solid rgba(201,168,76,0.15);background:var(--surface-2);color:var(--text);cursor:pointer;transition:all 180ms ease;text-align:left;width:100%}
-.calc-pkg-btn:hover{border-color:rgba(201,168,76,0.35)}
-.calc-pkg-btn.active{border-color:var(--gold);background:rgba(201,168,76,0.08)}
-.calc-pkg-btn .pkg-label{font-size:13px;font-weight:600}
-.calc-pkg-btn .pkg-pr{font-size:15px;font-weight:700;color:var(--gold)}
-.calc-size-btn{padding:12px 8px;border-radius:var(--radius);border:1px solid rgba(201,168,76,0.15);background:var(--surface-2);color:var(--text);cursor:pointer;transition:all 180ms ease;text-align:center;width:100%}
-.calc-size-btn:hover{border-color:rgba(201,168,76,0.35)}
-.calc-size-btn.active{border-color:var(--gold);background:rgba(201,168,76,0.08)}
-.calc-size-btn .size-name{font-size:12px;font-weight:600}
-.calc-size-btn .size-note{font-size:11px;color:var(--text-muted);margin-top:4px}
-.calc-addon-label{display:flex;align-items:flex-start;gap:8px;padding:12px;border-radius:var(--radius);border:1px solid rgba(201,168,76,0.15);background:var(--surface-2);font-size:13px;cursor:pointer;transition:all 180ms ease;flex-wrap:wrap;min-height:44px}
-.calc-addon-label:hover{border-color:rgba(201,168,76,0.35)}
-.calc-addon-label input{width:18px;height:18px;accent-color:var(--gold);margin-top:1px;flex-shrink:0;pointer-events:none}
-.calc-addon-label.disabled{opacity:0.45;cursor:not-allowed}
-.addon-price{color:var(--gold);margin-left:auto;white-space:nowrap}
-.addon-note{font-size:12px;color:var(--text-faint);display:block;margin-top:2px;margin-left:23px;line-height:1.4}
-.calc-optional{font-size:12px;font-weight:400;text-transform:none;letter-spacing:0}
-.ba-label{font-size:13px;font-weight:600;color:var(--gold);margin:0 0 8px;letter-spacing:0.04em}
-.gallery-dots{display:none}
-.calc-wide{grid-column:1/-1}
-.calc-row{display:flex;justify-content:space-between;font-size:13px;color:var(--text-muted);padding:4px 0;gap:12px}
-.calc-row.total{font-weight:700;font-size:15px;color:var(--text);border-top:1px solid rgba(201,168,76,0.15);padding-top:10px;margin-top:4px}
-
-@media(max-width:900px){
-  .hero{grid-template-columns:1fr;gap:40px;padding:110px 20px 40px}
-  .packages-grid{grid-template-columns:1fr 1fr}
-  .schedule-wrapper{grid-template-columns:1fr}
-  .process-grid{grid-template-columns:1fr 1fr}
-  .reviews-grid{grid-template-columns:1fr}
-  .why-grid{grid-template-columns:1fr 1fr}
-  .footer-inner{grid-template-columns:1fr 1fr}
-  .nav-cta{display:none}
-  .nav-inner{padding:0 12px;gap:10px}
-  .nav-logo{font-size:15px;min-width:0;max-width:calc(100% - 56px);overflow:hidden}
-  .nav-logo span{display:none}
-  .nav-toggle{display:inline-flex;position:relative;z-index:3;flex:0 0 44px}
-  .nav-links{display:none;position:fixed;top:68px;left:0;right:0;background:#080808;border-bottom:1px solid var(--border);flex-direction:column;padding:8px 20px 16px;gap:0;z-index:220}
-  .nav-links.open{display:flex}
-  .nav-links a{display:block;padding:14px 4px;font-size:16px}
-  .quote-float{display:none}
-  .mobile-dock{display:flex}
-  body{padding-bottom:84px}
-  footer{padding-bottom:24px}
-  .calc-layout{grid-template-columns:1fr}
-  .calc-quote{position:static}
-}
-@media(min-width:901px){
-  footer{padding-bottom:110px}
-}
-@media(max-width:600px){
-  .packages-grid,.why-grid{grid-template-columns:1fr}
-  .process-grid{grid-template-columns:1fr 1fr}
-  .form-row,.quote-row{grid-template-columns:1fr}
-  .contact-strip-inner{flex-direction:column;text-align:center}
-  .contact-strip-actions{justify-content:center}
-  .footer-bottom{flex-direction:column;text-align:center}
-  .calc-sizes{grid-template-columns:1fr}
-  #more-package-grid[hidden]{display:none !important}
-  .why-onyx .section-label,.why-onyx .section-h2,.why-onyx .section-desc{text-align:left}
-  section{padding:8px 16px}
-  .hero{padding:40px 16px 8px;gap:12px}
-  .pkg-photo{height:72px;margin-bottom:8px}
-  .about-photo{height:80px;margin-bottom:8px}
-  .faq-item{padding:10px 12px}
-  .review-source-badge,.addon-note,.calc-paynote,.calc-optional,.pkg-suv-note,.reviewer-loc,.calc-size-btn .size-note{font-size:13px}
-  #package-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px}
-  #package-grid .pkg{flex:0 0 86%;scroll-snap-align:start}
-  #gallery .gallery-photos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:4px}
-  #gallery .gallery-photos figure{flex:0 0 72%;scroll-snap-align:start}
-  #gallery .gallery-photos img{width:100%;aspect-ratio:1;object-fit:cover;height:auto;max-height:none}
-  .gallery-dots{display:flex;justify-content:center;gap:8px;margin:8px 0 4px}
-  .gallery-dot{width:44px;height:44px;border-radius:50%;background:transparent;padding:0;position:relative}
-  .gallery-dot::after{content:'';position:absolute;left:18px;top:18px;width:8px;height:8px;border-radius:50%;background:rgba(201,168,76,.35)}
-  .gallery-dot.on::after{background:var(--gold)}
-  #reviews .reviews-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px}
-  #reviews .review-card{flex:0 0 86%;scroll-snap-align:start}
-  .why-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px}
-  .why-grid .why-card{flex:0 0 86%;scroll-snap-align:start}
-}
-</style>
 </head>
 <body>
-
-<!-- Netlify detects these forms at deploy time. The visible form posts the same fields. -->
 <form name="booking" data-netlify="true" netlify-honeypot="bot-field" hidden>
   <input name="bot-field" aria-hidden="true">
-  <input name="first-name">
-  <input name="last-name">
-  <input name="phone">
-  <input name="email">
-  <input name="package">
-  <input name="vehicle">
-  <input name="travel-zone">
-  <input name="date">
-  <input name="time">
-  <input name="address">
-  <input name="add-ons">
-  <input name="estimated-total">
-  <input name="quote-details">
-  <input name="notes">
+  <input name="first-name"><input name="last-name"><input name="phone"><input name="email">
+  <input name="package"><input name="vehicle"><input name="travel-zone"><input name="date">
+  <input name="time"><input name="address"><input name="add-ons"><input name="estimated-total">
+  <input name="quote-details"><input name="notes">
 </form>
 <form name="onyx-events" data-netlify="true" netlify-honeypot="bot-field" hidden>
   <input name="bot-field" aria-hidden="true">
-  <input name="event">
-  <input name="page">
+  <input name="event"><input name="page">
 </form>
 
 <nav>
   <div class="nav-inner">
-    <a href="#top" class="nav-logo">ONYX MOBILE WASH <span>Premium Detailing · Orange County</span></a>
+    <a href="/" class="nav-logo">ONYX MOBILE WASH <span>Premium Detailing · Orange County</span></a>
     <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
       <span></span><span></span><span></span>
     </button>
     <ul class="nav-links" id="nav-links">
-      <li><a href="#packages">Packages</a></li>
-      <li><a href="#gallery">Gallery</a></li>
-      <li><a href="#reviews">Reviews</a></li>
-      <li><a href="#calculator">Calculator</a></li>
-      <li><a href="#book">Book</a></li>
-      <li><a href="#how-it-works">How It Works</a></li>
+      <li><a href="/packages">Packages</a></li>
+      <li><a href="/gallery">Gallery</a></li>
+      <li><a href="/reviews">Reviews</a></li>
+      <li><a href="/spa-days">Spa Days</a></li>
+      <li><a href="/about">About</a></li>
     </ul>
-    <a href="#book" class="nav-cta">Book Your Detail</a>
+    <a href="/book" class="nav-cta">Book</a>
   </div>
 </nav>
-
-<section id="top" style="padding:0">
-  <div class="hero">
-    <div>
+<section id="top" class="hero-wrap">
+  <div class="hero-media">
+    <picture>
+      <source media="(min-width: 900px)" srcset="/images/jobs/mustang-road-v2-640.webp 640w, /images/jobs/mustang-road-v2-1024.webp 1024w" sizes="520px" type="image/webp">
+      <img class="hero-poster" src="/images/jobs/mustang-hero-v2-640.webp" srcset="/images/jobs/mustang-hero-v2-640.webp 640w, /images/jobs/mustang-hero-v2-1024.webp 1024w" sizes="100vw" width="640" height="480" alt="Dark gray Ford Mustang on the road after a detail by Onyx Mobile Wash" fetchpriority="high">
+    </picture>
+    <div class="hero-shade" aria-hidden="true"></div>
+  </div>
+  <div class="hero-layout">
+    <div class="hero-copy">
       <div class="hero-label">Orange County's Discreet Detail Service</div>
-      <p class="rating-line"><a href="https://www.google.com/maps?cid=706232198678100797" target="_blank" rel="noopener noreferrer">5.0 on Google · 9 reviews</a><a href="https://www.yelp.com/biz/onyx-mobile-wash-la-habra" target="_blank" rel="noopener noreferrer">5.0 on Yelp · 10 reviews</a></p>
       <h1 class="hero-h1">ONYX<br>MOBILE<br>WASH</h1>
       <p class="hero-sub">Premium Detailing. At Your Doorstep.</p>
       <p class="hero-desc">We come to you — your driveway, office, or wherever life takes you. Professional hand detailing performed quietly and efficiently. No car wash tunnels. No shortcuts.</p>
       <div class="hero-actions">
-        <a href="#book" class="btn-primary">Book Your Detail</a>
+        <a href="/book" class="btn-primary">Book Your Detail</a>
         <a href="tel:7146505853" class="btn-secondary">Call</a>
         <a href="sms:7146505853" class="btn-secondary">Text</a>
         <a href="#packages" class="btn-secondary">View Packages</a>
       </div>
-    </div>
-    <div class="hero-visual">
-      <div class="hero-card">
-        <div class="hero-badge">We Come To You</div>
-        <div class="hero-stat-row">
-          <div class="hero-stat"><div class="hero-stat-num">6</div><div class="hero-stat-label">Packages</div></div>
-          <a class="hero-stat" href="https://www.yelp.com/biz/onyx-mobile-wash-la-habra" target="_blank" rel="noopener noreferrer">
-            <div class="hero-stat-num">5.0</div>
-            <div class="hero-stat-label">Yelp · 10 reviews</div>
-          </a>
-          <div class="hero-stat"><div class="hero-stat-num">OC</div><div class="hero-stat-label">Service Area</div></div>
-          <div class="hero-stat"><div class="hero-stat-num" style="font-size:18px">Discreet</div><div class="hero-stat-label">Service</div></div>
-        </div>
-        <div class="hero-discount">
-          <strong>$5 OFF</strong>
-          <span>Your first service · Mention when booking</span>
-        </div>
-        <div class="hero-phone">Call or Text: <strong>714-650-5853</strong></div>
-      </div>
+      <p class="hero-offer"><strong>$5 off</strong> your first service · Mention when booking</p>
+      <ul class="trust-strip">
+        <li><a href="https://www.yelp.com/biz/onyx-mobile-wash-la-habra" target="_blank" rel="noopener noreferrer">5.0 on Yelp · 10 reviews</a></li>
+        <li><a href="https://www.google.com/maps?cid=706232198678100797" target="_blank" rel="noopener noreferrer">5.0 on Google · 9 reviews</a></li>
+        <li>We come to you</li>
+      </ul>
     </div>
   </div>
 </section>
+
 <section id="packages" class="packages-section">
   <div class="section-inner">
     <div class="section-label">Service Menu</div>
     <h2 class="section-h2">Choose Your <em>Package</em></h2>
-    <p class="section-desc">Every package includes professional-grade products and meticulous hand detailing. Mid-size (incl. SUVs): +$5 on Quick Shine and +$10 on Clean Slate and above. Large (vans &amp; trucks): +$10 on Quick Shine and +$20 on Clean Slate and above.</p>
+    <p class="section-desc">Three featured packages. Every package is hand detailing, and we come to you. <a href="/packages">See all packages</a> for the full menu and the price calculator.</p>
     <div id="package-lists">
-    <div class="packages-grid" id="package-grid">
-      <div class="pkg">
-        <div class="pkg-name">The Quick Shine</div>
-        <div class="pkg-price-row"><span class="pkg-price">$45</span><span class="pkg-price-note">/ sedan</span></div>
-        <div class="pkg-suv-note">Mid-size (incl. SUVs) +$5 · Large (vans &amp; trucks) +$10</div>
-        <div class="pkg-divider"></div>
-        <ul class="pkg-features">
-          <li>Exterior hand wash</li>
-          <li>Wheel &amp; tire clean</li>
-          <li>Tire shine</li>
-          <li>Exterior window clean</li>
-          <li>Microfiber hand dry</li>
-        </ul>
-        <img class="pkg-photo" src="/images/jobs/camry-foam-wash-480.webp" srcset="/images/jobs/camry-foam-wash-480.webp 480w, /images/jobs/camry-foam-wash.webp 1200w" sizes="(max-width: 700px) 80vw, 280px" width="1200" height="900" alt="White Toyota Camry covered in foam during an exterior wash" loading="lazy">
-        <button type="button" class="pkg-book-btn" data-package="The Quick Shine" data-price="$45">Book Your Detail</button>
-      </div>
-      <div class="pkg featured">
+      <div class="packages-grid" id="package-grid">
+<div class="pkg featured">
         <div class="pkg-badge">Featured</div>
         <div class="pkg-name">The Clean Slate</div>
         <div class="pkg-price-row"><span class="pkg-price">$70</span><span class="pkg-price-note">/ sedan</span></div>
@@ -594,22 +160,7 @@ body.modal-open{overflow:hidden}
         </ul>
         <button type="button" class="pkg-book-btn" data-package="The Clean Slate" data-price="$70">Book Your Detail</button>
       </div>
-      <div class="pkg">
-        <div class="pkg-name">The Showroom</div>
-        <div class="pkg-price-row"><span class="pkg-price">$100</span><span class="pkg-price-note">/ sedan</span></div>
-        <div class="pkg-suv-note">Mid-size (incl. SUVs) +$10 · Large (vans &amp; trucks) +$20</div>
-        <div class="pkg-divider"></div>
-        <ul class="pkg-features">
-          <li>Everything in Clean Slate, plus:</li>
-          <li>Clay bar treatment</li>
-          <li>Paint decontamination</li>
-          <li>Spray wax protection</li>
-          <li>Trim shine</li>
-        </ul>
-        <img class="pkg-photo" src="/images/jobs/sonata-nline-480.webp" srcset="/images/jobs/sonata-nline-480.webp 480w, /images/jobs/sonata-nline.webp 1200w" sizes="(max-width: 700px) 80vw, 280px" width="1200" height="900" alt="Gray Hyundai Sonata N Line, washed and parked" loading="lazy">
-        <button type="button" class="pkg-book-btn" data-package="The Showroom" data-price="$100">Book Your Detail</button>
-      </div>
-      <div class="pkg featured">
+<div class="pkg featured">
         <div class="pkg-badge">Featured</div>
         <div class="pkg-name">The Refresh</div>
         <div class="pkg-price-row"><span class="pkg-price">$130</span><span class="pkg-price-note">/ sedan</span></div>
@@ -624,22 +175,7 @@ body.modal-open{overflow:hidden}
         <p class="pkg-note">Seat shampoo is $45 extra.</p>
         <button type="button" class="pkg-book-btn" data-package="The Refresh" data-price="$130">Book Your Detail</button>
       </div>
-      <div class="pkg">
-        <div class="pkg-name">The Full Treatment</div>
-        <div class="pkg-price-row"><span class="pkg-price">$180</span><span class="pkg-price-note">/ sedan</span></div>
-        <div class="pkg-suv-note">Mid-size (incl. SUVs) +$10 · Large (vans &amp; trucks) +$20</div>
-        <div class="pkg-divider"></div>
-        <ul class="pkg-features">
-          <li>Everything in The Refresh, plus:</li>
-          <li>Deep interior extraction</li>
-          <li>Leather conditioning</li>
-          <li>Engine bay clean</li>
-          <li>Carnauba wax</li>
-        </ul>
-        <img class="pkg-photo" src="/images/jobs/silverado-white-480.webp" srcset="/images/jobs/silverado-white-480.webp 480w, /images/jobs/silverado-white.webp 1200w" sizes="(max-width: 700px) 80vw, 280px" width="1200" height="900" alt="White Chevrolet Silverado truck, washed and parked" loading="lazy">
-        <button type="button" class="pkg-book-btn" data-package="The Full Treatment" data-price="$180">Book Your Detail</button>
-      </div>
-      <div class="pkg featured">
+<div class="pkg featured">
         <div class="pkg-badge">Featured</div>
         <div class="pkg-name">Onyx Platinum</div>
         <div class="pkg-price-row"><span class="pkg-price">$295</span><span class="pkg-price-note">/ sedan</span></div>
@@ -652,116 +188,40 @@ body.modal-open{overflow:hidden}
           <li>Metal polish</li>
           <li>Onyx final touch</li>
         </ul>
-        <img class="pkg-photo" src="/images/jobs/mercedes-cla-480.webp" srcset="/images/jobs/mercedes-cla-480.webp 480w, /images/jobs/mercedes-cla.webp 1200w" sizes="(max-width: 700px) 80vw, 280px" width="1200" height="900" alt="White Mercedes-Benz CLA sedan, washed and parked" loading="lazy">
+        <div class="ratio-box"><img class="pkg-photo" src="/images/jobs/kia-soul-driveway-480.webp" srcset="/images/jobs/kia-soul-driveway-480.webp 480w, /images/jobs/kia-soul-driveway.webp 1200w" sizes="(max-width: 700px) 80vw, 280px" width="480" height="360" alt="Gray Kia Soul in a driveway with the doors open and floor mats out" loading="lazy"></div>
         <button type="button" class="pkg-book-btn" data-package="Onyx Platinum" data-price="$295">Book Your Detail</button>
       </div>
+      </div>
     </div>
-    <button type="button" class="more-packages" id="more-packages" aria-expanded="false" aria-controls="more-package-grid">Compare all 6 packages</button>
-    <div class="packages-grid" id="more-package-grid" hidden></div>
-    </div>
-    <p class="ceramic-note"><strong>Ceramic Coating</strong> — Quote by request.</p>
-    <div id="travel-zones" class="travel-zones">
-      <h3>Travel</h3>
-      <p>Measured from La Habra.</p>
-      <ul>
-        <li>Zone 1: up to 15 miles. No travel charge.</li>
-        <li>Zone 2: 16–20 miles. $15 on The Quick Shine and The Clean Slate only.</li>
-        <li>Zone 3: 21+ miles. $25 on The Quick Shine, The Clean Slate, The Showroom, and The Refresh.</li>
-        <li>The Full Treatment and Onyx Platinum: no travel charge in any zone.</li>
-      </ul>
-    </div>
+    <a class="see-all-link" href="/packages">See all packages</a>
   </div>
 </section>
+<div class="photo-band">
+  <img src="/images/jobs/silverado-white-480.webp" srcset="/images/jobs/silverado-white-480.webp 480w, /images/jobs/silverado-white.webp 1200w" sizes="100vw" width="480" height="360" alt="White Chevrolet Silverado truck, washed and parked" loading="lazy">
+</div>
 <section id="gallery">
   <div class="section-inner">
     <div class="section-label">Gallery</div>
     <h2 class="section-h2">Client <em>Cars</em></h2>
-    <div id="gallery-groups">
-      <div class="gallery-group">
-        <h3>The Refresh</h3>
-        <div class="gallery-photos">
-          <figure>
-            <img src="/images/cindy-accord-exterior.webp" srcset="/images/cindy-accord-exterior-800.webp 662w, /images/cindy-accord-exterior.webp 828w" sizes="(max-width: 700px) 100vw, 320px" width="828" height="1000" alt="White Honda Accord exterior after The Refresh" loading="lazy">
-          </figure>
-          <figure>
-            <img src="/images/cindy-accord-interior.webp" srcset="/images/cindy-accord-interior-800.webp 600w, /images/cindy-accord-interior.webp 750w" sizes="(max-width: 700px) 100vw, 320px" width="750" height="1000" alt="White Honda Accord interior after The Refresh" loading="lazy">
-          </figure>
-          <figure>
-            <img src="/images/cindy-accord-rear.webp" srcset="/images/cindy-accord-rear-800.webp 472w, /images/cindy-accord-rear.webp 590w" sizes="(max-width: 700px) 100vw, 320px" width="590" height="1000" alt="White Honda Accord rear after The Refresh" loading="lazy">
-          </figure>
-          <figure>
-            <img src="/images/jobs/kia-soul-driveway-480.webp" srcset="/images/jobs/kia-soul-driveway-480.webp 480w, /images/jobs/kia-soul-driveway.webp 1200w" sizes="(max-width: 700px) 80vw, 320px" width="1200" height="900" alt="Gray Kia Soul in a driveway with the doors open and floor mats out" loading="lazy">
-          </figure>
-        </div>
-        <button type="button" class="pkg-book-btn" id="book-refresh">Book this package</button>
-      </div>
-      <div class="gallery-group">
-        <h3>Recent work</h3>
-        <div class="gallery-photos">
-          <figure>
-            <img src="/images/jobs/camry-foam-wash-480.webp" srcset="/images/jobs/camry-foam-wash-480.webp 480w, /images/jobs/camry-foam-wash.webp 1200w" sizes="(max-width: 700px) 80vw, 320px" width="1200" height="900" alt="White Toyota Camry covered in foam during an exterior wash" loading="lazy">
-          </figure>
-          <figure>
-            <img src="/images/jobs/mercedes-cla-480.webp" srcset="/images/jobs/mercedes-cla-480.webp 480w, /images/jobs/mercedes-cla.webp 1200w" sizes="(max-width: 700px) 80vw, 320px" width="1200" height="900" alt="White Mercedes-Benz CLA sedan, washed and parked" loading="lazy">
-          </figure>
-          <figure>
-            <img src="/images/jobs/sonata-nline-480.webp" srcset="/images/jobs/sonata-nline-480.webp 480w, /images/jobs/sonata-nline.webp 1200w" sizes="(max-width: 700px) 80vw, 320px" width="1200" height="900" alt="Gray Hyundai Sonata N Line, washed and parked" loading="lazy">
-          </figure>
-          <figure>
-            <img src="/images/jobs/silverado-white-480.webp" srcset="/images/jobs/silverado-white-480.webp 480w, /images/jobs/silverado-white.webp 1200w" sizes="(max-width: 700px) 80vw, 320px" width="1200" height="900" alt="White Chevrolet Silverado truck, washed and parked" loading="lazy">
-          </figure>
-          <figure>
-            <img src="/images/ford-mustang.webp" srcset="/images/ford-mustang-800.webp 572w, /images/ford-mustang.webp 715w" sizes="(max-width: 700px) 100vw, 320px" width="715" height="1000" alt="Gray Ford Mustang exterior" loading="lazy">
-          </figure>
-          <figure>
-            <p class="ba-label">Before / After</p>
-            <img src="/images/tesla-bumper.webp" srcset="/images/tesla-bumper-800.webp 800w, /images/tesla-bumper.webp 1000w" sizes="(max-width: 700px) 80vw, 320px" width="1000" height="1000" alt="Silver Tesla bumper, before and after in one photo" loading="lazy">
-            <figcaption>Took care of the scratches and scuffs</figcaption>
-          </figure>
-          <figure>
-            <img src="/images/tesla-interior.webp" srcset="/images/tesla-interior-800.webp 800w, /images/tesla-interior.webp 1000w" sizes="(max-width: 700px) 100vw, 320px" width="1000" height="750" alt="White Tesla interior" loading="lazy">
-          </figure>
-          <figure>
-            <img src="/images/porsche-911s.webp" srcset="/images/porsche-911s-800.webp 800w, /images/porsche-911s.webp 1000w" sizes="(max-width: 700px) 100vw, 320px" width="1000" height="398" alt="White Porsche 911 Turbo cabriolet and blue Porsche 911 Turbo" loading="lazy">
-          </figure>
-          <figure>
-            <img src="/images/gmc-denali-hd.webp" srcset="/images/gmc-denali-hd-800.webp 800w, /images/gmc-denali-hd.webp 1000w" sizes="(max-width: 700px) 100vw, 320px" width="1000" height="750" alt="White GMC Denali HD truck exterior" loading="lazy">
-          </figure>
-          <figure>
-            <img src="/images/jeep-wrangler.webp" srcset="/images/jeep-wrangler-800.webp 800w, /images/jeep-wrangler.webp 1000w" sizes="(max-width: 700px) 100vw, 320px" width="1000" height="750" alt="White Jeep Wrangler Rubicon exterior" loading="lazy">
-          </figure>
-          <figure>
-            <img src="/images/chevrolet-traverse.webp" srcset="/images/chevrolet-traverse-800.webp 800w, /images/chevrolet-traverse.webp 1000w" sizes="(max-width: 700px) 100vw, 320px" width="1000" height="750" alt="White Chevrolet Traverse exterior" loading="lazy">
-          </figure>
-          <figure>
-            <img src="/images/mazda-miata.webp" srcset="/images/mazda-miata-800.webp 800w, /images/mazda-miata.webp 1000w" sizes="(max-width: 700px) 100vw, 320px" width="1000" height="750" alt="Silver Mazda MX-5 Miata exterior" loading="lazy">
-          </figure>
-          <figure>
-            <img src="/images/acura-nsx.webp" srcset="/images/acura-nsx-800.webp 800w, /images/acura-nsx.webp 1000w" sizes="(max-width: 700px) 100vw, 320px" width="1000" height="622" alt="Orange Acura NSX exterior" loading="lazy">
-          </figure>
-          <figure>
-            <img src="/images/lexus-sedan.webp" srcset="/images/lexus-sedan-800.webp 800w, /images/lexus-sedan.webp 1000w" sizes="(max-width: 700px) 100vw, 320px" width="1000" height="750" alt="Gray Lexus sedan exterior" loading="lazy">
-          </figure>
-          <figure>
-            <img src="/images/toyota-suv.webp" srcset="/images/toyota-suv-800.webp 800w, /images/toyota-suv.webp 1000w" sizes="(max-width: 700px) 100vw, 320px" width="1000" height="750" alt="Silver Toyota Highlander exterior" loading="lazy">
-          </figure>
-          <figure>
-            <img src="/images/ram-hd.webp" srcset="/images/ram-hd-800.webp 800w, /images/ram-hd.webp 1000w" sizes="(max-width: 700px) 100vw, 320px" width="1000" height="750" alt="White Ram HD truck exterior" loading="lazy">
-          </figure>
-        </div>
-        <button type="button" class="pkg-book-btn" id="open-calculator">Open the calculator</button>
-      </div>
+    <div class="gallery-photos">
+      <figure><img src="/images/jobs/camry-foam-wash-480.webp" srcset="/images/jobs/camry-foam-wash-480.webp 480w, /images/jobs/camry-foam-wash.webp 1200w" sizes="(max-width: 700px) 72vw, 320px" width="1200" height="900" alt="White Toyota Camry covered in foam during an exterior wash" loading="lazy"></figure>
+      <figure><img src="/images/jobs/kia-soul-driveway-480.webp" srcset="/images/jobs/kia-soul-driveway-480.webp 480w, /images/jobs/kia-soul-driveway.webp 1200w" sizes="(max-width: 700px) 72vw, 320px" width="1200" height="900" alt="Gray Kia Soul in a driveway with the doors open and floor mats out" loading="lazy"></figure>
+      <figure>
+        <p class="ba-label">Before / After</p>
+        <img src="/images/tesla-bumper.webp" srcset="/images/tesla-bumper-800.webp 800w, /images/tesla-bumper.webp 1000w" sizes="(max-width: 700px) 72vw, 320px" width="1000" height="1000" alt="Silver Tesla bumper, before and after in one photo" loading="lazy">
+      </figure>
+      <figure><img src="/images/jobs/sonata-nline-480.webp" srcset="/images/jobs/sonata-nline-480.webp 480w, /images/jobs/sonata-nline.webp 1200w" sizes="(max-width: 700px) 72vw, 320px" width="480" height="360" alt="Gray Hyundai Sonata N Line, washed and parked" loading="lazy"></figure>
     </div>
+    <a class="see-all-link" href="/gallery">See all photos</a>
   </div>
 </section>
 <section id="reviews">
   <div class="section-inner">
     <div class="section-label">What Customers Say</div>
     <h2 class="section-h2">Real <em>Reviews</em></h2>
-    <p class="section-desc" style="margin-bottom:16px">Serving Orange County one driveway at a time. Real client cars detailed by Onyx.</p>
-    <p class="rating-line" style="margin-bottom:28px"><a href="https://www.google.com/maps?cid=706232198678100797" target="_blank" rel="noopener noreferrer">5.0 on Google · 9 reviews</a><a href="https://www.yelp.com/biz/onyx-mobile-wash-la-habra" target="_blank" rel="noopener noreferrer">5.0 on Yelp · 10 reviews</a></p>
+    <p class="rating-line"><a href="https://www.google.com/maps?cid=706232198678100797" target="_blank" rel="noopener noreferrer">5.0 on Google · 9 reviews</a><a href="https://www.yelp.com/biz/onyx-mobile-wash-la-habra" target="_blank" rel="noopener noreferrer">5.0 on Yelp · 10 reviews</a></p>
     <div class="reviews-grid">
-      <div class="review-card">
+<div class="review-card">
         <div class="review-stars" aria-label="5 stars">
           <svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
           <svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
@@ -783,7 +243,7 @@ body.modal-open{overflow:hidden}
           </div>
         </div>
       </div>
-      <div class="review-card">
+<div class="review-card">
         <div class="review-stars" aria-label="5 stars">
           <svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
           <svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
@@ -804,7 +264,7 @@ body.modal-open{overflow:hidden}
           </div>
         </div>
       </div>
-      <div class="review-card">
+<div class="review-card">
         <div class="review-stars" aria-label="5 stars">
           <svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
           <svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
@@ -826,590 +286,50 @@ body.modal-open{overflow:hidden}
           </div>
         </div>
       </div>
-      <article class="review-card">
-        <div class="review-stars" aria-label="5 stars"><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
-        <span class="review-source-badge">Yelp</span>
-        <div class="review-text" id="review-alex">
-            <p>Amazing experience from start to finish! The service was professional, convenient, and the attention to detail was outstanding. My car came out looking brand new as I requested for an interior and exterior detail. I was really impressed with the quality of the work. Having them come directly to me made the whole process even easier. Great value for the price, and I&#x27;ll definitely be using Onyx Mobile Wash again. Highly recommend!</p>
-        </div>
-        <button type="button" class="review-read" hidden aria-expanded="false" aria-controls="review-alex">Read more</button>
-        <div class="reviewer">
-          <div class="reviewer-avatar" style="background:rgba(201,168,76,0.15);color:var(--gold)" aria-hidden="true">A</div>
-          <div>
-            <div class="reviewer-name">Alex O.</div>
-            <div class="reviewer-loc"><time datetime="2026-09-08">Sep 8, 2026</time></div>
-          </div>
-        </div>
-      </article>
     </div>
-    <details class="reviews-more" id="all-reviews">
-      <summary><span class="see-all">See all reviews</span><span class="fewer">Show fewer reviews</span></summary>
-      <div class="reviews-grid">
-      <article class="review-card">
-        <div class="review-stars" aria-label="5 stars"><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
-        <span class="review-source-badge">Yelp</span>
-        <div class="review-text" id="review-yelp-1">
-            <p>HIGHLY RECOMMEND ONYX!! EXCELLENT SERVICE AND QUALITY!</p>
-            <p>Tony came to my home and took excellent care of my truck and sedan. Everything was spotless and still smells so good and believe me that it was not an easy feat. He had already given me a cost estimate days prior and was very accommodating to my limited availability. It had been a long time since I paid attention to my cars and they desperately needed deep cleaning TLC.</p>
-            <p>I will definitely be using Onyx again! In fact, Tony has already given me great advice on what my truck needs to get back to its glory (it&#x27;s over 20 years old) and what he can do to help.</p>
-            <p>You can tell the care he has for his customers and his business is genuine.</p>
-        </div>
-        <button type="button" class="review-read" hidden aria-expanded="false" aria-controls="review-yelp-1">Read more</button>
-        <div class="reviewer">
-          <div class="reviewer-avatar" style="background:rgba(201,168,76,0.15);color:var(--gold)" aria-hidden="true">J</div>
-          <div>
-            <div class="reviewer-name">Jen</div>
-            <div class="reviewer-loc"><time datetime="2026-08-19">Aug 19, 2026</time></div>
-          </div>
-        </div>
-      </article>
-      <article class="review-card">
-        <div class="review-stars" aria-label="5 stars"><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
-        <span class="review-source-badge">Yelp</span>
-        <div class="review-text" id="review-yelp-2">
-            <p>5/5 Stars! Onyx Mobile Car Wash came right to my house for a detail and did a phenomenal job. It really gave my car a whole new life! Super convenient and professional, highly recommend.</p>
-        </div>
-        <button type="button" class="review-read" hidden aria-expanded="false" aria-controls="review-yelp-2">Read more</button>
-        <div class="reviewer">
-          <div class="reviewer-avatar" style="background:rgba(201,168,76,0.15);color:var(--gold)" aria-hidden="true">Y</div>
-          <div>
-            <div class="reviewer-name">Young K.</div>
-            <div class="reviewer-loc"><time datetime="2026-07-27">Jul 27, 2026</time></div>
-          </div>
-        </div>
-      </article>
-      <article class="review-card">
-        <div class="review-stars" aria-label="5 stars"><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
-        <span class="review-source-badge">Yelp</span>
-        <div class="review-photos single">
-          <button type="button" class="review-photo" data-full="/images/reviews/walter-1.webp">
-            <img src="/images/reviews/walter-1-400.webp" srcset="/images/reviews/walter-1-400.webp 400w, /images/reviews/walter-1.webp 800w" sizes="(max-width: 700px) 84vw, 220px" width="800" height="600" alt="Photo from Walter L.'s Yelp review of Onyx Mobile Wash" loading="lazy">
-          </button>
-        </div>
-        <div class="review-text" id="review-yelp-3">
-            <p>Onyx was extremely quick in their response and their quote was extremely fair. Onyx was able to provide next day service as opposed to several other business I had looked into. Anthony did a great job cleaning and detailing my Toyota Highlander. I definitely will be recommending Onyx to friends and family</p>
-        </div>
-        <button type="button" class="review-read" hidden aria-expanded="false" aria-controls="review-yelp-3">Read more</button>
-        <div class="reviewer">
-          <div class="reviewer-avatar" style="background:rgba(201,168,76,0.15);color:var(--gold)" aria-hidden="true">W</div>
-          <div>
-            <div class="reviewer-name">Walter L.</div>
-            <div class="reviewer-loc"><time datetime="2026-07-27">Jul 27, 2026</time></div>
-          </div>
-        </div>
-      </article>
-      <article class="review-card">
-        <div class="review-stars" aria-label="5 stars"><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
-        <span class="review-source-badge">Yelp</span>
-        <div class="review-photos single">
-          <button type="button" class="review-photo" data-full="/images/reviews/ricardo-1.webp">
-            <img src="/images/reviews/ricardo-1-400.webp" srcset="/images/reviews/ricardo-1-400.webp 400w, /images/reviews/ricardo-1.webp 800w" sizes="(max-width: 700px) 84vw, 220px" width="800" height="600" alt="Photo from Ricardo M.'s Yelp review of Onyx Mobile Wash" loading="lazy">
-          </button>
-        </div>
-        <div class="review-text" id="review-yelp-4">
-            <p>Just had my Kia Soul washed by Onyx Mobile Wash and I&#x27;m really happy with the results! Tony was punctual, professional, and did a thorough job on both the exterior and interior. The car looks great and the whole process was quick and hassle-free. Highly recommend for anyone looking for reliable mobile car wash service in Pico Rivera.</p>
-        </div>
-        <button type="button" class="review-read" hidden aria-expanded="false" aria-controls="review-yelp-4">Read more</button>
-        <div class="reviewer">
-          <div class="reviewer-avatar" style="background:rgba(201,168,76,0.15);color:var(--gold)" aria-hidden="true">R</div>
-          <div>
-            <div class="reviewer-name">Ricardo M.</div>
-            <div class="reviewer-loc"><time datetime="2026-07-24">Jul 24, 2026</time></div>
-          </div>
-        </div>
-      </article>
-      <article class="review-card">
-        <div class="review-stars" aria-label="5 stars"><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
-        <span class="review-source-badge">Yelp</span>
-        <div class="review-photos">
-          <button type="button" class="review-photo" data-full="/images/reviews/charmaine-1.webp">
-            <img src="/images/reviews/charmaine-1-400.webp" srcset="/images/reviews/charmaine-1-400.webp 400w, /images/reviews/charmaine-1.webp 800w" sizes="(max-width: 700px) 42vw, 160px" width="800" height="600" alt="Photo from Charmaine P.'s Yelp review of Onyx Mobile Wash" loading="lazy">
-          </button>
-          <button type="button" class="review-photo" data-full="/images/reviews/charmaine-2.webp">
-            <img src="/images/reviews/charmaine-2-400.webp" srcset="/images/reviews/charmaine-2-400.webp 400w, /images/reviews/charmaine-2.webp 800w" sizes="(max-width: 700px) 42vw, 160px" width="800" height="800" alt="Took care of the scratches and scuffs" loading="lazy">
-          </button>
-          <button type="button" class="review-photo" data-full="/images/reviews/charmaine-3.webp">
-            <img src="/images/reviews/charmaine-3-400.webp" srcset="/images/reviews/charmaine-3-400.webp 400w, /images/reviews/charmaine-3.webp 800w" sizes="(max-width: 700px) 42vw, 160px" width="800" height="600" alt="All the food crumbs stuck in the crevices are all gone" loading="lazy">
-          </button>
-        </div>
-        <div class="review-text" id="review-yelp-5">
-            <p>I was blown away at the exceptional service that this car wash company provided. I looked into several mobile car wash companies but chose this one because there was no hassle. The convenience of having a professional car wash come to me saved me valuable time, and the attention to detail exceeded my expectations.</p>
-            <p>My car looked amazing. Every surface was meticulously cleaned and had a stunning showroom shine. I was even more impressed by the attention to detail to the inside, even areas where others might have overlooked.</p>
-            <p>The technician, Tony, was professional, courteous and incredibly knowledgeable. He explained how even the products they use not only clean but protect the vehicle, while drive thru car washes can be damaging to the finish. There are several packages that they offer according to what you are looking for but , honestly, your car will look transformed with any of them. I do recommend getting the exterior and interior cleaned to really get your vehicle looking its best.</p>
-        </div>
-        <button type="button" class="review-read" hidden aria-expanded="false" aria-controls="review-yelp-5">Read more</button>
-        <div class="reviewer">
-          <div class="reviewer-avatar" style="background:rgba(201,168,76,0.15);color:var(--gold)" aria-hidden="true">C</div>
-          <div>
-            <div class="reviewer-name">Charmaine P.</div>
-            <div class="reviewer-loc"><time datetime="2026-07-09">Jul 9, 2026</time></div>
-          </div>
-        </div>
-      </article>
-      <article class="review-card">
-        <div class="review-stars" aria-label="5 stars"><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
-        <span class="review-source-badge">Yelp</span>
-        <div class="review-photos">
-          <button type="button" class="review-photo" data-full="/images/reviews/valerie-1.webp">
-            <img src="/images/reviews/valerie-1-400.webp" srcset="/images/reviews/valerie-1-400.webp 400w, /images/reviews/valerie-1.webp 715w" sizes="(max-width: 700px) 42vw, 160px" width="715" height="1000" alt="Photo from Valerie G.'s Yelp review of Onyx Mobile Wash" loading="lazy">
-          </button>
-          <button type="button" class="review-photo" data-full="/images/reviews/valerie-2.webp">
-            <img src="/images/reviews/valerie-2-400.webp" srcset="/images/reviews/valerie-2-400.webp 400w, /images/reviews/valerie-2.webp 800w" sizes="(max-width: 700px) 42vw, 160px" width="800" height="446" alt="Photo from Valerie G.'s Yelp review of Onyx Mobile Wash" loading="lazy">
-          </button>
-        </div>
-        <div class="review-text" id="review-yelp-6">
-            <p>My husband&#x27;s Mustang was detailed by Tony in La Habra, and we&#x27;re both beyond impressed with the results. He performed a stage 1 paint correction that brought back an incredible shine to the exterior, along with a complete interior detail that left every surface spotless. My husband loves showing up to his client meetings with a car that looks this clean and polished. Tony was punctual, professional, and clearly took great pride in his work -- we&#x27;d highly recommend him to any Mustang owner looking to bring their car back to life.</p>
-        </div>
-        <button type="button" class="review-read" hidden aria-expanded="false" aria-controls="review-yelp-6">Read more</button>
-        <div class="reviewer">
-          <div class="reviewer-avatar" style="background:rgba(201,168,76,0.15);color:var(--gold)" aria-hidden="true">V</div>
-          <div>
-            <div class="reviewer-name">Valerie G.</div>
-            <div class="reviewer-loc"><time datetime="2026-07-08">Jul 8, 2026</time></div>
-          </div>
-        </div>
-      </article>
-      <article class="review-card">
-        <div class="review-stars" aria-label="5 stars"><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
-        <span class="review-source-badge">Yelp</span>
-        <div class="review-photos">
-          <button type="button" class="review-photo" data-full="/images/reviews/adamari-1.webp">
-            <img src="/images/reviews/adamari-1-400.webp" srcset="/images/reviews/adamari-1-400.webp 400w, /images/reviews/adamari-1.webp 750w" sizes="(max-width: 700px) 42vw, 160px" width="750" height="1000" alt="Photo from Adamari P.'s Yelp review of Onyx Mobile Wash" loading="lazy">
-          </button>
-          <button type="button" class="review-photo" data-full="/images/reviews/adamari-2.webp">
-            <img src="/images/reviews/adamari-2-400.webp" srcset="/images/reviews/adamari-2-400.webp 400w, /images/reviews/adamari-2.webp 800w" sizes="(max-width: 700px) 42vw, 160px" width="800" height="600" alt="Photo from Adamari P.'s Yelp review of Onyx Mobile Wash" loading="lazy">
-          </button>
-          <button type="button" class="review-photo" data-full="/images/reviews/adamari-3.webp">
-            <img src="/images/reviews/adamari-3-400.webp" srcset="/images/reviews/adamari-3-400.webp 400w, /images/reviews/adamari-3.webp 750w" sizes="(max-width: 700px) 42vw, 160px" width="750" height="1000" alt="Photo from Adamari P.'s Yelp review of Onyx Mobile Wash" loading="lazy">
-          </button>
-        </div>
-        <div class="review-text" id="review-yelp-7">
-            <p>Tony has amazing communication skills and on time. I had a stain in the back seat and he removed it and looks perfect! My car looks brand new again and smells amazing, thank you Tony! Would definitely book again.</p>
-        </div>
-        <button type="button" class="review-read" hidden aria-expanded="false" aria-controls="review-yelp-7">Read more</button>
-        <div class="reviewer">
-          <div class="reviewer-avatar" style="background:rgba(201,168,76,0.15);color:var(--gold)" aria-hidden="true">A</div>
-          <div>
-            <div class="reviewer-name">Adamari P.</div>
-            <div class="reviewer-loc"><time datetime="2026-07-06">Jul 6, 2026</time></div>
-          </div>
-        </div>
-      </article>
-      <article class="review-card">
-        <div class="review-stars" aria-label="5 stars"><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
-        <span class="review-source-badge">Yelp</span>
-        <div class="review-photos">
-          <button type="button" class="review-photo" data-full="/images/reviews/shely-1.webp">
-            <img src="/images/reviews/shely-1-400.webp" srcset="/images/reviews/shely-1-400.webp 400w, /images/reviews/shely-1.webp 563w" sizes="(max-width: 700px) 42vw, 160px" width="563" height="1000" alt="Photo from Shely A.'s Yelp review of Onyx Mobile Wash" loading="lazy">
-          </button>
-          <button type="button" class="review-photo" data-full="/images/reviews/shely-2.webp">
-            <img src="/images/reviews/shely-2-400.webp" srcset="/images/reviews/shely-2-400.webp 400w, /images/reviews/shely-2.webp 581w" sizes="(max-width: 700px) 42vw, 160px" width="581" height="1000" alt="Photo from Shely A.'s Yelp review of Onyx Mobile Wash" loading="lazy">
-          </button>
-          <button type="button" class="review-photo" data-full="/images/reviews/shely-3.webp">
-            <img src="/images/reviews/shely-3-400.webp" srcset="/images/reviews/shely-3-400.webp 400w, /images/reviews/shely-3.webp 800w" sizes="(max-width: 700px) 42vw, 160px" width="800" height="378" alt="Photo from Shely A.'s Yelp review of Onyx Mobile Wash" loading="lazy">
-          </button>
-        </div>
-        <div class="review-text" id="review-yelp-8" lang="es">
-            <p>Tony hizo un excelente trabajo con mi Toyota Camry en Garden Grove. El carro quedó impecable, bien limpio y con muy buen acabado. Fue muy amable, puntual y se notó que le puso mucho cuidado a cada detalle. Estoy muy satisfecha con el servicio y definitivamente lo recomiendo.</p>
-        </div>
-        <button type="button" class="review-read" hidden aria-expanded="false" aria-controls="review-yelp-8">Read more</button>
-        <div class="reviewer">
-          <div class="reviewer-avatar" style="background:rgba(201,168,76,0.15);color:var(--gold)" aria-hidden="true">S</div>
-          <div>
-            <div class="reviewer-name">Shely A.</div>
-            <div class="reviewer-loc"><time datetime="2026-07-06">Jul 6, 2026</time></div>
-          </div>
-        </div>
-      </article>
-      <article class="review-card">
-        <div class="review-stars" aria-label="5 stars"><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="review-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
-        <span class="review-source-badge">Yelp</span>
-        <div class="review-text" id="review-yelp-9">
-            <p>Arrived on time and was very thorough with the wash and interior cleaning. Leaving my car looking like it did the first day it came home. Will definitely be a returning customer.</p>
-        </div>
-        <button type="button" class="review-read" hidden aria-expanded="false" aria-controls="review-yelp-9">Read more</button>
-        <div class="reviewer">
-          <div class="reviewer-avatar" style="background:rgba(201,168,76,0.15);color:var(--gold)" aria-hidden="true">D</div>
-          <div>
-            <div class="reviewer-name">Daniel P.</div>
-            <div class="reviewer-loc"><time datetime="2026-07-01">Jul 1, 2026</time></div>
-          </div>
-        </div>
-      </article>
-      </div>
-    </details>
+    <a class="see-all-link" href="/reviews">Read all reviews</a>
   </div>
 </section>
-<section id="calculator" style="background:var(--surface)">
+<section id="spa-days">
   <div class="section-inner">
-    <div class="section-label">Instant Quote</div>
-    <h2 class="section-h2">Build Your <em>Price</em></h2>
-    <p class="section-desc">Select your package, vehicle size, and any add-ons. Your total updates live — no surprises, no hidden fees.</p>
-    <div class="calc-layout">
-      <div>
-        <div style="margin-bottom:24px">
-          <div class="calc-step-label">01 — Choose a Package</div>
-          <div id="calc-packages" class="calc-packages"></div>
-        </div>
-        <div style="margin-bottom:24px">
-          <div class="calc-step-label">02 — Vehicle Size</div>
-          <div class="calc-sizes" id="calc-sizes">
-            <button type="button" class="calc-size-btn active" data-size="sedan" aria-pressed="true">
-              <div class="size-name">Sedan / Coupe</div>
-              <div class="size-note">No upcharge</div>
-            </button>
-            <button type="button" class="calc-size-btn" data-size="midsize" aria-pressed="false">
-              <div class="size-name">Mid-size (incl. SUVs)</div>
-              <div class="size-note" id="midsize-note">+$5 or +$10</div>
-            </button>
-            <button type="button" class="calc-size-btn" data-size="van" aria-pressed="false">
-              <div class="size-name">Large (vans &amp; trucks)</div>
-              <div class="size-note" id="van-note">+$10 or +$20</div>
-            </button>
-          </div>
-        </div>
-        <div style="margin-bottom:24px">
-          <div class="calc-step-label">03 — Travel zone</div>
-          <div class="calc-sizes" id="calc-zones">
-            <button type="button" class="calc-size-btn active" data-zone="1" aria-pressed="true">
-              <div class="size-name">Zone 1</div>
-              <div class="size-note">Up to 15 miles from La Habra. No travel charge.</div>
-            </button>
-            <button type="button" class="calc-size-btn" data-zone="2" aria-pressed="false">
-              <div class="size-name">Zone 2</div>
-              <div class="size-note">16–20 miles from La Habra. $15 on Quick Shine and Clean Slate.</div>
-            </button>
-            <button type="button" class="calc-size-btn" data-zone="3" aria-pressed="false">
-              <div class="size-name">Zone 3</div>
-              <div class="size-note">21+ miles from La Habra. $25 on Quick Shine through The Refresh.</div>
-            </button>
-          </div>
-        </div>
-        <div>
-          <div class="calc-step-label">04 — Add-Ons <span class="calc-optional">(Optional)</span></div>
-          <div class="calc-addons" id="calc-addons">
-            <label class="calc-addon-label" for="addon-pet"><input id="addon-pet" type="checkbox" value="55" data-name="Pet hair removal"> Pet hair removal <span class="addon-price">+$55</span></label>
-            <label class="calc-addon-label" for="addon-odor"><input id="addon-odor" type="checkbox" value="55" data-name="Disinfection / odor"> Disinfection / odor <span class="addon-price">+$55</span></label>
-            <label class="calc-addon-label" for="addon-leather"><input id="addon-leather" type="checkbox" value="25" data-name="Leather conditioning"> Leather conditioning <span class="addon-price">+$25</span></label>
-            <label class="calc-addon-label" for="addon-bed"><input id="addon-bed" type="checkbox" value="25" data-name="Truck bed rinse"> Truck bed rinse <span class="addon-price">+$25</span></label>
-            <label class="calc-addon-label" for="addon-engine"><input id="addon-engine" type="checkbox" value="40" data-name="Engine bay detail"> Engine bay detail <span class="addon-price">+$40</span></label>
-            <label class="calc-addon-label" for="addon-clay"><input id="addon-clay" type="checkbox" value="60" data-name="Clay / decon boost"> Clay / decon boost <span class="addon-price">+$60</span></label>
-            <label class="calc-addon-label" for="addon-water"><input id="addon-water" type="checkbox" value="80" data-name="Water spot removal"> Water spot removal <span class="addon-price">+$80</span></label>
-            <label class="calc-addon-label" for="addon-shampoo"><input id="addon-shampoo" type="checkbox" value="45" data-name="Seat shampoo"> Seat shampoo <span class="addon-price">+$45</span></label>
-            <label class="calc-addon-label calc-wide" for="addon-stain">
-              <input id="addon-stain" type="checkbox" value="35" data-name="Stain treatment">
-              Stain treatment <span class="addon-price">+$35</span>
-              <span class="addon-note">Heavy staining should choose Seat shampoo ($45).</span>
-            </label>
-            <label class="calc-addon-label calc-wide" for="addon-paint1">
-              <input id="addon-paint1" type="checkbox" value="175" data-name="Paint Correction Stage 1">
-              Paint Correction Stage 1 <span class="addon-price">+$175</span>
-              <span class="addon-note">Light swirls &amp; scratches — single-stage machine polish + sealant</span>
-            </label>
-            <label class="calc-addon-label calc-wide" for="addon-paint2">
-              <input id="addon-paint2" type="checkbox" value="300" data-name="Paint Correction Stage 2">
-              Paint Correction Stage 2 <span class="addon-price">+$300</span>
-              <span class="addon-note">Heavy scratches &amp; oxidation — two-stage polish + carnauba wax finish</span>
-            </label>
-          </div>
-        </div>
-      </div>
-      <div class="calc-quote">
-        <div class="calc-panel">
-          <div class="calc-kicker">Your Quote</div>
-          <div id="calc-total" class="calc-total" aria-live="polite">$0</div>
-          <div id="calc-breakdown" class="calc-breakdown">
-            <div style="color:var(--text-muted);font-size:13px">Select a package above to see your quote.</div>
-          </div>
-          <a href="#book" class="btn-primary" id="calc-book" style="display:block;margin-bottom:10px">Book Your Detail</a>
-          <p class="calc-paynote">No payment now. Replies same evening.</p>
-        </div>
-        <div class="calc-offer">
-          <strong>$5 OFF</strong>
-          <div>Your first service — mention when booking</div>
-        </div>
-      </div>
-    </div>
+    <div class="section-label">For properties and offices</div>
+    <h2 class="section-h2">On-site <em>Spa Days</em></h2>
+    <p class="section-desc">Mr. Tony and his crew set up at HOAs, apartment complexes, offices, and parking structures. Residents or employees can get a wash or a detail. Request a group quote. There is no minimum number of cars.</p>
+    <a class="btn-primary" href="/spa-days">Request a group quote</a>
   </div>
 </section>
 <section id="book" class="schedule-section">
   <div class="section-inner">
-    <div class="schedule-wrapper">
-      <div class="schedule-info">
-        <div class="section-label">Book Your Detail</div>
-        <h2 class="section-h2" style="margin-bottom:16px">Schedule <em>Online</em></h2>
-        <p>Fill out the form. Replies same evening. Prefer to talk? Call or text us directly.</p>
-        <ul class="info-bullets">
-          <li><span class="icon" aria-hidden="true">&#128205;</span>We serve all of Orange County, plus La Habra, Whittier, Gardena, and Pico Rivera.</li>
-          <li><span class="icon" aria-hidden="true">&#128197;</span>Monday through Friday, 6 PM–8 PM. Saturday, 7 AM–5 PM. Sunday, 7 AM–5 PM.</li>
-          <li><span class="icon" aria-hidden="true">&#128179;</span>Cash, Venmo, or Zelle accepted</li>
-          <li><span class="icon" aria-hidden="true">&#127873;</span>$5 off your first service — mention when booking</li>
-          <li><span class="icon" aria-hidden="true">&#128172;</span>Or just text: <strong style="color:var(--gold)">714-650-5853</strong></li>
-        </ul>
-        <div class="hero-actions" style="margin-top:20px">
-          <a href="tel:7146505853" class="btn-secondary">Call</a>
-          <a href="sms:7146505853" class="btn-secondary">Text</a>
-        </div>
-      </div>
-      <div id="form-home">
-        <div id="booking-panel">
-          <div class="booking-form" id="booking-form">
-            <h3 class="form-title">Book Your Detail</h3>
-            <p class="form-subtitle">Replies same evening · $5 off your first service</p>
-            <form id="scheduleForm" novalidate>
-              <div class="honeypot" aria-hidden="true">
-                <label for="bot-field">Leave this blank</label>
-                <input id="bot-field" name="bot-field" type="text" tabindex="-1" autocomplete="off">
-              </div>
-              <div class="form-row">
-                <div class="form-group">
-                  <label class="form-label" for="fname">First name</label>
-                  <input class="form-input" type="text" id="fname" name="first-name" autocomplete="given-name" placeholder="First name" required aria-describedby="fname-error">
-                  <span class="form-error" id="fname-error"></span>
-                </div>
-                <div class="form-group">
-                  <label class="form-label" for="lname">Last name</label>
-                  <input class="form-input" type="text" id="lname" name="last-name" autocomplete="family-name" placeholder="Last name" required aria-describedby="lname-error">
-                  <span class="form-error" id="lname-error"></span>
-                </div>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="phone">Phone number</label>
-                <input class="form-input" type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="Phone number" required aria-describedby="phone-error">
-                <span class="form-error" id="phone-error"></span>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="email">Email address</label>
-                <input class="form-input" type="email" id="email" name="email" autocomplete="email" placeholder="Email address" aria-describedby="email-error">
-                <span class="form-error" id="email-error"></span>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="package">Package</label>
-                <select class="form-select form-input" id="package" name="package" required aria-describedby="package-error">
-                  <option value="">Select a package</option>
-                  <option value="The Quick Shine — $45" data-package="The Quick Shine">The Quick Shine — $45</option>
-                  <option value="The Clean Slate — $70" data-package="The Clean Slate">The Clean Slate — $70</option>
-                  <option value="The Showroom — $100" data-package="The Showroom">The Showroom — $100</option>
-                  <option value="The Refresh — $130" data-package="The Refresh">The Refresh — $130</option>
-                  <option value="The Full Treatment — $180" data-package="The Full Treatment">The Full Treatment — $180</option>
-                  <option value="Onyx Platinum — $295" data-package="Onyx Platinum">Onyx Platinum — $295</option>
-                </select>
-                <span class="form-error" id="package-error"></span>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="vehicle">Vehicle type</label>
-                <select class="form-select form-input" id="vehicle" name="vehicle" required aria-describedby="vehicle-error">
-                  <option value="">Select vehicle type</option>
-                  <option value="Sedan / Coupe" data-size="sedan">Sedan / Coupe</option>
-                  <option value="Mid-size (incl. SUVs)" data-size="midsize">Mid-size (incl. SUVs)</option>
-                  <option value="Large (vans &amp; trucks)" data-size="van">Large (vans &amp; trucks)</option>
-                </select>
-                <span class="form-error" id="vehicle-error"></span>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="travel-zone">Travel zone</label>
-                <select class="form-select form-input" id="travel-zone" name="travel-zone" aria-describedby="travel-zone-error">
-                  <option value="Zone 1 — up to 15 miles from La Habra" data-zone="1" selected>Zone 1 — up to 15 miles from La Habra</option>
-                  <option value="Zone 2 — 16–20 miles from La Habra" data-zone="2">Zone 2 — 16–20 miles from La Habra</option>
-                  <option value="Zone 3 — 21+ miles from La Habra" data-zone="3">Zone 3 — 21+ miles from La Habra</option>
-                </select>
-                <span class="form-error" id="travel-zone-error"></span>
-              </div>
-              <div class="form-row">
-                <div class="form-group">
-                  <label class="form-label" for="date">Preferred date</label>
-                  <input class="form-input" type="date" id="date" name="date" required aria-describedby="date-error">
-                  <span class="form-error" id="date-error"></span>
-                </div>
-                <div class="form-group">
-                  <label class="form-label" for="time">Preferred time</label>
-                  <select class="form-select form-input" id="time" name="time" required aria-describedby="time-error">
-                    <option value="">Select time</option>
-                    <option value="Mon–Fri, 6:00 PM – 8:00 PM">Mon–Fri, 6:00 PM – 8:00 PM</option>
-                    <option value="Saturday or Sunday, 7:00 AM – 9:00 AM">Saturday or Sunday, 7:00 AM – 9:00 AM</option>
-                    <option value="Saturday or Sunday, 9:00 AM – 11:00 AM">Saturday or Sunday, 9:00 AM – 11:00 AM</option>
-                    <option value="Saturday or Sunday, 11:00 AM – 1:00 PM">Saturday or Sunday, 11:00 AM – 1:00 PM</option>
-                    <option value="Saturday or Sunday, 1:00 PM – 3:00 PM">Saturday or Sunday, 1:00 PM – 3:00 PM</option>
-                    <option value="Saturday or Sunday, 3:00 PM – 5:00 PM">Saturday or Sunday, 3:00 PM – 5:00 PM</option>
-                  </select>
-                  <span class="form-error" id="time-error"></span>
-                </div>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="address">Service address</label>
-                <input class="form-input" type="text" id="address" name="address" autocomplete="street-address" placeholder="Street address, city" required aria-describedby="address-error">
-                <span class="form-error" id="address-error"></span>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="addons">Add-ons from the calculator</label>
-                <input class="form-input" type="text" id="addons" name="add-ons" placeholder="None selected" readonly>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="estimated-total">Estimated total</label>
-                <input class="form-input" type="text" id="estimated-total" name="estimated-total" placeholder="Choose a package in the calculator" readonly>
-                <input type="hidden" id="quote-details" name="quote-details" value="">
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="notes">Notes</label>
-                <textarea class="form-textarea form-input" id="notes" name="notes" placeholder="Make, model, or anything we should know"></textarea>
-              </div>
-              <button type="submit" class="form-submit">Book Your Detail</button>
-              <p class="form-note">Your request is saved when you submit. Texting is optional. Replies same evening.</p>
-            </form>
-          </div>
-          <div class="success-msg" id="successMsg" role="status">
-            <h3 id="success-heading" tabindex="-1">Request received. Mr. Tony will text you to confirm, usually the same evening.</h3>
-            <p>Want a faster reply? Send it by text too.</p>
-            <div class="success-actions">
-              <a id="open-again" class="btn-primary" href="sms:7146505853">Send it by text</a>
-              <a class="btn-secondary" href="tel:7146505853">Call</a>
-              <button type="button" class="btn-secondary" id="edit-request">Edit</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+    <div class="section-label">Book Your Detail</div>
+    <h2 class="section-h2">Ready when <em>you are</em></h2>
+    <p class="section-desc">Tell us the car, the package, and the address. Mr. Tony will text you to confirm, usually the same evening.</p>
+    <a class="btn-primary" href="/book">Book Your Detail</a>
+    <a class="btn-secondary" href="tel:7146505853">Call 714-650-5853</a>
   </div>
 </section>
-<section id="how-it-works">
-  <div class="section-inner">
-    <div class="section-label">The Process</div>
-    <h2 class="section-h2">How It <em>Works</em></h2>
-    <p class="section-desc">Four simple steps from booking to a spotless vehicle — without leaving your home or office.</p>
-    <div class="process-grid">
-      <div class="process-step">
-        <div class="process-num">01</div>
-        <div class="process-title">Book Online or Text</div>
-        <div class="process-desc">Fill out the form below or text 714-650-5853. Replies same evening.</div>
-      </div>
-      <div class="process-step">
-        <div class="process-num">02</div>
-        <div class="process-title">We Confirm &amp; Show Up</div>
-        <div class="process-desc">We send an ETA before arrival. No waiting, no guessing — punctual every time.</div>
-      </div>
-      <div class="process-step">
-        <div class="process-num">03</div>
-        <div class="process-title">Discreet &amp; Professional</div>
-        <div class="process-desc">We work quietly at your location.</div>
-      </div>
-      <div class="process-step">
-        <div class="process-num">04</div>
-        <div class="process-title">Spotless Results</div>
-        <div class="process-desc">You come back to a showroom-clean vehicle. We leave no trace except the shine.</div>
-      </div>
-    </div>
-  </div>
-</section>
-<section id="faq">
-  <div class="section-inner">
-    <div class="section-label">Questions</div>
-    <h2 class="section-h2">Common <em>Questions</em></h2>
-    <div class="faq-list">
-      <article class="faq-item">
-        <h3>Do you come to my home or office?</h3>
-        <p>Yes. We come to your driveway, office, or wherever life takes you.</p>
-      </article>
-      <article class="faq-item">
-        <h3>What areas do you serve?</h3>
-        <p>We serve all of Orange County, plus La Habra, Whittier, Gardena, and Pico Rivera.</p>
-      </article>
-      <article class="faq-item">
-        <h3>What are your hours?</h3>
-        <p>Monday through Friday, 6 PM–8 PM. Saturday, 7 AM–5 PM. Sunday, 7 AM–5 PM.</p>
-      </article>
-      <article class="faq-item">
-        <h3>How do I book?</h3>
-        <p>Choose Book Your Detail on this page, or call or text 714-650-5853. On a phone, the form opens your text app. On a computer, it opens your email. Tap send in that app to finish your request.</p>
-      </article>
-      <article class="faq-item">
-        <h3>How do I pay?</h3>
-        <p>Cash, Venmo, or Zelle.</p>
-      </article>
-      <article class="faq-item">
-        <h3>How soon will you reply?</h3>
-        <p>Replies same evening.</p>
-      </article>
-      <article class="faq-item">
-        <h3>What services do you offer?</h3>
-        <p>The Quick Shine, The Clean Slate, The Showroom, The Refresh, The Full Treatment, and Onyx Platinum. Ceramic Coating — Quote by request.</p>
-      </article>
-      <article class="faq-item">
-        <h3>Is the detailing done by hand?</h3>
-        <p>Yes. Every inch is done by hand with professional-grade products. No tunnel washes, no shortcuts.</p>
-      </article>
-    </div>
-  </div>
-</section>
-<section class="why-onyx" id="why">
-  <div class="section-inner">
-    <div class="section-label">Why Onyx</div>
-    <h2 class="section-h2">What Sets Us <em>Apart</em></h2>
-    <p class="section-desc">Discreet hand detailing at your driveway or office, with the price in front of you before you book.</p>
-    <div class="why-grid">
-      <article class="why-card">
-        <h3>We Come To You</h3>
-        <p>Your driveway, office, or anywhere in Orange County, La Habra, Whittier, Gardena, and Pico Rivera. No drop-off, no waiting — we show up to you.</p>
-      </article>
-      <article class="why-card">
-        <h3>Discreet Service</h3>
-        <p>We work quietly and efficiently. You won't even know we were there — except for the shine.</p>
-      </article>
-      <article class="why-card">
-        <h3>Hand Detailing Only</h3>
-        <p>Every inch done by hand with professional-grade products. No tunnel washes, no shortcuts — just meticulous care.</p>
-      </article>
-      <article class="why-card">
-        <h3>Transparent Pricing</h3>
-        <p>Use our live price calculator to know your exact total before booking. No hidden fees, no surprises at the end.</p>
-      </article>
-      <article class="why-card">
-        <h3>Punctual Every Time</h3>
-        <p>We send an ETA before arrival and show up when we say we will. Your time is valuable — we respect it.</p>
-      </article>
-      <article class="why-card">
-        <h3>$5 Off First Visit</h3>
-        <p>New to Onyx? Get $5 off your first detail — just mention it when booking. Our way of saying welcome.</p>
-      </article>
-    </div>
-  </div>
-</section>
-<section id="about">
-  <div class="section-inner">
-    <div class="section-label">About the owner</div>
-    <h2 class="section-h2">Meet <em>Tony</em></h2>
-    <img class="about-photo" src="/images/jobs/garage-crew-480.webp" srcset="/images/jobs/garage-crew-480.webp 480w, /images/jobs/garage-crew.webp 1200w" sizes="(max-width: 700px) 100vw, 640px" width="1200" height="900" alt="A crew member wiping a car in a parking garage, with floor mats laid out" loading="lazy">
-    <p class="section-desc">Tony is based in La Habra. He leads a small crew and still works on the cars himself. Every photo on this site is a real client car. The service is discreet, with no logos.</p>
-  </div>
-</section>
-
-<div class="contact-strip">
-  <div class="contact-strip-inner">
-    <div>
-      <h2>Ready for a Spotless Ride?</h2>
-      <p>We come to you. You relax. We deliver.</p>
-    </div>
-    <div class="contact-strip-actions">
-      <div class="contact-number">714-650-5853</div>
-      <a href="tel:7146505853" class="btn-secondary">Call</a>
-      <a href="sms:7146505853" class="btn-secondary">Text</a>
-      <a href="#book" class="btn-primary">Book Your Detail</a>
-    </div>
-  </div>
-</div>
+<p class="anchor-fallbacks">
+  <a id="calculator" href="/packages#calculator">Price calculator</a>
+  <a id="how-it-works" href="/about#how-it-works">How it works</a>
+  <a id="faq" href="/about#faq">Questions</a>
+  <a id="why" href="/about#why">Why Onyx</a>
+  <a id="about" href="/about">About</a>
+</p>
 
 <footer>
   <div class="footer-inner">
     <div>
       <div class="footer-brand">ONYX MOBILE WASH</div>
-      <p class="footer-tagline">Premium Detailing. At Your Doorstep. Serving Orange County with discreet, professional hand detailing.</p>
+      <p class="footer-tagline">Premium Detailing. At Your Doorstep. We come to you. The service is discreet.</p>
     </div>
     <div>
-      <div class="footer-h">Quick Links</div>
+      <div class="footer-h">Pages</div>
       <ul class="footer-links">
-        <li><a href="#packages">Service Packages</a></li>
-        <li><a href="#how-it-works">How It Works</a></li>
-        <li><a href="#reviews">Reviews</a></li>
-        <li><a href="#book">Book Your Detail</a></li>
+        <li><a href="/packages">Packages</a></li>
+        <li><a href="/gallery">Gallery</a></li>
+        <li><a href="/reviews">Reviews</a></li>
+        <li><a href="/spa-days">Spa Days</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/book">Book</a></li>
         <li><a href="/la-habra">La Habra</a></li>
         <li><a href="/whittier">Whittier</a></li>
         <li><a href="/gardena">Gardena</a></li>
@@ -1424,7 +344,6 @@ body.modal-open{overflow:hidden}
         <li><a href="mailto:onyxmobilewash@proton.me">onyxmobilewash@proton.me</a></li>
         <li><a href="https://www.instagram.com/onyxmobilewash/" target="_blank" rel="noopener noreferrer">@onyxmobilewash</a></li>
         <li><a href="https://www.yelp.com/biz/onyx-mobile-wash-la-habra" target="_blank" rel="noopener noreferrer">Find us on Yelp</a></li>
-        <li style="color:var(--text-muted);font-size:13px">Orange County, CA</li>
       </ul>
     </div>
   </div>
@@ -1434,946 +353,18 @@ body.modal-open{overflow:hidden}
     <p>Serving all of Orange County, plus La Habra, Whittier, Gardena, and Pico Rivera.</p>
   </div>
 </footer>
-
-<button type="button" class="quote-float" id="open-booking" aria-haspopup="dialog" aria-controls="quoteModal">Book Your Detail</button>
-
+<a class="quote-float" href="/book">Book</a>
 <nav class="mobile-dock" aria-label="Quick actions">
   <a class="dock-link" href="tel:7146505853">Call</a>
   <a class="dock-link" href="sms:7146505853">Text</a>
-  <a class="dock-book" href="#book">Book</a>
+  <a class="dock-book" href="/book">Book</a>
 </nav>
-
-<div class="quote-modal" id="quoteModal" role="dialog" aria-modal="true" aria-labelledby="quote-title" aria-hidden="true">
-  <div class="quote-box">
-    <h2 id="quote-title" class="sr-only">Book Your Detail</h2>
-    <button type="button" class="quote-close" id="quote-close" aria-label="Close">&times;</button>
-    <div id="modal-slot"></div>
-  </div>
-</div>
-
 <div id="toast" role="status" aria-live="polite"></div>
-
 <dialog id="review-lightbox" aria-label="Review photo">
   <button type="button" class="review-lightbox-close">Close</button>
   <img id="review-lightbox-img" alt="">
 </dialog>
-<script>
-(function () {
-  // Tony set this to $295 on Dec 9.
-  var PLATINUM_PRICE = 295;
-  // Tony picked the three headline cards: Clean Slate, Refresh, and Onyx Platinum.
-  var HEADLINE_PACKAGES = ['The Clean Slate', 'The Refresh', 'Onyx Platinum'];
-  // Tony turned fixed paint-correction prices on.
-  // Stage 1 sedan/mid/large $175/$200/$225.
-  // Stage 2 sedan/mid/large $300/$340/$380.
-  var USE_FIXED_PAINT_CORRECTION = true;
-  var PAINT_FIXED = {
-    'Paint Correction Stage 1': {sedan:175, midsize:200, van:225},
-    'Paint Correction Stage 2': {sedan:300, midsize:340, van:380}
-  };
-  var PKGS = [
-    {name:'The Quick Shine', price:45, up:{sedan:0, midsize:5, van:10}},
-    {name:'The Clean Slate', price:70, up:{sedan:0, midsize:10, van:20}},
-    {name:'The Showroom', price:100, up:{sedan:0, midsize:10, van:20}},
-    {name:'The Refresh', price:130, up:{sedan:0, midsize:10, van:20}},
-    {name:'The Full Treatment', price:180, up:{sedan:0, midsize:10, van:20}},
-    {name:'Onyx Platinum', price:PLATINUM_PRICE, up:{sedan:0, midsize:10, van:20}}
-  ];
+<script src="/site.js"></script>
 
-  var INCLUDED = {
-    'Leather conditioning': ['The Full Treatment', 'Onyx Platinum'],
-    'Engine bay detail': ['The Full Treatment', 'Onyx Platinum'],
-    'Clay / decon boost': ['The Showroom', 'The Refresh', 'The Full Treatment', 'Onyx Platinum'],
-    'Seat shampoo': ['The Full Treatment', 'Onyx Platinum']
-  };
-
-  var ADDON_PRICES = {
-    'Pet hair removal': '$55',
-    'Disinfection / odor': '$55',
-    'Leather conditioning': '$25',
-    'Truck bed rinse': '$25',
-    'Engine bay detail': '$40',
-    'Clay / decon boost': '$60',
-    'Water spot removal': '$80',
-    'Seat shampoo': '$45',
-    'Stain treatment': '$35',
-    'Paint Correction Stage 1': 'From $175',
-    'Paint Correction Stage 2': 'From $300'
-  };
-
-  var FROM_ADDONS = ['Paint Correction Stage 1', 'Paint Correction Stage 2'];
-  var HIDE_WHEN_INCLUDED = {
-    'Leather conditioning': true,
-    'Engine bay detail': true,
-    'Clay / decon boost': true
-  };
-  var selPkg = null;
-  var selSize = 'sedan';
-  var selZone = '1';
-  var lastFocus = null;
-
-  function travelFee(pkgName, zone) {
-    if (!pkgName) return 0;
-    if (pkgName === 'The Full Treatment' || pkgName === 'Onyx Platinum') return 0;
-    if (zone === '1') return 0;
-    if (zone === '2') {
-      if (pkgName === 'The Quick Shine' || pkgName === 'The Clean Slate') return 15;
-      return 0;
-    }
-    if (zone === '3') {
-      if (pkgName === 'The Quick Shine' || pkgName === 'The Clean Slate' || pkgName === 'The Showroom' || pkgName === 'The Refresh') return 25;
-      return 0;
-    }
-    return 0;
-  }
-
-  function esc(s) {
-    return String(s).replace(/[&<>"']/g, function (c) {
-      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
-    });
-  }
-
-  function addonLabel(name) {
-    var p = ADDON_PRICES[name] || '';
-    if (!p || p.indexOf('From') === 0 || p.indexOf('+') === 0) return p;
-    return '+' + p;
-  }
-
-  function shownAddonPrice(name) {
-    if (USE_FIXED_PAINT_CORRECTION && PAINT_FIXED[name]) return '+$' + PAINT_FIXED[name][selSize];
-    return addonLabel(name);
-  }
-
-  function addonAmount(el) {
-    var name = el.dataset.name;
-    if (USE_FIXED_PAINT_CORRECTION && PAINT_FIXED[name]) return PAINT_FIXED[name][selSize];
-    return parseInt(el.value, 10);
-  }
-
-  var wrap = document.getElementById('calc-packages');
-  PKGS.forEach(function (pkg) {
-    var b = document.createElement('button');
-    b.type = 'button';
-    b.className = 'calc-pkg-btn';
-    b.setAttribute('aria-pressed', 'false');
-    b.innerHTML = '<span class="pkg-label">' + esc(pkg.name) + '</span><span class="pkg-pr">$' + pkg.price + '</span>';
-    b.addEventListener('click', function () {
-      document.querySelectorAll('.calc-pkg-btn').forEach(function (x) {
-        x.classList.remove('active');
-        x.setAttribute('aria-pressed', 'false');
-      });
-      b.classList.add('active');
-      b.setAttribute('aria-pressed', 'true');
-      selPkg = pkg;
-      updateCalc();
-    });
-    wrap.appendChild(b);
-  });
-
-  document.getElementById('calc-sizes').addEventListener('click', function (e) {
-    var btn = e.target.closest('.calc-size-btn');
-    if (!btn || !btn.getAttribute('data-size')) return;
-    document.querySelectorAll('#calc-sizes .calc-size-btn').forEach(function (x) {
-      x.classList.remove('active');
-      x.setAttribute('aria-pressed', 'false');
-    });
-    btn.classList.add('active');
-    btn.setAttribute('aria-pressed', 'true');
-    selSize = btn.getAttribute('data-size');
-    updateCalc();
-  });
-
-  document.getElementById('calc-addons').addEventListener('change', function () {
-    updateCalc();
-  });
-
-  document.getElementById('calc-zones').addEventListener('click', function (e) {
-    var btn = e.target.closest('[data-zone]');
-    if (!btn) return;
-    document.querySelectorAll('#calc-zones [data-zone]').forEach(function (x) {
-      x.classList.remove('active');
-      x.setAttribute('aria-pressed', 'false');
-    });
-    btn.classList.add('active');
-    btn.setAttribute('aria-pressed', 'true');
-    selZone = btn.getAttribute('data-zone');
-    updateCalc();
-  });
-
-  function updateAddonStates() {
-    document.querySelectorAll('.calc-addon-label').forEach(function (label) {
-      var inp = label.querySelector('input');
-      var name = inp.dataset.name;
-      var blocked = selPkg && INCLUDED[name] && INCLUDED[name].indexOf(selPkg.name) !== -1;
-      var price = label.querySelector('.addon-price');
-      if (blocked && HIDE_WHEN_INCLUDED[name]) {
-        inp.checked = false;
-        inp.disabled = true;
-        label.hidden = true;
-      } else if (blocked) {
-        label.hidden = false;
-        inp.checked = false;
-        inp.disabled = true;
-        label.classList.add('disabled');
-        label.title = 'Already included in ' + selPkg.name;
-        if (price) price.textContent = 'Included';
-      } else {
-        label.hidden = false;
-        inp.disabled = false;
-        label.classList.remove('disabled');
-        label.title = '';
-        if (USE_FIXED_PAINT_CORRECTION && PAINT_FIXED[name]) inp.value = String(PAINT_FIXED[name][selSize]);
-        if (price) price.textContent = shownAddonPrice(name);
-      }
-    });
-  }
-
-  var SIZE_LABELS = {
-    sedan: 'Sedan / Coupe',
-    midsize: 'Mid-size (incl. SUVs)',
-    van: 'Large (vans & trucks)'
-  };
-  var ZONE_LABELS = {
-    '1': 'Zone 1 — up to 15 miles from La Habra',
-    '2': 'Zone 2 — 16–20 miles from La Habra',
-    '3': 'Zone 3 — 21+ miles from La Habra'
-  };
-
-  function selectedAddons() {
-    return Array.prototype.filter.call(
-      document.querySelectorAll('.calc-addon-label input'),
-      function (el) { return el.checked && !el.disabled; }
-    );
-  }
-
-  function quoteParts() {
-    updateAddonStates();
-    if (!selPkg) return null;
-    var base = selPkg.price;
-    var up = selPkg.up[selSize] || 0;
-    var checked = selectedAddons();
-    var addTotal = checked.reduce(function (s, el) { return s + addonAmount(el); }, 0);
-    var travel = travelFee(selPkg.name, selZone);
-    var total = base + up + addTotal + travel;
-    var hasFrom = checked.some(function (el) {
-      return FROM_ADDONS.indexOf(el.dataset.name) !== -1 && !(USE_FIXED_PAINT_CORRECTION && PAINT_FIXED[el.dataset.name]);
-    });
-    var addonBits = checked.map(function (el) {
-      var val = (FROM_ADDONS.indexOf(el.dataset.name) !== -1 && !(USE_FIXED_PAINT_CORRECTION && PAINT_FIXED[el.dataset.name]))
-        ? (ADDON_PRICES[el.dataset.name] || ('+$' + el.value))
-        : shownAddonPrice(el.dataset.name);
-      return el.dataset.name + ' ' + val;
-    });
-    var sizeBit = SIZE_LABELS[selSize] + (up ? ' +$' + up : ' no upcharge');
-    var zoneBit = ZONE_LABELS[selZone] + (travel ? ' +$' + travel : ' no travel charge');
-    var details = selPkg.name + ' $' + base + ', ' + sizeBit + ', ' + (addonBits.length ? addonBits.join(', ') : 'no add-ons') + ', ' + zoneBit;
-    return {
-      base: base,
-      up: up,
-      travel: travel,
-      total: total,
-      totalText: '$' + total + (hasFrom ? '+' : ''),
-      checked: checked,
-      hasFrom: hasFrom,
-      sizeLabel: SIZE_LABELS[selSize],
-      zoneLabel: ZONE_LABELS[selZone],
-      details: details + ', estimated total $' + total + (hasFrom ? '+' : '')
-    };
-  }
-
-  function markCalcButtons() {
-    document.querySelectorAll('.calc-pkg-btn').forEach(function (b) {
-      var on = selPkg && b.textContent.indexOf(selPkg.name) !== -1;
-      b.classList.toggle('active', !!on);
-      b.setAttribute('aria-pressed', on ? 'true' : 'false');
-    });
-    document.querySelectorAll('#calc-sizes .calc-size-btn').forEach(function (b) {
-      var on = b.getAttribute('data-size') === selSize;
-      b.classList.toggle('active', on);
-      b.setAttribute('aria-pressed', on ? 'true' : 'false');
-    });
-    document.querySelectorAll('#calc-zones [data-zone]').forEach(function (b) {
-      var on = b.getAttribute('data-zone') === selZone;
-      b.classList.toggle('active', on);
-      b.setAttribute('aria-pressed', on ? 'true' : 'false');
-    });
-  }
-
-  function prefillFormFromCalc() {
-    var zoneSel = document.getElementById('travel-zone');
-    if (zoneSel) {
-      var zopt = Array.prototype.find.call(zoneSel.options, function (o) { return o.dataset.zone === selZone; });
-      if (zopt) zoneSel.value = zopt.value;
-    }
-    if (!selPkg) return;
-    var pkg = document.getElementById('package');
-    var opt = Array.prototype.find.call(pkg.options, function (o) { return o.dataset.package === selPkg.name; });
-    if (opt) pkg.value = opt.value;
-    var vehicle = document.getElementById('vehicle');
-    var vopt = Array.prototype.find.call(vehicle.options, function (o) { return o.dataset.size === selSize; });
-    if (vopt) vehicle.value = vopt.value;
-    var checked = selectedAddons();
-    var addons = document.getElementById('addons');
-    addons.value = checked.map(function (el) {
-      return el.dataset.name + ' (' + shownAddonPrice(el.dataset.name) + ')';
-    }).join(', ');
-    var quote = quoteParts();
-    var totalField = document.getElementById('estimated-total');
-    var detailsField = document.getElementById('quote-details');
-    if (totalField) totalField.value = quote ? quote.totalText : '';
-    if (detailsField) detailsField.value = quote ? quote.details : '';
-  }
-
-  function updateCalc() {
-    var totalEl = document.getElementById('calc-total');
-    var bdEl = document.getElementById('calc-breakdown');
-    var quote = quoteParts();
-    if (!quote) {
-      totalEl.textContent = '$0';
-      bdEl.innerHTML = '<div style="color:var(--text-muted);font-size:13px">Select a package above to see your quote.</div>';
-      var emptyTotal = document.getElementById('estimated-total');
-      var emptyDetails = document.getElementById('quote-details');
-      if (emptyTotal) emptyTotal.value = '';
-      if (emptyDetails) emptyDetails.value = '';
-      return;
-    }
-    totalEl.textContent = quote.totalText;
-    var rows = '<div class="calc-row"><span>' + esc(selPkg.name) + '</span><span>$' + quote.base + '</span></div>';
-    if (quote.up) rows += '<div class="calc-row"><span>Size upcharge</span><span>+$' + quote.up + '</span></div>';
-    quote.checked.forEach(function (el) {
-      var val = (FROM_ADDONS.indexOf(el.dataset.name) !== -1 && !(USE_FIXED_PAINT_CORRECTION && PAINT_FIXED[el.dataset.name]))
-        ? (ADDON_PRICES[el.dataset.name] || ('+$' + el.value))
-        : shownAddonPrice(el.dataset.name);
-      rows += '<div class="calc-row"><span>' + esc(el.dataset.name) + '</span><span>' + esc(val) + '</span></div>';
-    });
-    rows += '<div class="calc-row"><span>Travel (' + esc(ZONE_LABELS[selZone]) + ')</span><span>' + (quote.travel ? ('+$' + quote.travel) : 'Free') + '</span></div>';
-    rows += '<div class="calc-row total"><span>Estimated Total</span><span>' + esc(quote.totalText) + '</span></div>';
-    bdEl.innerHTML = rows;
-    var mid = document.getElementById('midsize-note');
-    var van = document.getElementById('van-note');
-    if (mid) mid.textContent = selPkg.up.midsize ? ('+$' + selPkg.up.midsize) : 'No upcharge';
-    if (van) van.textContent = selPkg.up.van ? ('+$' + selPkg.up.van) : 'No upcharge';
-    prefillFormFromCalc();
-  }
-
-  function syncCalcFromForm() {
-    var pkgSel = document.getElementById('package');
-    var pkgOpt = pkgSel.options[pkgSel.selectedIndex];
-    var name = pkgOpt && pkgOpt.dataset.package;
-    selPkg = name ? (PKGS.filter(function (p) { return p.name === name; })[0] || null) : null;
-    var vehicle = document.getElementById('vehicle');
-    var vopt = vehicle.options[vehicle.selectedIndex];
-    if (vopt && vopt.dataset.size) selSize = vopt.dataset.size;
-    var zoneSel = document.getElementById('travel-zone');
-    var zopt = zoneSel.options[zoneSel.selectedIndex];
-    if (zopt && zopt.dataset.zone) selZone = zopt.dataset.zone;
-    markCalcButtons();
-    updateCalc();
-  }
-
-  window.updateCalc = updateCalc;
-  window.prefillFormFromCalc = prefillFormFromCalc;
-
-  window.bookThisPackage = function (name) {
-    var calcBtn = Array.prototype.find.call(document.querySelectorAll('.calc-pkg-btn'), function (b) {
-      return b.textContent.indexOf(name) !== -1;
-    });
-    if (calcBtn) calcBtn.click();
-    var calc = document.getElementById('calculator');
-    if (calc) calc.scrollIntoView({behavior:'smooth'});
-  };
-
-  var bookRefresh = document.getElementById('book-refresh');
-  if (bookRefresh) bookRefresh.addEventListener('click', function () { window.bookThisPackage('The Refresh'); });
-  var openCalculator = document.getElementById('open-calculator');
-  if (openCalculator) openCalculator.addEventListener('click', function () {
-    var calc = document.getElementById('calculator');
-    if (calc) calc.scrollIntoView({behavior:'smooth'});
-  });
-
-  // Restored files only. A card is shown only when markup, filename, or alt names the package.
-  // A slider is shown only when both a before photo and an after photo are labeled.
-  var GALLERY = [];
-
-  function renderGallery() {
-    var root = document.getElementById('gallery');
-    var wrap = document.getElementById('gallery-groups');
-    if (!root || !wrap) return;
-    if (!GALLERY.length) return;
-    wrap.innerHTML = '';
-    var shown = 0;
-    GALLERY.forEach(function (group, index) {
-      if (!group.package) return;
-      var hasPair = group.before && group.after;
-      var hasPhoto = group.photo;
-      if (!hasPair && !hasPhoto) return;
-      var block = document.createElement('div');
-      block.className = 'gallery-group';
-      var title = document.createElement('h3');
-      title.textContent = group.package;
-      block.appendChild(title);
-      if (hasPair) {
-        var slider = document.createElement('div');
-        slider.className = 'ba-slider';
-        var before = document.createElement('img');
-        before.src = group.before.src;
-        before.alt = group.before.alt;
-        before.width = group.before.width;
-        before.height = group.before.height;
-        before.loading = 'lazy';
-        var afterWrap = document.createElement('div');
-        afterWrap.className = 'ba-after';
-        var after = document.createElement('img');
-        after.src = group.after.src;
-        after.alt = group.after.alt;
-        after.width = group.after.width;
-        after.height = group.after.height;
-        after.loading = 'lazy';
-        afterWrap.appendChild(after);
-        var label = document.createElement('label');
-        label.className = 'sr-only';
-        label.setAttribute('for', 'ba-range-' + index);
-        label.textContent = 'Show more of the before or after photo';
-        var range = document.createElement('input');
-        range.type = 'range';
-        range.className = 'ba-range';
-        range.id = 'ba-range-' + index;
-        range.min = '0';
-        range.max = '100';
-        range.value = '50';
-        function moveSlider() {
-          afterWrap.style.width = range.value + '%';
-          after.style.width = slider.clientWidth + 'px';
-          after.style.maxWidth = 'none';
-          after.style.height = before.clientHeight + 'px';
-          after.style.objectFit = 'cover';
-        }
-        range.addEventListener('input', moveSlider);
-        window.addEventListener('resize', moveSlider);
-        slider.appendChild(before);
-        slider.appendChild(afterWrap);
-        slider.appendChild(label);
-        slider.appendChild(range);
-        block.appendChild(slider);
-      } else if (hasPhoto) {
-        var img = document.createElement('img');
-        img.src = group.photo.src;
-        img.alt = group.photo.alt;
-        img.width = group.photo.width;
-        img.height = group.photo.height;
-        img.loading = 'lazy';
-        img.style.maxWidth = '100%';
-        img.style.height = 'auto';
-        block.appendChild(img);
-      }
-      var book = document.createElement('button');
-      book.type = 'button';
-      book.className = 'pkg-book-btn';
-      book.textContent = 'Book this package';
-      book.addEventListener('click', function () { window.bookThisPackage(group.package); });
-      block.appendChild(book);
-      wrap.appendChild(block);
-      shown += 1;
-    });
-    root.hidden = shown === 0;
-  }
-  renderGallery();
-
-  document.getElementById('calc-book').addEventListener('click', function () {
-    prefillFormFromCalc();
-  });
-
-  ['package', 'vehicle', 'travel-zone'].forEach(function (id) {
-    document.getElementById(id).addEventListener('change', function () {
-      syncCalcFromForm();
-    });
-  });
-
-  document.getElementById('package-lists').addEventListener('click', function (e) {
-    var btn = e.target.closest('.pkg-book-btn');
-    if (!btn) return;
-    var name = btn.getAttribute('data-package');
-    var price = btn.getAttribute('data-price');
-    var sel = document.getElementById('package');
-    var match = Array.prototype.find.call(sel.options, function (o) { return o.dataset.package === name; });
-    if (match) sel.value = match.value;
-    var calcBtn = Array.prototype.find.call(document.querySelectorAll('.calc-pkg-btn'), function (b) {
-      return b.textContent.indexOf(name) !== -1;
-    });
-    if (calcBtn) calcBtn.click();
-    document.getElementById('book').scrollIntoView({behavior:'smooth'});
-    showToast(name + ' selected — ' + price);
-  });
-
-  function showToast(msg) {
-    var t = document.getElementById('toast');
-    t.textContent = msg;
-    t.classList.add('show');
-    clearTimeout(showToast._t);
-    showToast._t = setTimeout(function () { t.classList.remove('show'); }, 3000);
-  }
-
-  var dateInput = document.getElementById('date');
-  if (dateInput) {
-    var today = new Date();
-    var mm = String(today.getMonth() + 1).padStart(2, '0');
-    var dd = String(today.getDate()).padStart(2, '0');
-    dateInput.min = today.getFullYear() + '-' + mm + '-' + dd;
-  }
-
-  function isMobileHandoff() {
-    return /iPhone|Android|iPad|Mobile/i.test(navigator.userAgent);
-  }
-
-  function handoffUrl(msg) {
-    if (isMobileHandoff()) return 'sms:7146505853?body=' + msg;
-    return 'mailto:Onyxmobilewash@proton.me?subject=Booking Request - Onyx Mobile Wash&body=' + msg;
-  }
-
-  function track(eventName) {
-    try {
-      var body = new URLSearchParams();
-      body.set('form-name', 'onyx-events');
-      body.set('event', eventName);
-      body.set('page', location.pathname || '/');
-      body.set('bot-field', '');
-      fetch('/', {
-        method: 'POST',
-        headers: {'Content-Type': 'application/x-www-form-urlencoded'},
-        body: body.toString(),
-        keepalive: true
-      }).catch(function () {});
-    } catch (err) {}
-    if (typeof window.onyxTrack === 'function') {
-      try { window.onyxTrack(eventName); } catch (err2) {}
-    }
-  }
-
-  document.addEventListener('click', function (e) {
-    var a = e.target.closest('a');
-    if (!a) return;
-    var href = a.getAttribute('href') || '';
-    if (href.indexOf('tel:') === 0) track('call_click');
-    else if (href.indexOf('sms:') === 0) track('text_click');
-  });
-
-  function setFieldError(id, message) {
-    var field = document.getElementById(id);
-    var err = document.getElementById(id + '-error');
-    if (err) err.textContent = message || '';
-    if (field) {
-      if (message) {
-        field.setAttribute('aria-invalid', 'true');
-      } else {
-        field.removeAttribute('aria-invalid');
-      }
-    }
-  }
-
-  function clearFieldError(id) {
-    setFieldError(id, '');
-  }
-
-  document.getElementById('date').addEventListener('change', function () {
-    var dateEl = document.getElementById('date');
-    var todayMin = dateEl.min || '';
-    setFieldError('date', dateEl.value && todayMin && dateEl.value < todayMin ? 'Choose a date that is today or later.' : '');
-    var before = document.getElementById('time').value;
-    syncTimeSlots();
-    if (before && !document.getElementById('time').value) {
-      setFieldError('time', "That time isn't available on that day. Choose another time.");
-    } else if (document.getElementById('time').value) {
-      setFieldError('time', timeErrorMessage());
-    }
-  });
-
-  var cityPrefill = new URLSearchParams(window.location.search).get('city');
-  if (cityPrefill) {
-    var addressPrefill = document.getElementById('address');
-    if (addressPrefill && !addressPrefill.value) addressPrefill.value = cityPrefill;
-  }
-
-  ['fname', 'lname', 'phone', 'email', 'package', 'vehicle', 'travel-zone', 'time', 'address'].forEach(function (id) {
-    var field = document.getElementById(id);
-    if (!field) return;
-    field.addEventListener('input', function () { clearFieldError(id); });
-    field.addEventListener('change', function () { clearFieldError(id); });
-  });
-
-  function dateKind(value) {
-    if (!value) return '';
-    var parts = value.split('-');
-    var day = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2])).getDay();
-    return (day === 0 || day === 6) ? 'weekend' : 'weekday';
-  }
-
-  function slotKind(value) {
-    if (!value) return '';
-    return value.indexOf('Saturday or Sunday') === 0 ? 'weekend' : 'weekday';
-  }
-
-  function syncTimeSlots() {
-    var dateEl = document.getElementById('date');
-    var timeEl = document.getElementById('time');
-    var kind = dateKind(dateEl.value);
-    var keep = false;
-    Array.prototype.forEach.call(timeEl.options, function (opt) {
-      if (!opt.value) { opt.hidden = false; opt.disabled = false; return; }
-      var show = !kind || slotKind(opt.value) === kind;
-      opt.hidden = !show;
-      opt.disabled = !show;
-      if (show && opt.value === timeEl.value) keep = true;
-    });
-    if (timeEl.value && !keep) timeEl.value = '';
-  }
-
-  function timeErrorMessage() {
-    var date = document.getElementById('date').value.trim();
-    var time = document.getElementById('time').value.trim();
-    if (!time) return 'Choose a preferred time.';
-    if (date && slotKind(time) !== dateKind(date)) return "That time isn't available on that day. Choose another time.";
-    return '';
-  }
-
-  function addressOk(value) {
-    return value.length >= 8 && /[0-9]/.test(value) && /[A-Za-z]/.test(value);
-  }
-
-  function formErrors() {
-    var errors = [];
-    function check(id, message) {
-      if (!message) {
-        clearFieldError(id);
-        return;
-      }
-      setFieldError(id, message);
-      errors.push(id);
-    }
-    var fname = document.getElementById('fname').value.trim();
-    var lname = document.getElementById('lname').value.trim();
-    var phone = document.getElementById('phone').value.trim();
-    var email = document.getElementById('email').value.trim();
-    var pkg = document.getElementById('package').value.trim();
-    var vehicle = document.getElementById('vehicle').value.trim();
-    var zone = document.getElementById('travel-zone').value.trim();
-    var date = document.getElementById('date').value.trim();
-    var time = document.getElementById('time').value.trim();
-    var address = document.getElementById('address').value.trim();
-    var digits = phone.replace(/\D/g, '');
-    var phoneOk = digits.length === 10 || (digits.length === 11 && digits.charAt(0) === '1');
-    check('fname', fname ? '' : 'Enter your first name.');
-    check('lname', lname ? '' : 'Enter your last name.');
-    check('phone', !phone ? 'Enter your phone number.' : (phoneOk ? '' : 'Enter a phone number you can text or call.'));
-    check('email', email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? 'Enter an email address, or leave this blank.' : '');
-    check('package', pkg ? '' : 'Choose a package.');
-    check('vehicle', vehicle ? '' : 'Choose a vehicle size.');
-    check('travel-zone', zone ? '' : 'Choose a travel zone.');
-    var today = document.getElementById('date').min || '';
-    check('date', !date ? 'Choose a preferred date.' : (today && date < today ? 'Choose a date that is today or later.' : ''));
-    check('time', timeErrorMessage());
-    check('address', addressOk(address) ? '' : 'Enter the street address and city.');
-    return errors;
-  }
-
-  document.getElementById('scheduleForm').addEventListener('submit', function (e) {
-    e.preventDefault();
-    var form = e.target;
-    var errors = formErrors();
-    if (errors.length) {
-      var first = document.getElementById(errors[0]);
-      if (first) first.focus();
-      return;
-    }
-    syncCalcFromForm();
-    var fname = document.getElementById('fname').value.trim();
-    var lname = document.getElementById('lname').value.trim();
-    var phone = document.getElementById('phone').value.trim();
-    var email = document.getElementById('email').value.trim();
-    var pkg = document.getElementById('package').value;
-    var vehicle = document.getElementById('vehicle').value;
-    var travelZone = document.getElementById('travel-zone').value;
-    var date = document.getElementById('date').value;
-    var time = document.getElementById('time').value;
-    var address = document.getElementById('address').value.trim();
-    var notes = document.getElementById('notes').value.trim();
-    var addons = document.getElementById('addons').value || 'None';
-    var quote = quoteParts();
-    var totalText = quote ? quote.totalText : 'Not calculated';
-    var details = quote ? quote.details : '';
-    var totalField = document.getElementById('estimated-total');
-    var detailsField = document.getElementById('quote-details');
-    if (totalField) totalField.value = totalText;
-    if (detailsField) detailsField.value = details;
-    var bot = form.querySelector('[name="bot-field"]');
-    var botValue = bot ? bot.value : '';
-
-    var msg = encodeURIComponent(
-      'NEW BOOKING REQUEST\n\n' +
-      'Name: ' + fname + ' ' + lname + '\n' +
-      'Phone: ' + phone + '\n' +
-      'Package: ' + pkg + '\n' +
-      'Vehicle: ' + vehicle + '\n' +
-      'Travel zone: ' + travelZone + '\n' +
-      'Estimated total: ' + totalText + '\n' +
-      'Quote details: ' + details + '\n' +
-      'Date: ' + date + '\n' +
-      'Time: ' + time + '\n' +
-      'Address: ' + address + '\n' +
-      'Notes: ' + notes + '\n' +
-      'Email: ' + email + '\n' +
-      'Add-ons: ' + addons
-    );
-
-    var url = handoffUrl(msg);
-    var again = document.getElementById('open-again');
-    var mobile = isMobileHandoff();
-    again.href = url;
-    again.textContent = mobile ? 'Send it by text' : 'Send it by email';
-
-    var data = new URLSearchParams();
-    data.set('form-name', 'booking');
-    data.set('first-name', fname);
-    data.set('last-name', lname);
-    data.set('phone', phone);
-    data.set('email', email);
-    data.set('package', pkg);
-    data.set('vehicle', vehicle);
-    data.set('travel-zone', travelZone);
-    data.set('date', date);
-    data.set('time', time);
-    data.set('address', address);
-    data.set('add-ons', addons);
-    data.set('estimated-total', totalText);
-    data.set('quote-details', details);
-    data.set('notes', notes);
-    data.set('bot-field', botValue);
-    fetch('/', {
-      method: 'POST',
-      headers: {'Content-Type': 'application/x-www-form-urlencoded'},
-      body: data.toString(),
-      keepalive: true
-    }).catch(function () {});
-    track('form_submit');
-
-    document.getElementById('booking-form').style.display = 'none';
-    var success = document.getElementById('successMsg');
-    success.classList.add('show');
-    var heading = document.getElementById('success-heading');
-    if (heading) heading.focus();
-  });
-
-  document.getElementById('edit-request').addEventListener('click', function () {
-    document.getElementById('successMsg').classList.remove('show');
-    document.getElementById('booking-form').style.display = '';
-    document.getElementById('fname').focus();
-  });
-
-  var modal = document.getElementById('quoteModal');
-  var toggle = document.getElementById('nav-toggle');
-  var links = document.getElementById('nav-links');
-
-  function focusable(root) {
-    return Array.prototype.filter.call(
-      root.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]):not([tabindex="-1"]), select:not([disabled]), textarea:not([disabled])'),
-      function (el) { return !el.closest('.honeypot') && el.offsetParent !== null; }
-    );
-  }
-
-  function openModal() {
-    lastFocus = document.activeElement;
-    document.getElementById('modal-slot').appendChild(document.getElementById('booking-panel'));
-    modal.classList.add('open');
-    modal.setAttribute('aria-hidden', 'false');
-    document.body.classList.add('modal-open');
-    document.getElementById('quote-close').focus();
-  }
-
-  function closeModal() {
-    if (!modal.classList.contains('open')) return;
-    document.getElementById('form-home').appendChild(document.getElementById('booking-panel'));
-    modal.classList.remove('open');
-    modal.setAttribute('aria-hidden', 'true');
-    document.body.classList.remove('modal-open');
-    if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
-  }
-
-  document.getElementById('open-booking').addEventListener('click', openModal);
-  document.getElementById('quote-close').addEventListener('click', closeModal);
-  modal.addEventListener('click', function (e) {
-    if (e.target === modal) closeModal();
-  });
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && modal.classList.contains('open')) {
-      e.preventDefault();
-      closeModal();
-      return;
-    }
-    if (e.key !== 'Tab' || !modal.classList.contains('open')) return;
-    var items = focusable(modal);
-    if (!items.length) return;
-    var first = items[0];
-    var last = items[items.length - 1];
-    if (e.shiftKey && document.activeElement === first) {
-      e.preventDefault();
-      last.focus();
-    } else if (!e.shiftKey && document.activeElement === last) {
-      e.preventDefault();
-      first.focus();
-    }
-  });
-
-  toggle.addEventListener('click', function () {
-    var open = links.classList.toggle('open');
-    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-  });
-  links.addEventListener('click', function (e) {
-    if (!e.target.closest('a')) return;
-    links.classList.remove('open');
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-label', 'Open menu');
-  });
-
-  var platCard = document.querySelector('[data-package="Onyx Platinum"]');
-  if (platCard) {
-    var platPkg = platCard.closest('.pkg');
-    var platPrice = platPkg.querySelector('.pkg-price');
-    if (platPrice) platPrice.textContent = '$' + PLATINUM_PRICE;
-    platCard.setAttribute('data-price', '$' + PLATINUM_PRICE);
-  }
-  var platOpt = document.querySelector('#package option[data-package="Onyx Platinum"]');
-  if (platOpt) {
-    platOpt.value = 'Onyx Platinum — $' + PLATINUM_PRICE;
-    platOpt.textContent = platOpt.value;
-  }
-
-  var headlineGrid = document.getElementById('package-grid');
-  var moreGrid = document.getElementById('more-package-grid');
-  var moreBtn = document.getElementById('more-packages');
-  var cards = Array.prototype.slice.call(headlineGrid.children);
-  var head = [];
-  var rest = [];
-  cards.forEach(function (card) {
-    var name = card.querySelector('[data-package]').getAttribute('data-package');
-    if (HEADLINE_PACKAGES.indexOf(name) !== -1) head.push(card);
-    else rest.push(card);
-  });
-  head.sort(function (a, b) {
-    return HEADLINE_PACKAGES.indexOf(a.querySelector('[data-package]').getAttribute('data-package')) -
-      HEADLINE_PACKAGES.indexOf(b.querySelector('[data-package]').getAttribute('data-package'));
-  });
-  head.forEach(function (card) { headlineGrid.appendChild(card); });
-  rest.forEach(function (card) { moreGrid.appendChild(card); });
-  if (!rest.length) moreBtn.hidden = true;
-  moreBtn.addEventListener('click', function () {
-    var open = moreGrid.hidden;
-    moreGrid.hidden = !open;
-    moreBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    moreBtn.textContent = open ? 'Show the 3 featured packages' : 'Compare all 6 packages';
-  });
-
-  updateAddonStates();
-
-  function fitReviewText(root) {
-    if (!root) return;
-    root.querySelectorAll('.review-text').forEach(function (text) {
-      var btn = text.nextElementSibling;
-      if (!btn || !btn.classList.contains('review-read')) return;
-      if (btn.getAttribute('aria-expanded') === 'true') return;
-      if (text.closest('details') && !text.closest('details').open) return;
-      text.classList.add('is-clamped');
-      var clipped = text.scrollHeight > text.clientHeight + 1;
-      if (!clipped) {
-        text.classList.remove('is-clamped');
-        btn.hidden = true;
-      } else {
-        btn.hidden = false;
-      }
-    });
-  }
-  var reviewSection = document.getElementById('reviews');
-  var allReviews = document.getElementById('all-reviews');
-  fitReviewText(reviewSection);
-  window.addEventListener('resize', function () { fitReviewText(reviewSection); });
-  if (allReviews) {
-    allReviews.addEventListener('toggle', function () {
-      if (allReviews.open) requestAnimationFrame(function () { fitReviewText(allReviews); });
-    });
-  }
-  if (reviewSection) {
-    reviewSection.addEventListener('click', function (e) {
-      var btn = e.target.closest('.review-read');
-      if (!btn) return;
-      var text = document.getElementById(btn.getAttribute('aria-controls'));
-      if (!text) return;
-      var open = btn.getAttribute('aria-expanded') === 'true';
-      if (open) {
-        text.classList.add('is-clamped');
-        btn.textContent = 'Read more';
-        btn.setAttribute('aria-expanded', 'false');
-      } else {
-        text.classList.remove('is-clamped');
-        btn.textContent = 'Read less';
-        btn.setAttribute('aria-expanded', 'true');
-      }
-    });
-  }
-
-  var lightbox = document.getElementById('review-lightbox');
-  var lightboxImg = document.getElementById('review-lightbox-img');
-  document.querySelectorAll('#gallery .gallery-photos').forEach(function (row) {
-    row.querySelectorAll('img').forEach(function (img) {
-      if (img.closest('.review-photo')) return;
-      var open = document.createElement('button');
-      open.type = 'button';
-      open.className = 'review-photo';
-      open.setAttribute('data-full', img.getAttribute('src'));
-      img.parentNode.insertBefore(open, img);
-      open.appendChild(img);
-    });
-    var figs = row.querySelectorAll('figure');
-    if (!figs.length) return;
-    var dots = document.createElement('div');
-    dots.className = 'gallery-dots';
-    figs.forEach(function (_, i) {
-      var dot = document.createElement('button');
-      dot.type = 'button';
-      dot.className = 'gallery-dot';
-      dot.setAttribute('aria-label', 'Photo ' + (i + 1));
-      dot.addEventListener('click', function () {
-        row.scrollTo({left: figs[i].offsetLeft - row.offsetLeft, behavior: 'smooth'});
-      });
-      dots.appendChild(dot);
-    });
-    row.insertAdjacentElement('afterend', dots);
-    function mark() {
-      var width = figs[0].getBoundingClientRect().width + 10;
-      var index = Math.max(0, Math.min(figs.length - 1, Math.round(row.scrollLeft / width)));
-      Array.prototype.forEach.call(dots.children, function (dot, n) {
-        dot.classList.toggle('on', n === index);
-      });
-    }
-    row.addEventListener('scroll', mark);
-    mark();
-  });
-
-  if (lightbox && lightboxImg) {
-    document.addEventListener('click', function (e) {
-      var btn = e.target.closest('.review-photo');
-      if (!btn) return;
-      var img = btn.querySelector('img');
-      lightboxImg.src = btn.getAttribute('data-full');
-      lightboxImg.alt = img ? img.alt : '';
-      lightbox.showModal();
-    });
-    lightbox.addEventListener('click', function (e) {
-      if (e.target === lightbox || e.target.classList.contains('review-lightbox-close')) lightbox.close();
-    });
-    lightbox.addEventListener('close', function () {
-      lightboxImg.removeAttribute('src');
-    });
-  }
-})();
-</script>
 </body>
 </html>
