@@ -984,25 +984,6 @@
   }
 
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var saveData = navigator.connection && navigator.connection.saveData;
-  var heroMedia = document.querySelector('.hero-media');
-  if (heroMedia && !reduceMotion && !saveData) window.addEventListener('load', function () {
-    var heroVideo = document.createElement('video');
-    heroVideo.className = 'hero-video';
-    heroVideo.autoplay = true;
-    heroVideo.muted = true;
-    heroVideo.loop = true;
-    heroVideo.playsInline = true;
-    heroVideo.setAttribute('playsinline', '');
-    heroVideo.preload = 'metadata';
-    heroVideo.poster = '/images/foam-hero-480.webp';
-    heroVideo.setAttribute('aria-hidden', 'true');
-    var heroSource = document.createElement('source');
-    heroSource.src = '/videos/foam-hero.mp4';
-    heroSource.type = 'video/mp4';
-    heroVideo.appendChild(heroSource);
-    heroMedia.insertBefore(heroVideo, heroMedia.querySelector('.hero-shade'));
-  });
 
   if (!reduceMotion && 'IntersectionObserver' in window) {
     var revealNodes = document.querySelectorAll('section:not(.hero-wrap):not(.bleed-hero), .photo-band');
