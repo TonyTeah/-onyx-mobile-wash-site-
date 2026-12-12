@@ -999,7 +999,7 @@
       revealObserver.observe(node);
     });
     var bandImg = document.querySelector('.photo-band img');
-    if (bandImg) {
+    if (bandImg && window.matchMedia('(min-width: 900px)').matches) {
       window.addEventListener('scroll', function () {
         var rect = bandImg.parentElement.getBoundingClientRect();
         if (rect.bottom < 0 || rect.top > window.innerHeight) return;

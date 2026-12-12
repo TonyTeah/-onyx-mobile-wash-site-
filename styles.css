@@ -355,9 +355,9 @@ section+section,.photo-band{box-shadow:inset 0 1px 0 rgba(201,168,76,.28)}
   .pkg:hover,.review-card:hover,.why-card:hover,.faq-item:hover,.job-card:hover{transform:translateY(-4px);border-color:rgba(201,168,76,.45)}
 }
 .hero-wrap{position:relative;height:auto;max-height:none;min-height:0;padding:68px 0 8px;display:flex;flex-direction:column;justify-content:flex-start;overflow:hidden;background:#0a0a0a}
-.hero-media{position:relative;inset:auto;width:100%;aspect-ratio:4/3;flex:none}
-.hero-media img{width:100%;height:100%;object-fit:cover;object-position:center center}
-.hero-shade{position:absolute;inset:auto;left:0;right:0;bottom:0;height:16%;background:linear-gradient(to bottom,transparent,#0a0a0a);pointer-events:none}
+.hero-media{position:relative;inset:auto;width:100%;height:min(75vw,55svh);max-height:55svh;flex:0 0 auto;min-height:0;overflow:hidden}
+.hero-media img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center 42%;transform:none}
+.hero-shade{position:absolute;inset:auto;left:0;right:0;bottom:0;height:18%;background:linear-gradient(to bottom,transparent,#0a0a0a);pointer-events:none}
 .hero-layout{position:relative;z-index:2;padding:0 16px 8px;margin-top:-8px}
 .hero-copy{max-width:40rem}
 .hero-wrap .hero-h1{font-size:clamp(40px,10vw,56px);text-shadow:none}
@@ -381,8 +381,8 @@ section+section,.photo-band{box-shadow:inset 0 1px 0 rgba(201,168,76,.28)}
 }
 @media (min-width:900px){
   .hero-wrap{height:auto;max-height:none;min-height:0;display:grid;grid-template-columns:1.05fr .95fr;gap:36px 48px;align-items:center;max-width:1180px;margin:0 auto;padding:120px 32px 56px}
-  .hero-media{position:relative;inset:auto;grid-column:2;grid-row:1;width:100%;aspect-ratio:4/3;height:auto;border-radius:20px;overflow:hidden;border:1px solid rgba(201,168,76,.3);box-shadow:0 24px 60px rgba(0,0,0,.4)}
-  .hero-media img{object-position:center center}
+  .hero-media{position:relative;inset:auto;grid-column:2;grid-row:1;width:100%;height:auto;aspect-ratio:4/3;max-height:none;border-radius:20px;overflow:hidden;border:1px solid rgba(201,168,76,.3);box-shadow:0 24px 60px rgba(0,0,0,.4)}
+  .hero-media img{object-position:center 58%}
   .hero-shade{height:22%;background:linear-gradient(to bottom,transparent,rgba(10,10,10,.28))}
   .hero-layout{margin-top:0;padding:0}
   .hero-wrap .hero-desc,.hero-wrap .hero-sub{color:var(--text-muted);text-shadow:none}
