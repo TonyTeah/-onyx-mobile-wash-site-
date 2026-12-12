@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Your Detail | Onyx Mobile Wash</title>
+<meta name="description" content="Book a mobile detail. The form saves your request, including the estimated total. Mr. Tony will text you to confirm, usually the same evening.">
+<link rel="canonical" href="https://onyxmobilewash.com/book">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Onyx Mobile Wash">
+<meta property="og:title" content="Book Your Detail | Onyx Mobile Wash">
+<meta property="og:description" content="Book a mobile detail. The form saves your request, including the estimated total. Mr. Tony will text you to confirm, usually the same evening.">
+<meta property="og:url" content="https://onyxmobilewash.com/book">
+<meta property="og:image" content="https://onyxmobilewash.com/images/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ONYX MOBILE WASH">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Book Your Detail | Onyx Mobile Wash">
+<meta name="twitter:description" content="Book a mobile detail. The form saves your request, including the estimated total. Mr. Tony will text you to confirm, usually the same evening.">
+<meta name="twitter:image" content="https://onyxmobilewash.com/images/og-share.jpg">
+<meta name="twitter:image:alt" content="ONYX MOBILE WASH">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<link rel="stylesheet" href="/styles.css">
+
+</head>
+<body>
+<form name="booking" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input name="bot-field" aria-hidden="true">
+  <input name="first-name"><input name="last-name"><input name="phone"><input name="email">
+  <input name="package"><input name="vehicle"><input name="travel-zone"><input name="date">
+  <input name="time"><input name="address"><input name="add-ons"><input name="estimated-total">
+  <input name="quote-details"><input name="notes">
+</form>
+<form name="onyx-events" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input name="bot-field" aria-hidden="true">
+  <input name="event"><input name="page">
+</form>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">ONYX MOBILE WASH <span>Premium Detailing · Orange County</span></a>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/packages">Packages</a></li>
+      <li><a href="/gallery">Gallery</a></li>
+      <li><a href="/reviews">Reviews</a></li>
+      <li><a href="/spa-days">Spa Days</a></li>
+      <li><a href="/about">About</a></li>
+    </ul>
+    <a href="/book" class="nav-cta">Book</a>
+  </div>
+</nav>
+<div class="page-kicker"></div>
+<section id="book" class="schedule-section">
+  <div class="section-inner">
+    <div class="schedule-wrapper">
+      <div class="schedule-info">
+        <div class="section-label">Book Your Detail</div>
+        <h1 class="section-h2" style="margin-bottom:16px">Schedule <em>Online</em></h1>
+        <p>Fill out the form. Replies same evening. Prefer to talk? Call or text us directly.</p>
+        <ul class="info-bullets">
+          <li><span class="icon" aria-hidden="true">&#128205;</span>We serve all of Orange County, plus La Habra, Whittier, Gardena, and Pico Rivera.</li>
+          <li><span class="icon" aria-hidden="true">&#128197;</span>Monday through Friday, 6 PM–8 PM. Saturday, 7 AM–5 PM. Sunday, 7 AM–5 PM.</li>
+          <li><span class="icon" aria-hidden="true">&#128179;</span>Cash, Venmo, or Zelle accepted</li>
+          <li><span class="icon" aria-hidden="true">&#127873;</span>$5 off your first service — mention when booking</li>
+          <li><span class="icon" aria-hidden="true">&#128172;</span>Or just text: <strong style="color:var(--gold)">714-650-5853</strong></li>
+        </ul>
+        <div class="hero-actions" style="margin-top:20px">
+          <a href="tel:7146505853" class="btn-secondary">Call</a>
+          <a href="sms:7146505853" class="btn-secondary">Text</a>
+        </div>
+      </div>
+      <div id="form-home">
+        <div id="booking-panel">
+          <div class="booking-form" id="booking-form">
+            <h3 class="form-title">Book Your Detail</h3>
+            <p class="form-subtitle">Replies same evening · $5 off your first service</p>
+            <form id="scheduleForm" novalidate>
+              <div class="honeypot" aria-hidden="true">
+                <label for="bot-field">Leave this blank</label>
+                <input id="bot-field" name="bot-field" type="text" tabindex="-1" autocomplete="off">
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="fname">First name</label>
+                  <input class="form-input" type="text" id="fname" name="first-name" autocomplete="given-name" placeholder="First name" required aria-describedby="fname-error">
+                  <span class="form-error" id="fname-error"></span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="lname">Last name</label>
+                  <input class="form-input" type="text" id="lname" name="last-name" autocomplete="family-name" placeholder="Last name" required aria-describedby="lname-error">
+                  <span class="form-error" id="lname-error"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="phone">Phone number</label>
+                <input class="form-input" type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="Phone number" required aria-describedby="phone-error">
+                <span class="form-error" id="phone-error"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">Email address</label>
+                <input class="form-input" type="email" id="email" name="email" autocomplete="email" placeholder="Email address" aria-describedby="email-error">
+                <span class="form-error" id="email-error"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="package">Package</label>
+                <select class="form-select form-input" id="package" name="package" required aria-describedby="package-error">
+                  <option value="">Select a package</option>
+                  <option value="The Quick Shine — $45" data-package="The Quick Shine">The Quick Shine — $45</option>
+                  <option value="The Clean Slate — $70" data-package="The Clean Slate">The Clean Slate — $70</option>
+                  <option value="The Showroom — $100" data-package="The Showroom">The Showroom — $100</option>
+                  <option value="The Refresh — $130" data-package="The Refresh">The Refresh — $130</option>
+                  <option value="The Full Treatment — $180" data-package="The Full Treatment">The Full Treatment — $180</option>
+                  <option value="Onyx Platinum — $295" data-package="Onyx Platinum">Onyx Platinum — $295</option>
+                </select>
+                <span class="form-error" id="package-error"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="vehicle">Vehicle type</label>
+                <select class="form-select form-input" id="vehicle" name="vehicle" required aria-describedby="vehicle-error">
+                  <option value="">Select vehicle type</option>
+                  <option value="Sedan / Coupe" data-size="sedan">Sedan / Coupe</option>
+                  <option value="Mid-size (incl. SUVs)" data-size="midsize">Mid-size (incl. SUVs)</option>
+                  <option value="Large (vans &amp; trucks)" data-size="van">Large (vans &amp; trucks)</option>
+                </select>
+                <span class="form-error" id="vehicle-error"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="travel-zone">Travel zone</label>
+                <select class="form-select form-input" id="travel-zone" name="travel-zone" aria-describedby="travel-zone-error">
+                  <option value="Zone 1 — up to 15 miles from La Habra" data-zone="1" selected>Zone 1 — up to 15 miles from La Habra</option>
+                  <option value="Zone 2 — 16–20 miles from La Habra" data-zone="2">Zone 2 — 16–20 miles from La Habra</option>
+                  <option value="Zone 3 — 21+ miles from La Habra" data-zone="3">Zone 3 — 21+ miles from La Habra</option>
+                </select>
+                <span class="form-error" id="travel-zone-error"></span>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="date">Preferred date</label>
+                  <input class="form-input" type="date" id="date" name="date" required aria-describedby="date-error">
+                  <span class="form-error" id="date-error"></span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="time">Preferred time</label>
+                  <select class="form-select form-input" id="time" name="time" required aria-describedby="time-error">
+                    <option value="">Select time</option>
+                    <option value="Mon–Fri, 6:00 PM – 8:00 PM">Mon–Fri, 6:00 PM – 8:00 PM</option>
+                    <option value="Saturday or Sunday, 7:00 AM – 9:00 AM">Saturday or Sunday, 7:00 AM – 9:00 AM</option>
+                    <option value="Saturday or Sunday, 9:00 AM – 11:00 AM">Saturday or Sunday, 9:00 AM – 11:00 AM</option>
+                    <option value="Saturday or Sunday, 11:00 AM – 1:00 PM">Saturday or Sunday, 11:00 AM – 1:00 PM</option>
+                    <option value="Saturday or Sunday, 1:00 PM – 3:00 PM">Saturday or Sunday, 1:00 PM – 3:00 PM</option>
+                    <option value="Saturday or Sunday, 3:00 PM – 5:00 PM">Saturday or Sunday, 3:00 PM – 5:00 PM</option>
+                  </select>
+                  <span class="form-error" id="time-error"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="address">Service address</label>
+                <input class="form-input" type="text" id="address" name="address" autocomplete="street-address" placeholder="Street address, city" required aria-describedby="address-error">
+                <span class="form-error" id="address-error"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="addons">Add-ons from the calculator</label>
+                <input class="form-input" type="text" id="addons" name="add-ons" placeholder="None selected" readonly>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="estimated-total">Estimated total</label>
+                <input class="form-input" type="text" id="estimated-total" name="estimated-total" placeholder="Choose a package in the calculator" readonly>
+                <input type="hidden" id="quote-details" name="quote-details" value="">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="notes">Notes</label>
+                <textarea class="form-textarea form-input" id="notes" name="notes" placeholder="Make, model, or anything we should know"></textarea>
+              </div>
+              <button type="submit" class="form-submit">Book Your Detail</button>
+              <p class="form-note">Your request is saved when you submit. Texting is optional. Replies same evening.</p>
+            </form>
+          </div>
+          <div class="success-msg" id="successMsg" role="status">
+            <h3 id="success-heading" tabindex="-1">Request received. Mr. Tony will text you to confirm, usually the same evening.</h3>
+            <p>Want a faster reply? Send it by text too.</p>
+            <div class="success-actions">
+              <a id="open-again" class="btn-primary" href="sms:7146505853">Send it by text</a>
+              <a class="btn-secondary" href="tel:7146505853">Call</a>
+              <button type="button" class="btn-secondary" id="edit-request">Edit</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">ONYX MOBILE WASH</div>
+      <p class="footer-tagline">Premium Detailing. At Your Doorstep. We come to you. The service is discreet.</p>
+    </div>
+    <div>
+      <div class="footer-h">Pages</div>
+      <ul class="footer-links">
+        <li><a href="/packages">Packages</a></li>
+        <li><a href="/gallery">Gallery</a></li>
+        <li><a href="/reviews">Reviews</a></li>
+        <li><a href="/spa-days">Spa Days</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/book">Book</a></li>
+        <li><a href="/la-habra">La Habra</a></li>
+        <li><a href="/whittier">Whittier</a></li>
+        <li><a href="/gardena">Gardena</a></li>
+        <li><a href="/orange-county">Orange County</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-h">Contact</div>
+      <ul class="footer-links">
+        <li><a href="tel:7146505853">Call 714-650-5853</a></li>
+        <li><a href="sms:7146505853">Text 714-650-5853</a></li>
+        <li><a href="mailto:onyxmobilewash@proton.me">onyxmobilewash@proton.me</a></li>
+        <li><a href="https://www.instagram.com/onyxmobilewash/" target="_blank" rel="noopener noreferrer">@onyxmobilewash</a></li>
+        <li><a href="https://www.yelp.com/biz/onyx-mobile-wash-la-habra" target="_blank" rel="noopener noreferrer">Find us on Yelp</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Onyx Mobile Wash · All Rights Reserved</p>
+    <p>Monday through Friday, 6 PM–8 PM. Saturday, 7 AM–5 PM. Sunday, 7 AM–5 PM.</p>
+    <p>Serving all of Orange County, plus La Habra, Whittier, Gardena, and Pico Rivera.</p>
+  </div>
+</footer>
+<a class="quote-float" href="/book">Book</a>
+<nav class="mobile-dock" aria-label="Quick actions">
+  <a class="dock-link" href="tel:7146505853">Call</a>
+  <a class="dock-link" href="sms:7146505853">Text</a>
+  <a class="dock-book" href="/book">Book</a>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="review-lightbox" aria-label="Review photo">
+  <button type="button" class="review-lightbox-close">Close</button>
+  <img id="review-lightbox-img" alt="">
+</dialog>
+<script src="/site.js"></script>
+
+</body>
+</html>

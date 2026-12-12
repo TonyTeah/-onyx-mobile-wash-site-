@@ -11,3 +11,10 @@
 # Do not send every other path to the homepage with status 200.
 # /llms.txt is a real file and must not be rewritten.
 # Netlify serves /404.html with a real 404 when nothing else matches.
+
+/packages       /packages.html       200
+/gallery        /gallery.html        200
+/reviews        /reviews.html        200
+/about          /about.html          200
+/book           /book.html           200
+/spa-days       /spa-days.html       200
