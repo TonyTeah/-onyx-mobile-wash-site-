@@ -982,4 +982,48 @@
       lightboxImg.removeAttribute('src');
     });
   }
+
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var saveData = navigator.connection && navigator.connection.saveData;
+  var heroMedia = document.querySelector('.hero-media');
+  if (heroMedia && !reduceMotion && !saveData) window.addEventListener('load', function () {
+    var heroVideo = document.createElement('video');
+    heroVideo.className = 'hero-video';
+    heroVideo.autoplay = true;
+    heroVideo.muted = true;
+    heroVideo.loop = true;
+    heroVideo.playsInline = true;
+    heroVideo.setAttribute('playsinline', '');
+    heroVideo.preload = 'metadata';
+    heroVideo.poster = '/images/foam-hero-480.webp';
+    heroVideo.setAttribute('aria-hidden', 'true');
+    var heroSource = document.createElement('source');
+    heroSource.src = '/videos/foam-hero.mp4';
+    heroSource.type = 'video/mp4';
+    heroVideo.appendChild(heroSource);
+    heroMedia.insertBefore(heroVideo, heroMedia.querySelector('.hero-shade'));
+  });
+
+  if (!reduceMotion && 'IntersectionObserver' in window) {
+    var revealNodes = document.querySelectorAll('section:not(.hero-wrap):not(.bleed-hero), .photo-band');
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-in');
+        revealObserver.unobserve(entry.target);
+      });
+    }, { threshold: 0.12 });
+    Array.prototype.forEach.call(revealNodes, function (node) {
+      node.classList.add('reveal');
+      revealObserver.observe(node);
+    });
+    var bandImg = document.querySelector('.photo-band img');
+    if (bandImg) {
+      window.addEventListener('scroll', function () {
+        var rect = bandImg.parentElement.getBoundingClientRect();
+        if (rect.bottom < 0 || rect.top > window.innerHeight) return;
+        bandImg.style.transform = 'translate3d(0,' + ((rect.top - window.innerHeight / 2) * -0.06) + 'px,0)';
+      }, { passive: true });
+    }
+  }
 })();

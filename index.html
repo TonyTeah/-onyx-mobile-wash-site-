@@ -23,6 +23,7 @@
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/favicon.png">
 <link rel="stylesheet" href="/styles.css">
+<link rel="preload" as="image" href="/images/foam-hero-480.webp" type="image/webp" media="(max-width: 899px)">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -106,11 +107,14 @@
     <a href="/book" class="nav-cta">Book</a>
   </div>
 </nav>
-<section id="top" style="padding:0">
-  <div class="hero">
-    <div>
+<section id="top" class="hero-wrap">
+  <div class="hero-media">
+    <img class="hero-poster" src="/images/foam-hero-480.webp" srcset="/images/foam-hero-480.webp 480w, /images/foam-hero.webp 608w" sizes="(max-width: 899px) 100vw, 42vw" width="608" height="1080" alt="Foam washing a silver car wheel" fetchpriority="high">
+    <div class="hero-shade" aria-hidden="true"></div>
+  </div>
+  <div class="hero-layout">
+    <div class="hero-copy">
       <div class="hero-label">Orange County's Discreet Detail Service</div>
-      <p class="rating-line"><a href="https://www.google.com/maps?cid=706232198678100797" target="_blank" rel="noopener noreferrer">5.0 on Google · 9 reviews</a><a href="https://www.yelp.com/biz/onyx-mobile-wash-la-habra" target="_blank" rel="noopener noreferrer">5.0 on Yelp · 10 reviews</a></p>
       <h1 class="hero-h1">ONYX<br>MOBILE<br>WASH</h1>
       <p class="hero-sub">Premium Detailing. At Your Doorstep.</p>
       <p class="hero-desc">We come to you — your driveway, office, or wherever life takes you. Professional hand detailing performed quietly and efficiently. No car wash tunnels. No shortcuts.</p>
@@ -120,25 +124,12 @@
         <a href="sms:7146505853" class="btn-secondary">Text</a>
         <a href="#packages" class="btn-secondary">View Packages</a>
       </div>
-    </div>
-    <div class="hero-visual">
-      <div class="hero-card">
-        <div class="hero-badge">We Come To You</div>
-        <div class="hero-stat-row">
-          <div class="hero-stat"><div class="hero-stat-num">6</div><div class="hero-stat-label">Packages</div></div>
-          <a class="hero-stat" href="https://www.yelp.com/biz/onyx-mobile-wash-la-habra" target="_blank" rel="noopener noreferrer">
-            <div class="hero-stat-num">5.0</div>
-            <div class="hero-stat-label">Yelp · 10 reviews</div>
-          </a>
-          <div class="hero-stat"><div class="hero-stat-num">OC</div><div class="hero-stat-label">Service Area</div></div>
-          <div class="hero-stat"><div class="hero-stat-num" style="font-size:18px">Discreet</div><div class="hero-stat-label">Service</div></div>
-        </div>
-        <div class="hero-discount">
-          <strong>$5 OFF</strong>
-          <span>Your first service · Mention when booking</span>
-        </div>
-        <div class="hero-phone">Call or Text: <strong>714-650-5853</strong></div>
-      </div>
+      <p class="hero-offer"><strong>$5 off</strong> your first service · Mention when booking</p>
+      <ul class="trust-strip">
+        <li><a href="https://www.yelp.com/biz/onyx-mobile-wash-la-habra" target="_blank" rel="noopener noreferrer">5.0 on Yelp · 10 reviews</a></li>
+        <li><a href="https://www.google.com/maps?cid=706232198678100797" target="_blank" rel="noopener noreferrer">5.0 on Google · 9 reviews</a></li>
+        <li>We come to you</li>
+      </ul>
     </div>
   </div>
 </section>
@@ -201,6 +192,9 @@
     <a class="see-all-link" href="/packages">See all packages</a>
   </div>
 </section>
+<div class="photo-band">
+  <img src="/images/jobs/mercedes-cla-480.webp" srcset="/images/jobs/mercedes-cla-480.webp 480w, /images/jobs/mercedes-cla.webp 1200w" sizes="100vw" width="1200" height="900" alt="White Mercedes-Benz CLA sedan, washed and parked" loading="lazy">
+</div>
 <section id="gallery">
   <div class="section-inner">
     <div class="section-label">Gallery</div>
