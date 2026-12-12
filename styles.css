@@ -357,7 +357,7 @@ section+section,.photo-band{box-shadow:inset 0 1px 0 rgba(201,168,76,.28)}
 .hero-wrap{position:relative;height:auto;max-height:none;min-height:0;padding:68px 0 8px;display:flex;flex-direction:column;justify-content:flex-start;overflow:hidden;background:#0a0a0a}
 .hero-media{position:relative;inset:auto;width:100%;aspect-ratio:4/3;flex:none}
 .hero-media img{width:100%;height:100%;object-fit:cover;object-position:center center}
-.hero-shade{position:absolute;inset:auto;left:0;right:0;bottom:0;height:28%;background:linear-gradient(to bottom,transparent,#0a0a0a);pointer-events:none}
+.hero-shade{position:absolute;inset:auto;left:0;right:0;bottom:0;height:16%;background:linear-gradient(to bottom,transparent,#0a0a0a);pointer-events:none}
 .hero-layout{position:relative;z-index:2;padding:0 16px 8px;margin-top:-8px}
 .hero-copy{max-width:40rem}
 .hero-wrap .hero-h1{font-size:clamp(40px,10vw,56px);text-shadow:none}
